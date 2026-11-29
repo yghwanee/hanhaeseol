@@ -16,8 +16,6 @@ import { findEnglishTeamName } from "@/data/team-names";
 
 const ACCENT = "#8fff3d";
 
-
-
 function drawTextWithShadow(
   ctx: SKRSContext2D,
   text: string,

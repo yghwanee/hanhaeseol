@@ -36,7 +36,7 @@ import { clampDescription, buildTeamFaqs } from "@/lib/seo-meta";
 import FaqSection from "@/app/_components/FaqSection";
 import RelatedGuides from "@/app/_components/RelatedGuides";
 import { proxyLogo } from "@/lib/emblem";
-import { formatDateHeader as formatDate, getTodayString } from "@/lib/schedule-utils";
+import { formatDateHeader, getTodayString } from "@/lib/schedule-utils";
 import { playerIndexFor } from "@/lib/players";
 import { getKoreanPlayers } from "@/lib/korean-players/load";
 import type { Schedule } from "@/types/schedule";
@@ -95,7 +95,6 @@ export function generateStaticParams() {
   return index().map((t) => ({ slug: t.slug }));
 }
 
-/** "2026-07-21" → "7월 21일 (화)" */
 function commentaryLabel(g: { koreanCommentary: boolean | "unknown" }): string {
   if (g.koreanCommentary === true) return "한국어 해설";
   if (g.koreanCommentary === false) return "현지 해설";
@@ -128,7 +127,7 @@ function GameList({
     <div className="space-y-4">
       {days.map((d) => (
         <div key={d.date}>
-          <p className="mb-1.5 px-1 text-caption1 font-medium text-fg-secondary">{formatDate(d.date)}</p>
+          <p className="mb-1.5 px-1 text-caption1 font-medium text-fg-secondary">{formatDateHeader(d.date)}</p>
           <div className="space-y-2">
             {d.items.map((g) => (
               <ScheduleCard
@@ -189,7 +188,7 @@ export async function generateMetadata({
   // "해설 확인중" 뒤에 `해설 확인중로` 가 나온다(받침이 있으면 `으로`).
   const nextOpponent = next ? opponentOf(next, team) : undefined;
   const description = next
-    ? `${full} 다음 경기는 ${formatDate(next.date)} ${next.time} ${nextOpponent!.name}전(${nextOpponent!.home ? "홈" : "원정"}). ${next.platforms.slice(0, 2).join(", ")}에서 ${withJosa(commentaryLabel(next), "으로/로")} 중계됩니다. ${rankLabel(team)}, ${team.win}승 ${team.lose}패. 국내 중계 일정과 한국어 해설 여부를 7일치로 확인하세요.`
+    ? `${full} 다음 경기는 ${formatDateHeader(next.date)} ${next.time} ${nextOpponent!.name}전(${nextOpponent!.home ? "홈" : "원정"}). ${next.platforms.slice(0, 2).join(", ")}에서 ${withJosa(commentaryLabel(next), "으로/로")} 중계됩니다. ${rankLabel(team)}, ${team.win}승 ${team.lose}패. 국내 중계 일정과 한국어 해설 여부를 7일치로 확인하세요.`
     : `${full} ${rankLabel(team)}(${team.win}승 ${team.lose}패). 국내 중계는 ${platforms.join(", ") || "편성 확인 필요"}에서 볼 수 있습니다. 경기 일정과 한국어 해설 여부, 홈·원정 성적을 한눈에 확인하세요.`;
 
   const url = `${BASE}/team/${encodeURIComponent(team.slug)}`;
@@ -549,7 +548,7 @@ export default function TeamPage({ params }: { params: { slug: string } }) {
               koreanRatio: ratio,
               next: upcoming[0]
                 ? {
-                    dateLabel: formatDate(upcoming[0].date),
+                    dateLabel: formatDateHeader(upcoming[0].date),
                     time: upcoming[0].time,
                     opponent: opponentOf(upcoming[0], team).name,
                     platforms: upcoming[0].platforms,

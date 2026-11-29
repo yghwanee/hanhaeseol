@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { loadScheduleData } from "@/lib/server-data";
 import { PLATFORM_SEO, findPlatformSlugByName } from "@/lib/slugs";
-import { formatDateHeader as formatDate, getTodayString, getUpcomingDates } from "@/lib/schedule-utils";
+import { formatDateHeader, getTodayString, getUpcomingDates } from "@/lib/schedule-utils";
 import { buildBreadcrumbLd } from "@/lib/structured-data";
 import type { Schedule } from "@/types/schedule";
 
@@ -177,7 +177,7 @@ export default function CommentaryPage() {
             {byDate.map(({ date, games }) => (
               <section key={date}>
                 <h2 className="mb-2 text-label1 font-semibold text-fg-strong sm:text-headline1">
-                  {formatDate(date)}
+                  {formatDateHeader(date)}
                 </h2>
                 <ul className="space-y-1.5">
                   {games.map(({ s, platforms }) => (

@@ -22,8 +22,6 @@ import { getPostSlot, rotateIndex, type PostSlot } from "./post-slot";
 /** 유튜브 제목 상한. 넘으면 업로드가 거부된다. */
 export const TITLE_MAX = 100;
 
-
-
 interface HookCtx {
   /** 선수명이 있으면 선수명, 없으면 매치업("다저스 vs 자이언츠") */
   who: string;

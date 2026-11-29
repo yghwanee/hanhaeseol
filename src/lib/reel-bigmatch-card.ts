@@ -15,7 +15,6 @@ const REEL_W = 1080;
 const REEL_H = 1920;
 const ACCENT = "#8fff3d";
 
-
 /**
  * 빅매치 카드. title 카드 다음 컷에 사용.
  * 빅매치 없으면 null 반환 → make-reel-v2.ts가 컷 스킵.

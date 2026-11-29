@@ -13,7 +13,6 @@ export const SLOT_ACCENT: Record<PostSlot, string> = {
   evening: "#8fff3d",
 };
 
-
 export type ReelTitleAspect = "9:16" | "4:5";
 
 export interface ReelBrandOpts {
@@ -166,9 +165,6 @@ function morningSplitY(H: number): number {
 const MORNING_PAD = 72;
 /** 아침 블록 바탕 */
 const MORNING_BLOCK_BG = "#0b0d12";
-
-
-
 
 /**
  * 어절 단위로 줄을 나눈다.

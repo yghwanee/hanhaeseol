@@ -28,7 +28,7 @@ import {
   loadResultsArchive,
   loadTeamRecords,
 } from "@/lib/server-data";
-import { formatDateHeader as formatDate, getTodayString } from "@/lib/schedule-utils";
+import { formatDateHeader, getTodayString } from "@/lib/schedule-utils";
 import { fullTeamName } from "@/lib/team-full-names";
 import { buildBreadcrumbLd } from "@/lib/structured-data";
 import { buildPlayerLead } from "@/lib/answer-lead";
@@ -113,7 +113,7 @@ function GameList({
       {days.map((d) => (
         <div key={d.date}>
           <p className="mb-1.5 px-1 text-caption1 font-medium text-fg-secondary">
-            {formatDate(d.date)}
+            {formatDateHeader(d.date)}
           </p>
           <div className="space-y-2">
             {d.items.map((g) => (
@@ -155,7 +155,7 @@ export async function generateMetadata({
 
   const opponent = next ? opponentOf(next, player.team) : undefined;
   const description = next
-    ? `${player.name} 선수는 ${today} 기준 ${player.team.leagueName} ${full} 소속입니다. 다음 경기는 ${formatDate(next.date)} ${next.time} ${opponent!.name}전이며 ${next.platforms.slice(0, 2).join(", ") || "편성 확인 필요"}에서 중계됩니다. 한국어 해설 여부와 최근 경기 결과를 함께 확인하세요.`
+    ? `${player.name} 선수는 ${today} 기준 ${player.team.leagueName} ${full} 소속입니다. 다음 경기는 ${formatDateHeader(next.date)} ${next.time} ${opponent!.name}전이며 ${next.platforms.slice(0, 2).join(", ") || "편성 확인 필요"}에서 중계됩니다. 한국어 해설 여부와 최근 경기 결과를 함께 확인하세요.`
     : `${player.name} 선수는 ${today} 기준 ${player.team.leagueName} ${full} 소속입니다. 국내 중계는 ${platforms.slice(0, 3).join(", ") || "편성 확인 필요"}에서 볼 수 있습니다. 경기 일정과 한국어 해설 여부를 확인하세요.`;
 
   const url = `${BASE}/player/${encodeURIComponent(player.slug)}`;
@@ -380,7 +380,7 @@ export default function PlayerPage({ params }: { params: { slug: string } }) {
               koreanRatio: ratio,
               next: upcoming[0]
                 ? {
-                    dateLabel: formatDate(upcoming[0].date),
+                    dateLabel: formatDateHeader(upcoming[0].date),
                     time: upcoming[0].time,
                     opponent: opponentOf(upcoming[0], team).name,
                     platforms: upcoming[0].platforms,
