@@ -48,7 +48,6 @@ function arg(name: string): string | undefined {
   return eq === -1 ? "" : hit.slice(eq + 1);
 }
 
-/** KST 기준 오늘. 저장하는 checkedAt 은 화면의 낡음 판정과 같은 기준이어야 한다. */
 async function main() {
   const store = readStore();
 
@@ -126,6 +125,7 @@ async function main() {
       discountRate: item.discountRate,
       shortUrl,
       ...(note ? { note } : store.picks[key]?.note ? { note: store.picks[key].note } : {}),
+      // KST 기준 오늘. 저장하는 checkedAt 은 화면의 낡음 판정과 같은 기준(toss-picks.kstToday)이어야 한다.
       checkedAt: kstToday(),
       ...(item.endAt ? { endAt: item.endAt } : {}),
     };
