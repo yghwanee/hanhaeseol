@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T00:33:11.758Z",
+  "lastUpdated": "2026-11-29T03:06:38.866Z",
   "byKey": {
     "2026-05-18|denmark|쇠네르위스케|노르셸란": {
       "date": "2026-05-18",
@@ -97738,7 +97738,8 @@
           "player": "사이크스",
           "minute": 81
         }
-      ]
+      ],
+      "highlightVideoId": "jWuP7ZEt2CQ"
     },
     "2026-11-26|kovo|우리카드|삼성화재": {
       "date": "2026-11-26",
@@ -99813,7 +99814,8 @@
           "player": "에브누탈리브",
           "minute": 62
         }
-      ]
+      ],
+      "highlightVideoId": "DVjpUpNkHeQ"
     },
     "2026-11-29|england2|밀월|번리": {
       "date": "2026-11-29",
@@ -100407,6 +100409,24 @@
         }
       ]
     },
+    "2026-11-29|mls|FC 신시내티|내슈빌 SC": {
+      "date": "2026-11-29",
+      "categoryId": "mls",
+      "gameId": "4va0V7Ytpni6PM8",
+      "homeTeam": "FC 신시내티",
+      "awayTeam": "내슈빌 SC",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "기디",
+          "minute": 88
+        }
+      ]
+    },
     "2026-11-29|nba|워싱턴|올랜도": {
       "date": "2026-11-29",
       "categoryId": "nba",
@@ -100415,6 +100435,17 @@
       "awayTeam": "올랜도",
       "homeScore": 91,
       "awayScore": 116,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    "2026-11-29|nba|샬럿|브루클린": {
+      "date": "2026-11-29",
+      "categoryId": "nba",
+      "gameId": "2026112830",
+      "homeTeam": "샬럿",
+      "awayTeam": "브루클린",
+      "homeScore": 116,
+      "awayScore": 118,
       "status": "finished",
       "period": "4쿼터"
     },
@@ -198513,7 +198544,8 @@
           "player": "사이크스",
           "minute": 81
         }
-      ]
+      ],
+      "highlightVideoId": "jWuP7ZEt2CQ"
     },
     {
       "date": "2026-11-26",
@@ -200588,7 +200620,8 @@
           "player": "에브누탈리브",
           "minute": 62
         }
-      ]
+      ],
+      "highlightVideoId": "DVjpUpNkHeQ"
     },
     {
       "date": "2026-11-29",
@@ -201184,12 +201217,41 @@
     },
     {
       "date": "2026-11-29",
+      "categoryId": "mls",
+      "gameId": "4va0V7Ytpni6PM8",
+      "homeTeam": "FC 신시내티",
+      "awayTeam": "내슈빌 SC",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "기디",
+          "minute": 88
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
       "categoryId": "nba",
       "gameId": "2026112827",
       "homeTeam": "워싱턴",
       "awayTeam": "올랜도",
       "homeScore": 91,
       "awayScore": 116,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    {
+      "date": "2026-11-29",
+      "categoryId": "nba",
+      "gameId": "2026112830",
+      "homeTeam": "샬럿",
+      "awayTeam": "브루클린",
+      "homeScore": 116,
+      "awayScore": 118,
       "status": "finished",
       "period": "4쿼터"
     },
