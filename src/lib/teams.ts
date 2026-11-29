@@ -51,15 +51,6 @@ export type StandingsData = {
   volleyball?: StandingLeague[];
 };
 
-export type TeamRecord = {
-  last5?: string;
-  win: number;
-  lose: number;
-  draw: number;
-  wra?: number;
-  streak?: { count: number; type: string };
-};
-
 export type TeamEntry = {
   slug: string;
   leagueSlug: string;

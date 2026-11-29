@@ -140,11 +140,6 @@ export function getSlotPick(slot: TossSlot, now: Date = new Date()): TossPick | 
   return getPick(key, now);
 }
 
-/** 하위호환(= home-inline). */
-export function getDealPick(now: Date = new Date()): TossPick | null {
-  return getSlotPick("home-inline", now);
-}
-
 /** 자리별로 걸린 키. 가드가 중복 검사에 쓴다. */
 export function slotKeys(): Record<string, string | null> {
   const out: Record<string, string | null> = {};

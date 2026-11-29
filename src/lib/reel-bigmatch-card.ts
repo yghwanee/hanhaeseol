@@ -1,9 +1,10 @@
-import { createCanvas, loadImage, type SKRSContext2D } from "@napi-rs/canvas";
+import { createCanvas, loadImage } from "@napi-rs/canvas";
 import path from "node:path";
 import type { Schedule } from "@/types/schedule";
 import {
   fetchTeamLogoImage,
   findKoreanPlayerOnMatch,
+  fitText,
   pickHeroForDate,
   inferDayLabel,
 } from "./instagram";
@@ -14,22 +15,6 @@ const REEL_W = 1080;
 const REEL_H = 1920;
 const ACCENT = "#8fff3d";
 
-function fitText(
-  ctx: SKRSContext2D,
-  text: string,
-  maxWidth: number,
-  baseSize: number,
-  weight: string,
-  minSize: number,
-): number {
-  let size = baseSize;
-  ctx.font = `${weight} ${size}px Pretendard`;
-  while (ctx.measureText(text).width > maxWidth && size > minSize) {
-    size -= 4;
-    ctx.font = `${weight} ${size}px Pretendard`;
-  }
-  return size;
-}
 
 /**
  * 빅매치 카드. title 카드 다음 컷에 사용.
@@ -91,7 +76,7 @@ export async function renderReelBigMatchCard(today: string): Promise<{
       ? `🇰🇷 ${playerOnHero.name} 출전`
       : `🎯 ${inferDayLabel(today)}의 ${eventWord(hero)}`;
   ctx.fillStyle = ACCENT;
-  const labelSize = fitText(ctx, labelText, REEL_W - 140, 56, "900", 40);
+  const labelSize = fitText(ctx, labelText, REEL_W - 140, 56, "900", "Pretendard", 40);
   ctx.font = `900 ${labelSize}px Pretendard`;
   ctx.fillText(labelText, REEL_W / 2, 200);
 
@@ -109,7 +94,7 @@ export async function renderReelBigMatchCard(today: string): Promise<{
 
   // 7) 홈팀 (상단 블록)
   const HOME_NAME_Y = 460;
-  const homeSize = fitText(ctx, hero.homeTeam, REEL_W - 140, 130, "900", 70);
+  const homeSize = fitText(ctx, hero.homeTeam, REEL_W - 140, 130, "900", "Pretendard", 70);
   ctx.fillStyle = "#ffffff";
   ctx.font = `900 ${homeSize}px Pretendard`;
   ctx.fillText(hero.homeTeam, REEL_W / 2, HOME_NAME_Y);
@@ -134,7 +119,7 @@ export async function renderReelBigMatchCard(today: string): Promise<{
   // 9) 원정팀 (하단 블록)
   if (hero.awayTeam) {
     const AWAY_NAME_Y = 1180;
-    const awaySize = fitText(ctx, hero.awayTeam, REEL_W - 140, 130, "900", 70);
+    const awaySize = fitText(ctx, hero.awayTeam, REEL_W - 140, 130, "900", "Pretendard", 70);
     ctx.fillStyle = "#ffffff";
     ctx.font = `900 ${awaySize}px Pretendard`;
     ctx.fillText(hero.awayTeam, REEL_W / 2, AWAY_NAME_Y);

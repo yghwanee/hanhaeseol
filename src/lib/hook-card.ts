@@ -7,41 +7,16 @@ import {
   pickHeroForDate,
   fitText,
   inferDayLabel,
+  dayOfWeekKr,
+  drawCover,
 } from "./instagram";
 import { eventWord } from "./hero-pick";
 import { getPostSlot, type PostSlot } from "./post-slot";
 import { findEnglishTeamName } from "@/data/team-names";
 
 const ACCENT = "#8fff3d";
-const KST_DOW = ["일", "월", "화", "수", "목", "금", "토"];
 
-function dayOfWeekKr(today: string): string {
-  const [y, m, d] = today.split("-").map(Number);
-  const dt = new Date(Date.UTC(y, m - 1, d));
-  return KST_DOW[dt.getUTCDay()];
-}
 
-function drawCover(
-  ctx: SKRSContext2D,
-  img: Image,
-  dx: number,
-  dy: number,
-  dw: number,
-  dh: number,
-  focusY = 0.4,
-) {
-  const targetRatio = dw / dh;
-  const srcRatio = img.width / img.height;
-  let sx = 0, sy = 0, sw = img.width, sh = img.height;
-  if (srcRatio > targetRatio) {
-    sw = img.height * targetRatio;
-    sx = (img.width - sw) / 2;
-  } else {
-    sh = img.width / targetRatio;
-    sy = (img.height - sh) * focusY;
-  }
-  ctx.drawImage(img, sx, sy, sw, sh, dx, dy, dw, dh);
-}
 
 function drawTextWithShadow(
   ctx: SKRSContext2D,

@@ -317,6 +317,29 @@ export function fitText(
   return size;
 }
 
+/** 이미지를 박스에 cover 로 채운다. 세로가 남으면 focusY(0~1) 위치를 잘라 쓴다. */
+export function drawCover(
+  ctx: SKRSContext2D,
+  img: Image,
+  dx: number,
+  dy: number,
+  dw: number,
+  dh: number,
+  focusY = 0.4,
+) {
+  const targetRatio = dw / dh;
+  const srcRatio = img.width / img.height;
+  let sx = 0, sy = 0, sw = img.width, sh = img.height;
+  if (srcRatio > targetRatio) {
+    sw = img.height * targetRatio;
+    sx = (img.width - sw) / 2;
+  } else {
+    sh = img.width / targetRatio;
+    sy = (img.height - sh) * focusY;
+  }
+  ctx.drawImage(img, sx, sy, sw, sh, dx, dy, dw, dh);
+}
+
 const KST_DOW = ["일", "월", "화", "수", "목", "금", "토"];
 
 export function dayOfWeekKr(today: string): string {

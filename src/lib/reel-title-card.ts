@@ -1,6 +1,6 @@
-import { createCanvas, loadImage, type SKRSContext2D, type Image } from "@napi-rs/canvas";
+import { createCanvas, loadImage, type SKRSContext2D } from "@napi-rs/canvas";
 import { buildCoverHook } from "./cover-hook";
-import { fetchTeamLogoImage, pickHeroForDate } from "./instagram";
+import { dayOfWeekKr, drawCover, fetchTeamLogoImage, fitText, pickHeroForDate } from "./instagram";
 import { getPostSlot, type PostSlot } from "./post-slot";
 import { isNationalTeamMatch } from "./hero-pick";
 
@@ -13,7 +13,6 @@ export const SLOT_ACCENT: Record<PostSlot, string> = {
   evening: "#8fff3d",
 };
 
-const KST_DOW = ["일", "월", "화", "수", "목", "금", "토"];
 
 export type ReelTitleAspect = "9:16" | "4:5";
 
@@ -168,50 +167,8 @@ const MORNING_PAD = 72;
 /** 아침 블록 바탕 */
 const MORNING_BLOCK_BG = "#0b0d12";
 
-function dayOfWeekKr(today: string): string {
-  const [y, m, d] = today.split("-").map(Number);
-  const dt = new Date(Date.UTC(y, m - 1, d));
-  return KST_DOW[dt.getUTCDay()];
-}
 
-function drawCover(
-  ctx: SKRSContext2D,
-  img: Image,
-  dx: number,
-  dy: number,
-  dw: number,
-  dh: number,
-  focusY = 0.35,
-) {
-  const targetRatio = dw / dh;
-  const srcRatio = img.width / img.height;
-  let sx = 0, sy = 0, sw = img.width, sh = img.height;
-  if (srcRatio > targetRatio) {
-    sw = img.height * targetRatio;
-    sx = (img.width - sw) / 2;
-  } else {
-    sh = img.width / targetRatio;
-    sy = (img.height - sh) * focusY;
-  }
-  ctx.drawImage(img, sx, sy, sw, sh, dx, dy, dw, dh);
-}
 
-function fitText(
-  ctx: SKRSContext2D,
-  text: string,
-  maxWidth: number,
-  baseSize: number,
-  weight: string,
-  minSize: number,
-): number {
-  let size = baseSize;
-  ctx.font = `${weight} ${size}px Pretendard`;
-  while (ctx.measureText(text).width > maxWidth && size > minSize) {
-    size -= 4;
-    ctx.font = `${weight} ${size}px Pretendard`;
-  }
-  return size;
-}
 
 /**
  * 어절 단위로 줄을 나눈다.
@@ -418,7 +375,7 @@ export async function renderReelTitleText(
     const mDate = `${Number(mMM)}/${Number(mDD)}`;
     const mDow = `${dayOfWeekKr(today)}요일`;
 
-    const bigSize = fitText(ctx, hook.big, maxW, 112, "900", 72);
+    const bigSize = fitText(ctx, hook.big, maxW, 112, "900", "Pretendard", 72);
     // 날짜(80) + 간격(76) + 작은 줄 + 간격(34) + 큰 줄
     const blockH = 80 + 76 + 46 + 34 + bigSize;
     let y = split + (H - split - blockH) / 2 + 80;
@@ -432,7 +389,7 @@ export async function renderReelTitleText(
     ctx.fillText(mDow, MORNING_PAD + mDateW + 18, y - 6);
 
     y += 76;
-    const smallSize = fitText(ctx, hook.small, maxW, 46, "600", 34);
+    const smallSize = fitText(ctx, hook.small, maxW, 46, "600", "Pretendard", 34);
     ctx.fillStyle = "rgba(255,255,255,0.75)";
     ctx.font = `600 ${smallSize}px Pretendard`;
     ctx.fillText(hook.small, MORNING_PAD, y);
@@ -485,7 +442,7 @@ export async function renderReelTitleText(
   ctx.textAlign = "center";
 
   const drawBig = (text: string, y: number) => {
-    const size = fitText(ctx, text, W - 120, 140, "900", 88);
+    const size = fitText(ctx, text, W - 120, 140, "900", "Pretendard", 88);
     ctx.font = `900 ${size}px Pretendard`;
     const lines = wrapByWord(ctx, text, W - 120);
     let ly = y - (lines.length - 1) * (size + 12);
@@ -498,7 +455,7 @@ export async function renderReelTitleText(
   // 작은 줄도 액센트를 그린다. 저녁 풀 8번(`미리 알려드립니다` / `내일 {time} {who}`)처럼
   // 강조 조각이 작은 줄에 들어가는 템플릿이 있어서, 큰 줄만 처리하면 액센트가 안 보인다.
   const drawSmall = (text: string, y: number) => {
-    const size = fitText(ctx, text, W - 160, 60, "600", 44);
+    const size = fitText(ctx, text, W - 160, 60, "600", "Pretendard", 44);
     ctx.font = `600 ${size}px Pretendard`;
     if (hook.accent && text.includes(hook.accent) && !hook.big.includes(hook.accent)) {
       drawAccented(ctx, text, hook.accent, accent, centerX, y);

@@ -36,7 +36,7 @@ import { clampDescription, buildTeamFaqs } from "@/lib/seo-meta";
 import FaqSection from "@/app/_components/FaqSection";
 import RelatedGuides from "@/app/_components/RelatedGuides";
 import { proxyLogo } from "@/lib/emblem";
-import { getTodayString } from "@/lib/schedule-utils";
+import { formatDateHeader as formatDate, getTodayString } from "@/lib/schedule-utils";
 import { playerIndexFor } from "@/lib/players";
 import { getKoreanPlayers } from "@/lib/korean-players/load";
 import type { Schedule } from "@/types/schedule";
@@ -96,13 +96,6 @@ export function generateStaticParams() {
 }
 
 /** "2026-07-21" → "7월 21일 (화)" */
-const WEEK = ["일", "월", "화", "수", "목", "금", "토"];
-function formatDate(iso: string): string {
-  const [y, m, d] = iso.split("-").map(Number);
-  const day = WEEK[new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
-  return `${m}월 ${d}일 (${day})`;
-}
-
 function commentaryLabel(g: { koreanCommentary: boolean | "unknown" }): string {
   if (g.koreanCommentary === true) return "한국어 해설";
   if (g.koreanCommentary === false) return "현지 해설";

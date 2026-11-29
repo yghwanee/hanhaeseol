@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { loadScheduleData } from "@/lib/server-data";
 import { PLATFORM_SEO, findPlatformSlugByName } from "@/lib/slugs";
-import { getTodayString, getUpcomingDates } from "@/lib/schedule-utils";
+import { formatDateHeader as formatDate, getTodayString, getUpcomingDates } from "@/lib/schedule-utils";
 import { buildBreadcrumbLd } from "@/lib/structured-data";
 import type { Schedule } from "@/types/schedule";
 
@@ -52,12 +52,6 @@ export const metadata: Metadata = {
     images: [{ url: "https://haeseol.com/og-default.png", width: 1200, height: 630, alt: "한해설 — 한국어 해설 중계 편성표" }],
   },
 };
-
-const WEEK = ["일", "월", "화", "수", "목", "금", "토"];
-function formatDate(iso: string): string {
-  const [y, m, d] = iso.split("-").map(Number);
-  return `${m}월 ${d}일 (${WEEK[new Date(Date.UTC(y, m - 1, d)).getUTCDay()]})`;
-}
 
 /** 한 경기가 여러 채널에 걸리면 한 줄로 합친다. 팀 페이지와 같은 이유다. */
 function groupByGame(list: Schedule[]) {

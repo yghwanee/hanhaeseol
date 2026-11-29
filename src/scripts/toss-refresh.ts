@@ -17,15 +17,11 @@ import fs from "node:fs";
 import path from "node:path";
 import { getProductDetail } from "@/lib/toss/api";
 import { TossApiFailure, explainError } from "@/lib/toss/client";
-import type { TossPicksStore } from "@/lib/affiliate/toss-picks";
+import { kstToday, type TossPicksStore } from "@/lib/affiliate/toss-picks";
 
 const STORE = path.resolve("src/data/toss-picks.json");
 /** 상세 조회는 한 번에 최대 30건이다. */
 const BATCH = 30;
-
-function kstToday(): string {
-  return new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
-}
 
 async function main() {
   const store = JSON.parse(fs.readFileSync(STORE, "utf8")) as TossPicksStore;

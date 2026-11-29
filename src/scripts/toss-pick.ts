@@ -25,7 +25,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { getProductDetail, createShareLink } from "@/lib/toss/api";
 import { TossApiFailure, explainError } from "@/lib/toss/client";
-import { TOSS_SLOTS, type TossPick, type TossPicksStore, type TossSlot } from "@/lib/affiliate/toss-picks";
+import { TOSS_SLOTS, kstToday, type TossPick, type TossPicksStore, type TossSlot } from "@/lib/affiliate/toss-picks";
 
 const STORE = path.resolve("src/data/toss-picks.json");
 
@@ -49,10 +49,6 @@ function arg(name: string): string | undefined {
 }
 
 /** KST 기준 오늘. 저장하는 checkedAt 은 화면의 낡음 판정과 같은 기준이어야 한다. */
-function kstToday(): string {
-  return new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
-}
-
 async function main() {
   const store = readStore();
 

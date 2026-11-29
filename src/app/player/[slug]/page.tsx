@@ -28,7 +28,7 @@ import {
   loadResultsArchive,
   loadTeamRecords,
 } from "@/lib/server-data";
-import { getTodayString } from "@/lib/schedule-utils";
+import { formatDateHeader as formatDate, getTodayString } from "@/lib/schedule-utils";
 import { fullTeamName } from "@/lib/team-full-names";
 import { buildBreadcrumbLd } from "@/lib/structured-data";
 import { buildPlayerLead } from "@/lib/answer-lead";
@@ -90,13 +90,6 @@ function index(): PlayerEntry[] {
 
 export function generateStaticParams() {
   return index().map((p) => ({ slug: p.slug }));
-}
-
-const WEEK = ["일", "월", "화", "수", "목", "금", "토"];
-function formatDate(iso: string): string {
-  const [y, m, d] = iso.split("-").map(Number);
-  const day = WEEK[new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
-  return `${m}월 ${d}일 (${day})`;
 }
 
 function GameList({

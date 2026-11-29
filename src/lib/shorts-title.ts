@@ -15,19 +15,14 @@
 // 문구는 날짜 기반 결정적 순환이라 같은 날 재실행해도 동일하다.
 
 import { getMainHighlight, SPORT_EMOJI } from "./hashtags";
-import { inferDayLabel, pickHeroForDate } from "./instagram";
+import { dayOfWeekKr, inferDayLabel, pickHeroForDate } from "./instagram";
 import { coverHookContext } from "./cover-hook";
 import { getPostSlot, rotateIndex, type PostSlot } from "./post-slot";
 
 /** 유튜브 제목 상한. 넘으면 업로드가 거부된다. */
 export const TITLE_MAX = 100;
 
-const KST_DOW = ["일", "월", "화", "수", "목", "금", "토"];
 
-function dayOfWeekKr(today: string): string {
-  const [y, m, d] = today.split("-").map(Number);
-  return KST_DOW[new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
-}
 
 interface HookCtx {
   /** 선수명이 있으면 선수명, 없으면 매치업("다저스 vs 자이언츠") */
