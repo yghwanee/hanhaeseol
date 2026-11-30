@@ -1513,3 +1513,16 @@ AI Assistant 8일 30세션(28일 471 → 거의 소멸) · Vercel 30일 FOT 11.7
 - 워크플로 실패(11/16~19)는 전부 ubuntu-26.04 러너 건이고 11/19 고친 뒤 전부 초록. lint·tsc·전체 테스트 통과(로컬 `claude-md-size` 는 CRLF 탓, CI 정상).
 - **정리**: 썸네일 PC 교정 묶음 삭제(`thumb-check.yml` · `shorts-thumb.ts` · `social-thumb-check.ts` · `yt-shorts-thumb-fix.ts` · `.ps1`) · 죽은 export 5개 삭제.
   🔴 남긴 것: `coupang-products.json`·`fetch-coupang-meta.ts`(재개 대비 결정, 작업65) · `coupang-login.ts`(수동 토큰 도구) · 토스 갱신 ps1(CLAUDE.md 재개 경로).
+
+## 작업141 — 레포 코드 최적화(동작 변경 없음) (2026-11-30)
+
+- **통합**: 소셜 카드 `dayOfWeekKr`·`drawCover`·`fitText` 사본(hook-card·reel-title-card·reel-bigmatch-card·shorts-title) → `instagram.ts` 한 곳.
+  팀·선수·해설 페이지 `formatDate` 사본 → `schedule-utils.formatDateHeader`(덤으로 `test:font-mixing` 이 호출부를 본다).
+  toss 스크립트 `kstToday` 사본 → `toss-picks.kstToday`.
+- **삭제**: `getDealPick` · `teams.ts` 의 `TeamRecord`(진짜는 `types/team-record.ts`) · devDep `@types/js-yaml`(js-yaml 5 자체 타입).
+- **검증**: 소셜 카드·쇼츠 제목을 main 과 바이트 비교(3일 × 전 렌더러) 동일 · lint·tsc·`test:*` 75개·빌드 통과 · 독립 점검 에이전트 2회(지적 3건 반영).
+  처음부터 `tsc --noUnusedLocals` 위반 0 — 레포는 이미 깨끗했다. 커밋 `51de8c0`·`dab369b`·`a4b942c`.
+- 🔴 **남긴 것(판단 보류)**: `src/data/team-names.ts` 의 `findKoreanTeamName`·`LEAGUE_NAME_MAP`(참조 0, src/data 라 미변경) ·
+  `toss/api.ts` 의 `getCategoryBest`·`getTodayDeals`(엔드포인트 목록) · 쿠팡 수동 스크립트 2개(작업140 결정 그대로) ·
+  `naverGet` 3벌(throw/null·success 검사 계약이 달라 합치면 동작이 바뀐다).
+- 배포: 계정 잠금 중이라 12/14 해제 뒤 첫 예약 배포(07:20)에 같이 나간다.
