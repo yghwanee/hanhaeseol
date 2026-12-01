@@ -20,6 +20,18 @@
 
 export const AUTO_QUEUE_FROM = "2026-12-14";
 
+/**
+ * 새 글감 루틴(이목 기준·월~금, `docs/routine-prompts/weekly-ideas.md`)이 낸 이슈만 큐에 올린다.
+ * 🔴 옛 루틴(claude.ai 에서 사람이 만든 것, 에이전트가 수정·정지 불가)이 월요일 아침에 계속
+ * 이슈를 낼 수 있다 — 그 추천은 이목 기준이 없고 초안 루틴보다 늦게 열려서 올리면 안 된다.
+ * 새 프롬프트의 추천 헤더에만 이 문구가 있다.
+ */
+export const AUTO_QUEUE_MARKER = "자동으로 큐에 등록";
+
+export function isAutoQueueIssue(body: string): boolean {
+  return body.includes(AUTO_QUEUE_MARKER);
+}
+
 export interface Recommendation {
   date: string;
   title: string;

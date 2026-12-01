@@ -12,6 +12,7 @@ import path from "node:path";
 import {
   formatQueueLine,
   insertIntoMainQueue,
+  isAutoQueueIssue,
   parseRecommendations,
   planAutoQueue,
 } from "../lib/guides/auto-queue";
@@ -33,7 +34,8 @@ function main() {
       ? fs.readdirSync(GUIDES_DIR).filter((f) => f.endsWith(".md")).map((f) => f.replace(/\.md$/, ""))
       : [],
   );
-  const recs = parseRecommendations(body);
+  const recs = isAutoQueueIssue(body) ? parseRecommendations(body) : [];
+  if (recs.length === 0 && !isAutoQueueIssue(body)) console.log("옛 글감 루틴 이슈(자동 등록 표시 없음) — 큐에 올리지 않는다");
   const { add, skipped } = planAutoQueue({ recs, today: getTodayString(), plan, published });
 
   console.log(`추천 ${recs.length}개 → 큐에 올림 ${add.length}개`);

@@ -4,6 +4,7 @@ import fs from "node:fs";
 import yaml from "js-yaml";
 import {
   AUTO_QUEUE_FROM,
+  isAutoQueueIssue,
   formatQueueLine,
   insertIntoMainQueue,
   isoWeekday,
@@ -39,6 +40,13 @@ test("🔴 월요일도 자동 — `(월, 수동)` 표시가 있어도 올리고
   assert.equal(recs[1].title, "탬파베이, 돈 없는 팀 — 머니볼의 반란");
   assert.equal(recs[2].title, "구글이 KBO와 손잡았다");
   assert.equal(recs[0].note, "근거 12/13 기사 4건");
+});
+
+test("🔴 새 루틴 이슈만 자동 등록 — 옛 루틴(승인만 헤더)은 무시", () => {
+  assert.equal(isAutoQueueIssue("## ✅ 추천 5개 (자동으로 큐에 등록·발행됨)"), true);
+  assert.equal(isAutoQueueIssue("## ✅ 추천 5개 (이대로 괜찮으면 승인만)"), false);
+  const prompt = fs.readFileSync("docs/routine-prompts/weekly-ideas.md", "utf8");
+  assert.ok(isAutoQueueIssue(prompt), "새 루틴 프롬프트의 추천 헤더에 표시 문구가 있어야 한다");
 });
 
 test("요일은 본문이 아니라 날짜로 계산한다", () => {
