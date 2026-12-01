@@ -64,7 +64,7 @@ jobs:
 
       # 🔴 추천 5개를 사람 승인 없이 메인 큐에 (고정: 날짜) 로 올린다(작업142).
       # 승인이 빠지면 아침 초안 루틴이 고를 게 없어 발행이 0 이 된다(11/06~ 3주 넘게 그랬다).
-      # 규칙(화~금만 · 잠금 해제 2026-12-15 이후만 · 중복 slug 제외)은 src/lib/guides/auto-queue.ts.
+      # 규칙(월~금 · 잠금 해제 2026-12-14 이후만 · 중복 slug 제외)은 src/lib/guides/auto-queue.ts.
       # 빼고 싶은 글은 content-plan.md 에서 그 줄을 지우면 된다.
       - name: 추천 글감 자동 큐 등록
         id: queue
@@ -121,7 +121,7 @@ jobs:
             "" \
             "${REPORT}" \
             "" \
-            "$(if [ "${QUEUE_OUTCOME}" != success ]; then echo "⚠️ 자동 큐 등록 실패 — 큐(docs/content-plan.md)를 손으로 세팅하세요"; elif [ "${QUEUE_ADDED:-0}" != 0 ]; then printf '✅ 큐에 자동 등록 %s개 (빼려면 content-plan.md 에서 줄 삭제):\n%s' "${QUEUE_ADDED}" "${QUEUE_SUMMARY}"; else echo "큐 자동 등록 0개(잠금 해제 전·월요일·중복은 안 올림)"; fi)" \
+            "$(if [ "${QUEUE_OUTCOME}" != success ]; then echo "⚠️ 자동 큐 등록 실패 — 큐(docs/content-plan.md)를 손으로 세팅하세요"; elif [ "${QUEUE_ADDED:-0}" != 0 ]; then printf '✅ 큐에 자동 등록 %s개 (빼려면 content-plan.md 에서 줄 삭제):\n%s' "${QUEUE_ADDED}" "${QUEUE_SUMMARY}"; else echo "큐 자동 등록 0개(잠금 해제 전·주말·중복은 안 올림)"; fi)" \
             "" \
             "${ISSUE_URL}")
 

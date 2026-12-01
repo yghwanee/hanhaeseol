@@ -7,17 +7,18 @@
  * 그 주에 바로 큐로 들어가야 한다. 그래서 승인 단계를 기계로 바꿨다.
  *
  * 규칙
- * - **화~금만** 올린다. 아침 초안 루틴(claude.ai)이 화~금 06:30 KST 에만 돈다. 월요일은
- *   사람이 수동으로 내는 슬롯이라 올려도 아무도 안 쓴다(그래서 안 올린다).
+ * - **월~금만** 올린다. 아침 초안 루틴(claude.ai)이 월~금 06:30 KST 에 돈다. 월요일도
+ *   2026-12-01 부터 자동이다(화니 결정) — 그래서 글감 루틴을 일요일 저녁으로 당겼다.
+ *   이슈가 `(월, 수동)` 이라고 적어도 무시하고 올린다.
  * - 요일은 이슈 본문을 믿지 않고 날짜로 직접 계산한다(이슈가 요일을 틀린 사고: #25).
- * - `AUTO_QUEUE_FROM` 이전 날짜는 버린다 — Vercel 계정이 2026-12-14 04:27 KST 까지 잠겨
- *   배포가 안 된다(이슈 #96). 그 전에 쓴 뉴스형 글은 뜨기도 전에 낡는다.
+ * - `AUTO_QUEUE_FROM` 이전 날짜는 버린다 — Vercel 계정이 2026-12-14(월) 04:27 KST 까지 잠겨
+ *   배포가 안 된다(이슈 #96). 그날 06:30 초안부터는 배포가 된다. 그 전에 쓴 뉴스형 글은 뜨기도 전에 낡는다.
  * - 이미 큐(content-plan.md)에 있거나 발행된(src/content/guides) slug 는 건너뛴다.
  * - 날짜가 지난 항목은 버린다(이슈가 늦게 열렸을 때).
  * - 빼고 싶으면 사람이 content-plan.md 에서 그 줄을 지우면 된다 — 루틴은 큐만 본다.
  */
 
-export const AUTO_QUEUE_FROM = "2026-12-15";
+export const AUTO_QUEUE_FROM = "2026-12-14";
 
 export interface Recommendation {
   date: string;
@@ -39,7 +40,7 @@ export function recommendationSection(body: string): string {
   return (end === -1 ? rest : rest.slice(0, end)).join("\n");
 }
 
-/** 추천 줄 하나 → 항목. 날짜·slug 가 없거나 수동 슬롯 표시가 있으면 null. */
+/** 추천 줄 하나 → 항목. 날짜·slug 가 없으면 null. */
 export function parseRecommendationLine(line: string): Recommendation | null {
   const dateM = DATE_RE.exec(line);
   const slugM = SLUG_RE.exec(line);
@@ -48,7 +49,6 @@ export function parseRecommendationLine(line: string): Recommendation | null {
   // 날짜 뒤 ~ slug 앞이 제목. 앞에 붙는 `(화)`·`(월, 수동)`·`**`·`—`·`→` 를 걷어낸다.
   let head = line.slice(dateM.index + dateM[1].length, slugM.index);
   const label = /^\s*\(([^)]*)\)/.exec(head);
-  if (label && /수동/.test(label[1])) return null;
   if (label) head = head.slice(label[0].length);
   const title = head
     .replace(/^[\s*—\-→:]+/, "")
@@ -105,7 +105,7 @@ export function planAutoQueue({ recs, today, plan, published, from = AUTO_QUEUE_
     let reason = "";
     if (rec.date < from) reason = `${from} 이전(배포 잠금 중)`;
     else if (rec.date < today) reason = "날짜가 지났다";
-    else if (wd < 2 || wd > 5) reason = "화~금이 아니다(자동 슬롯 없음)";
+    else if (wd > 5) reason = "주말이다(자동 슬롯 없음)";
     else if (plan.includes(`(slug: ${rec.slug})`)) reason = "이미 큐에 있다";
     else if (published.has(rec.slug)) reason = "이미 발행됐다";
     else if (plan.includes(`(고정: ${rec.date})`) || takenDates.has(rec.date)) reason = "그날 고정 글이 이미 있다";

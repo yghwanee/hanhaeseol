@@ -9,8 +9,9 @@ name: Auto-publish Draft
 # pull_request 트리거는 사람이 손댄 경우(ready_for_review/push) 빠른 처리용 보조로만 둔다.
 on:
   schedule:
-    - cron: '40 21 * * 1-4'   # 화~금 06:40 KST — 아침 초안 루틴(06:30) 직후 폴링
-    - cron: '10 22 * * 1-4'   # 화~금 07:10 KST — 1차가 놓쳤을 때 백업 폴링
+    # 2026-12-01 부터 월요일도 자동(화니 결정, 작업142). UTC 일~목 = KST 월~금.
+    - cron: '40 21 * * 0-4'   # 월~금 06:40 KST — 아침 초안 루틴(06:30) 직후 폴링
+    - cron: '10 22 * * 0-4'   # 월~금 07:10 KST — 1차가 놓쳤을 때 백업 폴링
   pull_request:
     types: [opened, reopened, synchronize, ready_for_review]
   workflow_dispatch:

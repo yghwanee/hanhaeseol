@@ -17,7 +17,7 @@ const BODY = `## 📅 예정 발행 일정 (날짜순)
 
 ## ✅ 추천 5개 (이대로 괜찮으면 승인만)
 
-1. **2026-12-14 (월, 수동)** — 월요일 수동 글 (slug: monday-manual) — 사람 몫
+1. **2026-12-14 (월, 수동)** — 월요일 글 (slug: monday-post) — 이제 자동
 2. 🔴 **2026-12-15 (화)** — 맨유는 어떻게 된 건가 (slug: \`man-utd-collapse\`) — 근거 12/13 기사 4건
 - 2026-12-16 (수) — 🔴 탬파베이, 돈 없는 팀 — 머니볼의 반란 (slug: rays-moneyball) — WS 진행 중
 4. 2026-12-17 (목) — 구글이 KBO와 손잡았다 (고정) (slug: google-kbo) — 해설·중계 레인
@@ -29,11 +29,12 @@ const BODY = `## 📅 예정 발행 일정 (날짜순)
 
 test("추천 섹션만 읽는다 — 예정 일정·새 글감 목록의 날짜 줄은 무시", () => {
   const slugs = parseRecommendations(BODY).map((r) => r.slug);
-  assert.deepEqual(slugs, ["man-utd-collapse", "rays-moneyball", "google-kbo", "saturday-post"]);
+  assert.deepEqual(slugs, ["monday-post", "man-utd-collapse", "rays-moneyball", "google-kbo", "saturday-post"]);
 });
 
-test("월요일 수동 표시는 버리고, 제목에서 🔴·굵게·(고정) 을 걷어낸다", () => {
-  const recs = parseRecommendations(BODY);
+test("🔴 월요일도 자동 — `(월, 수동)` 표시가 있어도 올리고, 제목에서 🔴·굵게·(고정) 을 걷어낸다", () => {
+  const recs = parseRecommendations(BODY).slice(1);
+  assert.equal(parseRecommendations(BODY)[0].title, "월요일 글");
   assert.equal(recs[0].title, "맨유는 어떻게 된 건가");
   assert.equal(recs[1].title, "탬파베이, 돈 없는 팀 — 머니볼의 반란");
   assert.equal(recs[2].title, "구글이 KBO와 손잡았다");
@@ -46,21 +47,21 @@ test("요일은 본문이 아니라 날짜로 계산한다", () => {
   assert.equal(isoWeekday("2026-12-20"), 7);
 });
 
-test("화~금·시작일 이후·미발행·미큐 항목만 올린다", () => {
+test("월~금·시작일 이후·미발행·미큐 항목만 올린다", () => {
   const recs = parseRecommendations(BODY);
   const plan = "## ★ 메인 큐\n- [x] 옛 글 (slug: google-kbo)\n\n## 예비\n";
   const { add, skipped } = planAutoQueue({ recs, today: "2026-12-14", plan, published: new Set(["rays-moneyball"]) });
-  assert.deepEqual(add.map((r) => r.slug), ["man-utd-collapse"]);
+  assert.deepEqual(add.map((r) => r.slug), ["monday-post", "man-utd-collapse"]);
   const why = Object.fromEntries(skipped.map((s) => [s.rec.slug, s.reason]));
   assert.match(why["rays-moneyball"], /발행/);
   assert.match(why["google-kbo"], /큐/);
-  assert.match(why["saturday-post"], /화~금/);
+  assert.match(why["saturday-post"], /주말/);
 });
 
 test("🔴 잠금 해제 전 날짜와 지난 날짜는 올리지 않는다", () => {
-  assert.equal(AUTO_QUEUE_FROM, "2026-12-15");
+  assert.equal(AUTO_QUEUE_FROM, "2026-12-14");
   const recs = [
-    { date: "2026-12-09", title: "잠금 중", slug: "locked", note: "" },
+    { date: "2026-12-11", title: "잠금 중", slug: "locked", note: "" },
     { date: "2026-12-16", title: "지남", slug: "past", note: "" },
   ];
   const { add } = planAutoQueue({ recs, today: "2026-12-17", plan: "", published: new Set() });
