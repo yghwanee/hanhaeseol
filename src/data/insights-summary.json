@@ -1,10 +1,12 @@
 {
-  "created": 16,
-  "skipped": 29,
+  "created": 15,
+  "skipped": 35,
   "skipReasons": {
-    "already-exists": 28,
-    "gemini-503": 1
+    "already-exists": 29,
+    "gemini-503": 1,
+    "gemini-err": 1,
+    "gemini-429": 4
   },
-  "targets": 45,
-  "timestamp": "2026-11-30T01:33:09.340Z"
+  "targets": 50,
+  "timestamp": "2026-12-01T09:08:42.618Z"
 }
