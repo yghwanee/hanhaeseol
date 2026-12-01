@@ -80,6 +80,8 @@
     "lint:guides": "tsx src/scripts/lint-guides.ts",
     "news:digest": "tsx src/scripts/gen-news-digest.ts",
     "check:idea-dupes": "tsx src/scripts/check-idea-dupes.ts",
+    "ideas:auto-queue": "tsx src/scripts/auto-queue-ideas.ts",
+    "test:auto-queue": "tsx --test src/lib/guides/auto-queue.test.ts",
     "test:team-links": "tsx --test src/lib/team-links.test.ts",
     "test:team-name-hygiene": "tsx --test src/lib/crawlers/team-name-hygiene.test.ts",
     "test:schedule-quality": "tsx --test src/lib/schedule-quality.test.ts",

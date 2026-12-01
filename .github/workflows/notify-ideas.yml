@@ -27,6 +27,8 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       issues: write
+      # 추천 글감을 docs/content-plan.md 메인 큐에 자동으로 커밋한다(작업142).
+      contents: write
     steps:
       - uses: actions/checkout@v4
         with:
@@ -60,6 +62,35 @@ jobs:
         run: |
           ISSUE_BODY="$(cat issue-body.txt)" npm run check:idea-dupes
 
+      # 🔴 추천 5개를 사람 승인 없이 메인 큐에 (고정: 날짜) 로 올린다(작업142).
+      # 승인이 빠지면 아침 초안 루틴이 고를 게 없어 발행이 0 이 된다(11/06~ 3주 넘게 그랬다).
+      # 규칙(화~금만 · 잠금 해제 2026-12-15 이후만 · 중복 slug 제외)은 src/lib/guides/auto-queue.ts.
+      # 빼고 싶은 글은 content-plan.md 에서 그 줄을 지우면 된다.
+      - name: 추천 글감 자동 큐 등록
+        id: queue
+        env:
+          ISSUE_NUMBER: ${{ steps.issue.outputs.number }}
+        run: |
+          set -euo pipefail
+          ISSUE_BODY="$(cat issue-body.txt)" npm run -s ideas:auto-queue
+          if git diff --quiet docs/content-plan.md; then
+            echo "큐 변경 없음"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/content-plan.md
+          git commit -m "chore(content-plan): 글감 이슈 #${ISSUE_NUMBER} 추천 자동 큐 등록 [vercel skip]"
+          pushed=false
+          for i in 1 2 3 4 5; do
+            if git pull --rebase --autostash origin main && git push origin HEAD:main; then pushed=true; break; fi
+            echo "push 충돌, 재시도 $i/5..."; sleep 5
+          done
+          if [ "$pushed" != true ]; then
+            echo "::error::5회 재시도에도 push 실패 — 추천 글감이 큐에 안 올라갔습니다."
+            exit 1
+          fi
+
       - name: 이슈에 중복 경고 코멘트
         if: steps.dupes.outputs.count != '0' && steps.dupes.outputs.report != ''
         env:
@@ -72,7 +103,12 @@ jobs:
       # 줄 경계를 지키며 3500자 청크로 나눠 순서대로 보내고, 각 응답의 ok 를 확인해
       # 하나라도 실패하면 스텝을 실패시킨다(curl -s 는 실패해도 exit 0 이라 조용히 넘어갔다).
       - name: Send Telegram notification
+        # 큐 등록이 실패해도 알림은 보낸다(실패 사실이 알림에 찍힌다).
+        if: ${{ !cancelled() }}
         env:
+          QUEUE_OUTCOME: ${{ steps.queue.outcome }}
+          QUEUE_ADDED: ${{ steps.queue.outputs.added }}
+          QUEUE_SUMMARY: ${{ steps.queue.outputs.summary }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           ISSUE_URL: ${{ steps.issue.outputs.url }}
@@ -85,7 +121,8 @@ jobs:
             "" \
             "${REPORT}" \
             "" \
-            "고른 글감으로 큐(docs/content-plan.md) 세팅하세요:" \
+            "$(if [ "${QUEUE_OUTCOME}" != success ]; then echo "⚠️ 자동 큐 등록 실패 — 큐(docs/content-plan.md)를 손으로 세팅하세요"; elif [ "${QUEUE_ADDED:-0}" != 0 ]; then printf '✅ 큐에 자동 등록 %s개 (빼려면 content-plan.md 에서 줄 삭제):\n%s' "${QUEUE_ADDED}" "${QUEUE_SUMMARY}"; else echo "큐 자동 등록 0개(잠금 해제 전·월요일·중복은 안 올림)"; fi)" \
+            "" \
             "${ISSUE_URL}")
 
           send() {
