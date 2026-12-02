@@ -255,6 +255,25 @@
         },
         {
           "rank": 14,
+          "teamName": "코벤트리 시티",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/5AgVZc.png?type=f92_88",
+          "matchesPlayed": 13,
+          "wins": 5,
+          "draws": 0,
+          "losses": 8,
+          "goals": 15,
+          "goalsConceded": 24,
+          "goalsDifference": -9,
+          "points": 15,
+          "lastFive": "WLWLW",
+          "streak": {
+            "type": "W",
+            "count": 1
+          },
+          "rankStatus": null
+        },
+        {
+          "rank": 15,
           "teamName": "노팅엄 포레스트",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/15.png?type=f92_88",
           "matchesPlayed": 12,
@@ -273,37 +292,18 @@
           "rankStatus": null
         },
         {
-          "rank": 15,
+          "rank": 16,
           "teamName": "입스위치 타운",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/27.png?type=f92_88",
-          "matchesPlayed": 12,
+          "matchesPlayed": 13,
           "wins": 3,
           "draws": 3,
-          "losses": 6,
+          "losses": 7,
           "goals": 17,
-          "goalsConceded": 24,
-          "goalsDifference": -7,
+          "goalsConceded": 26,
+          "goalsDifference": -9,
           "points": 12,
-          "lastFive": "DLLDD",
-          "streak": {
-            "type": "D",
-            "count": 1
-          },
-          "rankStatus": null
-        },
-        {
-          "rank": 16,
-          "teamName": "코벤트리 시티",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/5AgVZc.png?type=f92_88",
-          "matchesPlayed": 12,
-          "wins": 4,
-          "draws": 0,
-          "losses": 8,
-          "goals": 13,
-          "goalsConceded": 24,
-          "goalsDifference": -11,
-          "points": 12,
-          "lastFive": "LWLWL",
+          "lastFive": "LDLLD",
           "streak": {
             "type": "L",
             "count": 1
@@ -5498,12 +5498,28 @@
       "teams": [
         {
           "rank": 1,
+          "teamName": "휴스턴",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/nba/default/HOU.png?type=f92_88",
+          "gameCount": 22,
+          "win": 17,
+          "lose": 5,
+          "winRate": 0.773,
+          "gameBehind": 0,
+          "lastFive": "",
+          "streak": {
+            "type": "W",
+            "count": 0
+          },
+          "conference": "서부"
+        },
+        {
+          "rank": 1,
           "teamName": "필라델피아",
           "teamLogo": "https://sports-phinf.pstatic.net/team/nba/default/PHI.png?type=f92_88",
-          "gameCount": 21,
-          "win": 16,
+          "gameCount": 22,
+          "win": 17,
           "lose": 5,
-          "winRate": 0.762,
+          "winRate": 0.773,
           "gameBehind": 0,
           "lastFive": "",
           "streak": {
@@ -5513,7 +5529,23 @@
           "conference": "동부"
         },
         {
-          "rank": 1,
+          "rank": 2,
+          "teamName": "마이애미",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/nba/default/MIA.png?type=f92_88",
+          "gameCount": 20,
+          "win": 13,
+          "lose": 7,
+          "winRate": 0.65,
+          "gameBehind": 3,
+          "lastFive": "",
+          "streak": {
+            "type": "W",
+            "count": 0
+          },
+          "conference": "동부"
+        },
+        {
+          "rank": 2,
           "teamName": "샌안토니오",
           "teamLogo": "https://sports-phinf.pstatic.net/team/nba/default/SA.png?type=f92_88",
           "gameCount": 22,
@@ -5529,38 +5561,6 @@
           "conference": "서부"
         },
         {
-          "rank": 2,
-          "teamName": "애틀랜타",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/nba/default/ATL.png?type=f92_88",
-          "gameCount": 19,
-          "win": 13,
-          "lose": 6,
-          "winRate": 0.684,
-          "gameBehind": 2,
-          "lastFive": "",
-          "streak": {
-            "type": "W",
-            "count": 0
-          },
-          "conference": "동부"
-        },
-        {
-          "rank": 2,
-          "teamName": "휴스턴",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/nba/default/HOU.png?type=f92_88",
-          "gameCount": 21,
-          "win": 16,
-          "lose": 5,
-          "winRate": 0.762,
-          "gameBehind": 0.5,
-          "lastFive": "",
-          "streak": {
-            "type": "W",
-            "count": 0
-          },
-          "conference": "서부"
-        },
-        {
           "rank": 3,
           "teamName": "디트로이트",
           "teamLogo": "https://sports-phinf.pstatic.net/team/nba/default/DET.png?type=f92_88",
@@ -5568,7 +5568,7 @@
           "win": 13,
           "lose": 7,
           "winRate": 0.65,
-          "gameBehind": 2.5,
+          "gameBehind": 3,
           "lastFive": "",
           "streak": {
             "type": "W",
@@ -5594,12 +5594,12 @@
         },
         {
           "rank": 4,
-          "teamName": "마이애미",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/nba/default/MIA.png?type=f92_88",
-          "gameCount": 19,
-          "win": 12,
+          "teamName": "애틀랜타",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/nba/default/ATL.png?type=f92_88",
+          "gameCount": 20,
+          "win": 13,
           "lose": 7,
-          "winRate": 0.632,
+          "winRate": 0.65,
           "gameBehind": 3,
           "lastFive": "",
           "streak": {
@@ -5612,11 +5612,11 @@
           "rank": 4,
           "teamName": "미네소타",
           "teamLogo": "https://sports-phinf.pstatic.net/team/nba/default/MIN.png?type=f92_88",
-          "gameCount": 21,
-          "win": 15,
+          "gameCount": 22,
+          "win": 16,
           "lose": 6,
-          "winRate": 0.714,
-          "gameBehind": 1.5,
+          "winRate": 0.727,
+          "gameBehind": 1,
           "lastFive": "",
           "streak": {
             "type": "W",
@@ -5632,7 +5632,7 @@
           "win": 13,
           "lose": 8,
           "winRate": 0.619,
-          "gameBehind": 3,
+          "gameBehind": 3.5,
           "lastFive": "",
           "streak": {
             "type": "W",
@@ -5644,11 +5644,11 @@
           "rank": 5,
           "teamName": "멤피스",
           "teamLogo": "https://sports-phinf.pstatic.net/team/nba/default/MEM.png?type=f92_88",
-          "gameCount": 21,
+          "gameCount": 22,
           "win": 15,
-          "lose": 6,
-          "winRate": 0.714,
-          "gameBehind": 1.5,
+          "lose": 7,
+          "winRate": 0.682,
+          "gameBehind": 2,
           "lastFive": "",
           "streak": {
             "type": "W",
@@ -5660,11 +5660,11 @@
           "rank": 6,
           "teamName": "뉴욕",
           "teamLogo": "https://sports-phinf.pstatic.net/team/nba/default/NY.png?type=f92_88",
-          "gameCount": 20,
+          "gameCount": 21,
           "win": 12,
-          "lose": 8,
-          "winRate": 0.6,
-          "gameBehind": 3.5,
+          "lose": 9,
+          "winRate": 0.571,
+          "gameBehind": 4.5,
           "lastFive": "",
           "streak": {
             "type": "W",
@@ -5676,11 +5676,11 @@
           "rank": 6,
           "teamName": "포틀랜드",
           "teamLogo": "https://sports-phinf.pstatic.net/team/nba/default/POR.png?type=f92_88",
-          "gameCount": 20,
+          "gameCount": 21,
           "win": 14,
-          "lose": 6,
-          "winRate": 0.7,
-          "gameBehind": 2,
+          "lose": 7,
+          "winRate": 0.667,
+          "gameBehind": 2.5,
           "lastFive": "",
           "streak": {
             "type": "W",
@@ -5712,7 +5712,7 @@
           "win": 9,
           "lose": 10,
           "winRate": 0.474,
-          "gameBehind": 6,
+          "gameBehind": 6.5,
           "lastFive": "",
           "streak": {
             "type": "W",
@@ -5724,11 +5724,11 @@
           "rank": 8,
           "teamName": "클리블랜드",
           "teamLogo": "https://sports-phinf.pstatic.net/team/nba/default/CLE.png?type=f92_88",
-          "gameCount": 20,
+          "gameCount": 21,
           "win": 9,
-          "lose": 11,
-          "winRate": 0.45,
-          "gameBehind": 6.5,
+          "lose": 12,
+          "winRate": 0.429,
+          "gameBehind": 7.5,
           "lastFive": "",
           "streak": {
             "type": "W",
@@ -5754,54 +5754,6 @@
         },
         {
           "rank": 9,
-          "teamName": "골든스테이트",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/nba/default/GS.png?type=f92_88",
-          "gameCount": 20,
-          "win": 11,
-          "lose": 9,
-          "winRate": 0.55,
-          "gameBehind": 5,
-          "lastFive": "",
-          "streak": {
-            "type": "W",
-            "count": 0
-          },
-          "conference": "서부"
-        },
-        {
-          "rank": 9,
-          "teamName": "토론토",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/nba/default/TOR.png?type=f92_88",
-          "gameCount": 19,
-          "win": 8,
-          "lose": 11,
-          "winRate": 0.421,
-          "gameBehind": 7,
-          "lastFive": "",
-          "streak": {
-            "type": "W",
-            "count": 0
-          },
-          "conference": "동부"
-        },
-        {
-          "rank": 10,
-          "teamName": "시카고",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/nba/default/CHI.png?type=f92_88",
-          "gameCount": 19,
-          "win": 7,
-          "lose": 12,
-          "winRate": 0.368,
-          "gameBehind": 8,
-          "lastFive": "",
-          "streak": {
-            "type": "W",
-            "count": 0
-          },
-          "conference": "동부"
-        },
-        {
-          "rank": 10,
           "teamName": "오클라호마 시티",
           "teamLogo": "https://sports-phinf.pstatic.net/team/nba/default/OKC.png?type=f92_88",
           "gameCount": 21,
@@ -5817,14 +5769,46 @@
           "conference": "서부"
         },
         {
-          "rank": 11,
-          "teamName": "피닉스",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/nba/default/PHO.png?type=f92_88",
-          "gameCount": 19,
-          "win": 9,
+          "rank": 9,
+          "teamName": "토론토",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/nba/default/TOR.png?type=f92_88",
+          "gameCount": 20,
+          "win": 8,
+          "lose": 12,
+          "winRate": 0.4,
+          "gameBehind": 8,
+          "lastFive": "",
+          "streak": {
+            "type": "W",
+            "count": 0
+          },
+          "conference": "동부"
+        },
+        {
+          "rank": 10,
+          "teamName": "시카고",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/nba/default/CHI.png?type=f92_88",
+          "gameCount": 20,
+          "win": 8,
+          "lose": 12,
+          "winRate": 0.4,
+          "gameBehind": 8,
+          "lastFive": "",
+          "streak": {
+            "type": "W",
+            "count": 0
+          },
+          "conference": "동부"
+        },
+        {
+          "rank": 10,
+          "teamName": "골든스테이트",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/nba/default/GS.png?type=f92_88",
+          "gameCount": 21,
+          "win": 11,
           "lose": 10,
-          "winRate": 0.474,
-          "gameBehind": 6.5,
+          "winRate": 0.524,
+          "gameBehind": 5.5,
           "lastFive": "",
           "streak": {
             "type": "W",
@@ -5834,13 +5818,13 @@
         },
         {
           "rank": 11,
-          "teamName": "워싱턴",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/nba/default/WAS.png?type=f92_88",
+          "teamName": "인디애나",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/nba/default/IND.png?type=f92_88",
           "gameCount": 21,
           "win": 7,
           "lose": 14,
           "winRate": 0.333,
-          "gameBehind": 9,
+          "gameBehind": 9.5,
           "lastFive": "",
           "streak": {
             "type": "W",
@@ -5849,20 +5833,20 @@
           "conference": "동부"
         },
         {
-          "rank": 12,
-          "teamName": "인디애나",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/nba/default/IND.png?type=f92_88",
+          "rank": 11,
+          "teamName": "피닉스",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/nba/default/PHO.png?type=f92_88",
           "gameCount": 20,
-          "win": 6,
-          "lose": 14,
-          "winRate": 0.3,
-          "gameBehind": 9.5,
+          "win": 9,
+          "lose": 11,
+          "winRate": 0.45,
+          "gameBehind": 7,
           "lastFive": "",
           "streak": {
             "type": "W",
             "count": 0
           },
-          "conference": "동부"
+          "conference": "서부"
         },
         {
           "rank": 12,
@@ -5881,6 +5865,22 @@
           "conference": "서부"
         },
         {
+          "rank": 12,
+          "teamName": "워싱턴",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/nba/default/WAS.png?type=f92_88",
+          "gameCount": 21,
+          "win": 7,
+          "lose": 14,
+          "winRate": 0.333,
+          "gameBehind": 9.5,
+          "lastFive": "",
+          "streak": {
+            "type": "W",
+            "count": 0
+          },
+          "conference": "동부"
+        },
+        {
           "rank": 13,
           "teamName": "샬럿",
           "teamLogo": "https://sports-phinf.pstatic.net/team/nba/default/CHA.png?type=f92_88",
@@ -5888,7 +5888,7 @@
           "win": 5,
           "lose": 14,
           "winRate": 0.263,
-          "gameBehind": 10,
+          "gameBehind": 10.5,
           "lastFive": "",
           "streak": {
             "type": "W",
@@ -5900,11 +5900,11 @@
           "rank": 13,
           "teamName": "LA클리퍼스",
           "teamLogo": "https://sports-phinf.pstatic.net/team/nba/default/LAC.png?type=f92_88",
-          "gameCount": 19,
-          "win": 4,
+          "gameCount": 20,
+          "win": 5,
           "lose": 15,
-          "winRate": 0.211,
-          "gameBehind": 11.5,
+          "winRate": 0.25,
+          "gameBehind": 11,
           "lastFive": "",
           "streak": {
             "type": "W",
@@ -5920,7 +5920,7 @@
           "win": 5,
           "lose": 15,
           "winRate": 0.25,
-          "gameBehind": 10.5,
+          "gameBehind": 11,
           "lastFive": "",
           "streak": {
             "type": "W",
@@ -5932,11 +5932,11 @@
           "rank": 14,
           "teamName": "유타",
           "teamLogo": "https://sports-phinf.pstatic.net/team/nba/default/UTA.png?type=f92_88",
-          "gameCount": 21,
-          "win": 4,
+          "gameCount": 22,
+          "win": 5,
           "lose": 17,
-          "winRate": 0.19,
-          "gameBehind": 12.5,
+          "winRate": 0.227,
+          "gameBehind": 12,
           "lastFive": "",
           "streak": {
             "type": "W",
@@ -5952,7 +5952,7 @@
           "win": 4,
           "lose": 18,
           "winRate": 0.182,
-          "gameBehind": 12.5,
+          "gameBehind": 13,
           "lastFive": "",
           "streak": {
             "type": "W",
@@ -6175,15 +6175,15 @@
           "rank": 3,
           "teamName": "BNK 썸",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wkbl/default/11.png?type=f92_88",
-          "gameCount": 8,
-          "win": 4,
+          "gameCount": 9,
+          "win": 5,
           "lose": 4,
-          "winRate": 0.5,
-          "gameBehind": 1.5,
-          "lastFive": "WLWLL",
+          "winRate": 0.556,
+          "gameBehind": 1,
+          "lastFive": "WWLWL",
           "streak": {
             "type": "W",
-            "count": 1
+            "count": 2
           }
         },
         {
@@ -6220,14 +6220,14 @@
           "rank": 6,
           "teamName": "하나은행",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wkbl/default/09.png?type=f92_88",
-          "gameCount": 8,
+          "gameCount": 9,
           "win": 2,
-          "lose": 6,
-          "winRate": 0.25,
-          "gameBehind": 3.5,
-          "lastFive": "WLLWL",
+          "lose": 7,
+          "winRate": 0.222,
+          "gameBehind": 4,
+          "lastFive": "LWLLW",
           "streak": {
-            "type": "W",
+            "type": "L",
             "count": 1
           }
         }
@@ -6260,14 +6260,14 @@
           "rank": 2,
           "teamName": "현대캐피탈",
           "teamLogo": "https://sports-phinf.pstatic.net/team/kovo/default/1005.png?type=f92_88",
-          "gameCount": 8,
-          "win": 5,
+          "gameCount": 9,
+          "win": 6,
           "lose": 3,
-          "points": 15,
-          "setRatio": 1.28571,
-          "lastFive": "LWLWW",
+          "points": 17,
+          "setRatio": 1.3125,
+          "lastFive": "WLWLW",
           "streak": {
-            "type": "L",
+            "type": "W",
             "count": 1
           }
         },
@@ -6320,14 +6320,14 @@
           "rank": 6,
           "teamName": "OK저축은행",
           "teamLogo": "https://sports-phinf.pstatic.net/team/kovo/default/1008.png?type=f92_88",
-          "gameCount": 7,
+          "gameCount": 8,
           "win": 2,
-          "lose": 5,
-          "points": 8,
-          "setRatio": 0.764706,
-          "lastFive": "WLLLL",
+          "lose": 6,
+          "points": 9,
+          "setRatio": 0.75,
+          "lastFive": "LWLLL",
           "streak": {
-            "type": "W",
+            "type": "L",
             "count": 1
           }
         },
@@ -6356,6 +6356,21 @@
       "teams": [
         {
           "rank": 1,
+          "teamName": "한국도로공사",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/wkovo/default/2002.png?type=f92_88",
+          "gameCount": 9,
+          "win": 7,
+          "lose": 2,
+          "points": 21,
+          "setRatio": 2.1,
+          "lastFive": "WLWWW",
+          "streak": {
+            "type": "W",
+            "count": 1
+          }
+        },
+        {
+          "rank": 2,
           "teamName": "GS칼텍스",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wkovo/default/2005.png?type=f92_88",
           "gameCount": 7,
@@ -6367,21 +6382,6 @@
           "streak": {
             "type": "W",
             "count": 5
-          }
-        },
-        {
-          "rank": 2,
-          "teamName": "한국도로공사",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/wkovo/default/2002.png?type=f92_88",
-          "gameCount": 8,
-          "win": 6,
-          "lose": 2,
-          "points": 18,
-          "setRatio": 2,
-          "lastFive": "LWWWW",
-          "streak": {
-            "type": "L",
-            "count": 1
           }
         },
         {
@@ -6433,15 +6433,15 @@
           "rank": 6,
           "teamName": "정관장",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wkovo/default/2003.png?type=f92_88",
-          "gameCount": 7,
+          "gameCount": 8,
           "win": 3,
-          "lose": 4,
+          "lose": 5,
           "points": 8,
-          "setRatio": 0.625,
-          "lastFive": "LLWWL",
+          "setRatio": 0.578947,
+          "lastFive": "LLLWW",
           "streak": {
             "type": "L",
-            "count": 2
+            "count": 3
           }
         },
         {
@@ -6468,5 +6468,5 @@
     "postSeasonStartDate": "2026-09-28",
     "postSeasonEndDate": "2026-10-28"
   },
-  "lastUpdated": "2026-12-01T18:13:35.662Z"
+  "lastUpdated": "2026-12-02T13:56:32.727Z"
 }
