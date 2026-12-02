@@ -176,7 +176,7 @@
 자동 초안은 이 섹션을 고르지 않는다. 새 시즌 개막·중계권 확정 등 시점이 오면 사람이 메인 큐로 올린다.
 
 - (승격됨 → 메인 큐 `jeong-hoo-lee-mlb-broadcast-2026`, 고정 2026-08-13)
-- [ ] 2026-27 해외축구 어디서 보나 — 쿠팡 독점 시대 총정리 (EPL·라리가·분데스·리그1=쿠팡 / 세리에A=미정 / MLS=SPOTV) (slug: overseas-football-2026-27-where-to-watch)
+- [x] 2026-27 해외축구 어디서 보나 — 쿠팡 독점 시대 총정리 (EPL·라리가·분데스·리그1=쿠팡 / 세리에A=미정 / MLS=SPOTV) (slug: overseas-football-2026-27-where-to-watch)
 - [ ] 2026 KBO 중계 보는 법 — 티빙 독점(2031까지)·무료로 보는 법 (slug: kbo-2026-broadcast) — 메인 큐 `kbo-second-half-2026-tving-guide` 발행 후엔 중복, 승격 시 각도 바꿀 것
 - [ ] 프리메라리가(라리가) 중계 보는 법 2026-27 — 쿠팡 (레알·바르사) (slug: laliga-2026-27-broadcast)
 - [ ] 분데스리가 중계 보는 법 2026-27 — 쿠팡 (김민재 뮌헨) (slug: bundesliga-2026-27-broadcast)
