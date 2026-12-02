@@ -4,7 +4,6 @@ import fs from "node:fs";
 import yaml from "js-yaml";
 import {
   AUTO_QUEUE_FROM,
-  isAutoQueueIssue,
   formatQueueLine,
   insertIntoMainQueue,
   isoWeekday,
@@ -42,11 +41,10 @@ test("🔴 월요일도 자동 — `(월, 수동)` 표시가 있어도 올리고
   assert.equal(recs[0].note, "근거 12/13 기사 4건");
 });
 
-test("🔴 새 루틴 이슈만 자동 등록 — 옛 루틴(승인만 헤더)은 무시", () => {
-  assert.equal(isAutoQueueIssue("## ✅ 추천 5개 (자동으로 큐에 등록·발행됨)"), true);
-  assert.equal(isAutoQueueIssue("## ✅ 추천 5개 (이대로 괜찮으면 승인만)"), false);
-  const prompt = fs.readFileSync("docs/routine-prompts/weekly-ideas.md", "utf8");
-  assert.ok(isAutoQueueIssue(prompt), "새 루틴 프롬프트의 추천 헤더에 표시 문구가 있어야 한다");
+test("🔴 오늘 날짜는 올리지 않는다 — 06:30 초안이 이미 지났을 수 있다", () => {
+  const recs = [{ date: "2026-12-14", title: "오늘", slug: "today", note: "" }];
+  assert.equal(planAutoQueue({ recs, today: "2026-12-14", plan: "", published: new Set() }).add.length, 0);
+  assert.equal(planAutoQueue({ recs, today: "2026-12-13", plan: "", published: new Set() }).add.length, 1);
 });
 
 test("요일은 본문이 아니라 날짜로 계산한다", () => {
@@ -58,7 +56,7 @@ test("요일은 본문이 아니라 날짜로 계산한다", () => {
 test("월~금·시작일 이후·미발행·미큐 항목만 올린다", () => {
   const recs = parseRecommendations(BODY);
   const plan = "## ★ 메인 큐\n- [x] 옛 글 (slug: google-kbo)\n\n## 예비\n";
-  const { add, skipped } = planAutoQueue({ recs, today: "2026-12-14", plan, published: new Set(["rays-moneyball"]) });
+  const { add, skipped } = planAutoQueue({ recs, today: "2026-12-13", plan, published: new Set(["rays-moneyball"]) });
   assert.deepEqual(add.map((r) => r.slug), ["monday-post", "man-utd-collapse"]);
   const why = Object.fromEntries(skipped.map((s) => [s.rec.slug, s.reason]));
   assert.match(why["rays-moneyball"], /발행/);
@@ -72,14 +70,14 @@ test("🔴 잠금 해제 전 날짜와 지난 날짜는 올리지 않는다", ()
     { date: "2026-12-11", title: "잠금 중", slug: "locked", note: "" },
     { date: "2026-12-16", title: "지남", slug: "past", note: "" },
   ];
-  const { add } = planAutoQueue({ recs, today: "2026-12-17", plan: "", published: new Set() });
+  const { add } = planAutoQueue({ recs, today: "2026-12-16", plan: "", published: new Set() });
   assert.equal(add.length, 0);
 });
 
 test("같은 날 고정 글이 이미 있으면 그날엔 안 넣는다", () => {
   const recs = [{ date: "2026-12-15", title: "새 글", slug: "new-post", note: "" }];
   const plan = "- [ ] 사람이 박은 글 (slug: human) (고정: 2026-12-15)";
-  assert.equal(planAutoQueue({ recs, today: "2026-12-14", plan, published: new Set() }).add.length, 0);
+  assert.equal(planAutoQueue({ recs, today: "2026-12-13", plan, published: new Set() }).add.length, 0);
 });
 
 test("큐 줄은 루틴·발행 워크플로가 읽는 형식이다 — (slug: x)·(고정: 날짜)", () => {

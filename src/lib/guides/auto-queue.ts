@@ -14,23 +14,13 @@
  * - `AUTO_QUEUE_FROM` 이전 날짜는 버린다 — Vercel 계정이 2026-12-14(월) 04:27 KST 까지 잠겨
  *   배포가 안 된다(이슈 #96). 그날 06:30 초안부터는 배포가 된다. 그 전에 쓴 뉴스형 글은 뜨기도 전에 낡는다.
  * - 이미 큐(content-plan.md)에 있거나 발행된(src/content/guides) slug 는 건너뛴다.
- * - 날짜가 지난 항목은 버린다(이슈가 늦게 열렸을 때).
+ * - **오늘 이전 날짜는 버린다**(오늘 포함). 이슈가 그날 06:30 초안보다 늦게 열리면 그날 글은 아무도 안 쓴다 —
+ *   큐에 남으면 다른 날 순차 항목으로 끌려 나와 낡은 뉴스가 된다. 그래서 글감 이슈는 전날(일요일) 저녁에 연다.
  * - 빼고 싶으면 사람이 content-plan.md 에서 그 줄을 지우면 된다 — 루틴은 큐만 본다.
  */
 
 export const AUTO_QUEUE_FROM = "2026-12-14";
 
-/**
- * 새 글감 루틴(이목 기준·월~금, `docs/routine-prompts/weekly-ideas.md`)이 낸 이슈만 큐에 올린다.
- * 🔴 옛 루틴(claude.ai 에서 사람이 만든 것, 에이전트가 수정·정지 불가)이 월요일 아침에 계속
- * 이슈를 낼 수 있다 — 그 추천은 이목 기준이 없고 초안 루틴보다 늦게 열려서 올리면 안 된다.
- * 새 프롬프트의 추천 헤더에만 이 문구가 있다.
- */
-export const AUTO_QUEUE_MARKER = "자동으로 큐에 등록";
-
-export function isAutoQueueIssue(body: string): boolean {
-  return body.includes(AUTO_QUEUE_MARKER);
-}
 
 export interface Recommendation {
   date: string;
@@ -116,7 +106,7 @@ export function planAutoQueue({ recs, today, plan, published, from = AUTO_QUEUE_
     const wd = isoWeekday(rec.date);
     let reason = "";
     if (rec.date < from) reason = `${from} 이전(배포 잠금 중)`;
-    else if (rec.date < today) reason = "날짜가 지났다";
+    else if (rec.date <= today) reason = "오늘 이전(초안 시각 06:30 이 지났을 수 있다)";
     else if (wd > 5) reason = "주말이다(자동 슬롯 없음)";
     else if (plan.includes(`(slug: ${rec.slug})`)) reason = "이미 큐에 있다";
     else if (published.has(rec.slug)) reason = "이미 발행됐다";

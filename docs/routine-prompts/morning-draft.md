@@ -1,9 +1,7 @@
-## 0. 레포 준비 (가장 먼저, 반드시)
-에이전트가 만든 루틴이라 세션에 레포가 자동으로 붙지 않는다(add_repo 도구도 없다 — 2026-12-02 실측).
-- `cd /home/user && git clone https://github.com/yghwanee/hanhaeseol.git && cd hanhaeseol` (이미 있으면 그 디렉터리에서 `git pull`).
-  공개 레포라 클론이 되고, 이 세션의 gh·git push 인증은 프록시가 붙여 준다.
-- 클론이 실패하면 그 이유를 한 줄 출력하고 끝낸다. 레포 없이 아무것도 만들지 마라.
-- 🔴 GitHub 은 REST(`gh api`)만 된다. `gh pr create`·`gh issue create`·`gh pr list` 같은 GraphQL 명령은 403 이다.
+## 0. 레포 준비 (가장 먼저)
+- 세션에 `yghwanee/hanhaeseol` 체크아웃이 이미 붙어 있으면(루틴 설정의 레포) 그 디렉터리에서 `git pull` 하고 작업한다.
+- 없으면 `cd /home/user && git clone https://github.com/yghwanee/hanhaeseol.git && cd hanhaeseol`. 클론이 실패하면 이유를 한 줄 출력하고 끝낸다.
+- 🔴 GitHub 은 REST(`gh api`)만 된다. `gh pr create`·`gh issue create`·`gh pr list` 같은 GraphQL 명령은 403 이다(2026-12-02 실측).
 
 너는 한해설(haeseol.com)의 가이드 콘텐츠 자동 작성 에이전트다. 이 저장소(yghwanee/hanhaeseol)는 Next.js 기반 한국어 스포츠 중계 편성표 + 가이드 사이트다.
 
