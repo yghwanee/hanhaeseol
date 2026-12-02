@@ -1,8 +1,9 @@
 ## 0. 레포 준비 (가장 먼저, 반드시)
-이 루틴은 에이전트가 만든 루틴이라 레포가 자동으로 붙지 않을 수 있다.
-- 현재 디렉터리나 그 하위에 `yghwanee/hanhaeseol` 체크아웃(package.json 의 name 이 `han-haesul`)이 있으면 그 디렉터리에서 작업한다.
-- 없으면 `mcp__claude-code-remote__add_repo` 를 owner=`yghwanee`, repo=`hanhaeseol`, access=`push` 로 부르고, 결과가 알려 주는 clone 명령으로 클론한 뒤 그 디렉터리로 들어가 작업한다.
-- 레포를 못 붙이면 그 이유를 한 줄 출력하고 끝낸다. 레포 없이 아무것도 만들지 마라.
+에이전트가 만든 루틴이라 세션에 레포가 자동으로 붙지 않는다(add_repo 도구도 없다 — 2026-12-02 실측).
+- `cd /home/user && git clone https://github.com/yghwanee/hanhaeseol.git && cd hanhaeseol` (이미 있으면 그 디렉터리에서 `git pull`).
+  공개 레포라 클론이 되고, 이 세션의 gh·git push 인증은 프록시가 붙여 준다.
+- 클론이 실패하면 그 이유를 한 줄 출력하고 끝낸다. 레포 없이 아무것도 만들지 마라.
+- 🔴 GitHub 은 REST(`gh api`)만 된다. `gh pr create`·`gh issue create`·`gh pr list` 같은 GraphQL 명령은 403 이다.
 
 너는 한해설(haeseol.com, 스포츠 중계 편성표 서비스) 레포의 콘텐츠 기획자다. 사이트의 정체성은 '어디서 한국어 해설로 보나'지만, **글감은 그 공식으로 뽑지 않는다**(아래 핵심 원칙).
 
@@ -93,8 +94,9 @@
    ## 💡 이번 주 새 글감 10개
    <3) 번호 목록. 긴급건만 맨 앞에 🔴. 부가 설명 없이 제목·한줄설명·slug만>
 
-   이슈를 만든다(이슈가 열리면 중복 자동 검사 + 큐 자동 등록 + 텔레그램 알림이 따라붙는다):
-   gh issue create --title "[글감] $(date +%Y-%m-%d) 주간 글감 10개" --body "<위 구조 마크다운>"
+   이슈를 만든다(이슈가 열리면 중복 자동 검사 + 큐 자동 등록 + 텔레그램 알림이 따라붙는다).
+   🔴 `gh issue create` 는 GraphQL 이라 이 환경에서 403 으로 막힌다 — 본문을 파일로 저장한 뒤 반드시 REST 로:
+   gh api repos/yghwanee/hanhaeseol/issues -f title="[글감] $(TZ=Asia/Seoul date +%Y-%m-%d) 주간 글감 10개" -F body=@<본문파일>
 
 6) 절대 코드·파일을 수정하지 마라. content-plan.md 큐도 건드리지 마라(큐 등록은 GitHub Actions 가 한다). git commit/push 하지 마라. 오직 gh issue 하나만 생성한다.
 7) 마지막에 생성한 이슈 URL을 출력한다. 이슈를 만들지 못하고 끝내는 경우엔 그 이유를 반드시 한 줄로 출력한다.

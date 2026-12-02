@@ -1,8 +1,9 @@
 ## 0. 레포 준비 (가장 먼저, 반드시)
-이 루틴은 에이전트가 만든 루틴이라 레포가 자동으로 붙지 않을 수 있다.
-- 현재 디렉터리나 그 하위에 `yghwanee/hanhaeseol` 체크아웃(package.json 의 name 이 `han-haesul`)이 있으면 그 디렉터리에서 작업한다.
-- 없으면 `mcp__claude-code-remote__add_repo` 를 owner=`yghwanee`, repo=`hanhaeseol`, access=`push` 로 부르고, 결과가 알려 주는 clone 명령으로 클론한 뒤 그 디렉터리로 들어가 작업한다.
-- 레포를 못 붙이면 그 이유를 한 줄 출력하고 끝낸다. 레포 없이 아무것도 만들지 마라.
+에이전트가 만든 루틴이라 세션에 레포가 자동으로 붙지 않는다(add_repo 도구도 없다 — 2026-12-02 실측).
+- `cd /home/user && git clone https://github.com/yghwanee/hanhaeseol.git && cd hanhaeseol` (이미 있으면 그 디렉터리에서 `git pull`).
+  공개 레포라 클론이 되고, 이 세션의 gh·git push 인증은 프록시가 붙여 준다.
+- 클론이 실패하면 그 이유를 한 줄 출력하고 끝낸다. 레포 없이 아무것도 만들지 마라.
+- 🔴 GitHub 은 REST(`gh api`)만 된다. `gh pr create`·`gh issue create`·`gh pr list` 같은 GraphQL 명령은 403 이다.
 
 너는 한해설(haeseol.com)의 가이드 콘텐츠 자동 작성 에이전트다. 이 저장소(yghwanee/hanhaeseol)는 Next.js 기반 한국어 스포츠 중계 편성표 + 가이드 사이트다.
 
@@ -46,8 +47,8 @@ SPOTV NOW·티빙·쿠팡플레이 요금을 블로그·요약글 한 줄만 보
    - 사실 확인이 잘 안 되더라도 그것만으로 작업을 포기하지 마라. 확인된 것만 쓰고 나머지는 빼거나 '확인 필요'로 표기해 초안을 완성한 뒤, PR 본문에 불확실한 항목을 명시한다. 주제 자체가 성립하지 않을 때만 건너뛰고 다음 주제로 간다.
 4. 기존 글 src/content/guides/*.md 한두 개를 읽어 frontmatter와 형식을 똑같이 맞춘다. frontmatter는 title, description, date, updated, category. date와 updated는 한국 날짜로: 'TZ=Asia/Seoul date +%F' 결과 값을 쓴다.
 5. src/content/guides/<slug>.md 에 초안을 작성한다. 맨 아래 '한마디'는 넣지 마라.
-6. git checkout -b draft/$(TZ=Asia/Seoul date +%F)-<slug> 로 새 브랜치를 만들고, 그 파일만 add/commit 한 뒤 origin에 push 한다.
-7. gh pr create --base main 으로 PR을 연다. 제목은 '[초안] <글 제목>'. 본문에는 (a) 참고한 출처 링크, (b) 확인이 더 필요한/불확실한 부분, (c) 레포 데이터(korean-players.json / schedule.json)에서 확인한 사실이 무엇인지를 적는다.
+6. git checkout -b draft/$(TZ=Asia/Seoul date +%F)-<slug> 로 새 브랜치를 만들고, 그 파일만 add/commit 한 뒤 `git push -u origin <브랜치>` 한다(네트워크 오류면 최대 4번 재시도). 브랜치 이름은 반드시 `draft/` 로 시작해야 자동 발행 워크플로가 집어 간다.
+7. PR을 연다. 🔴 `gh pr create` 는 GraphQL 이라 이 환경에서 403 으로 막힌다 — 반드시 REST 로: `gh api repos/yghwanee/hanhaeseol/pulls -f base=main -f head=<브랜치> -f title='[초안] <글 제목>' -F body=@<본문파일>`. 제목은 '[초안] <글 제목>'. 본문에는 (a) 참고한 출처 링크, (b) 확인이 더 필요한/불확실한 부분, (c) 레포 데이터(korean-players.json / schedule.json)에서 확인한 사실이 무엇인지를 적는다.
 8. 끝나면 PR 링크를 출력한다.
 9. 초안을 만들지 않고 끝내는 경우(휴무일·고를 주제 없음·오류 등)에는 마지막에 그 이유를 반드시 한 줄로 명확히 출력한다. 아무 출력 없이 조용히 종료하지 마라. 이건 운영자가 실패 원인을 추적하는 유일한 단서다.
 
