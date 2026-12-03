@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T11:26:01.118Z",
+  "lastUpdated": "2026-12-03T21:37:27.131Z",
   "records": {
     "KBO": {
       "삼성": {
@@ -848,6 +848,18 @@
         "lose": 3,
         "draw": 5
       },
+      "토트넘 홋스퍼": {
+        "last5": "WWLWW",
+        "win": 5,
+        "lose": 4,
+        "draw": 4
+      },
+      "토트넘": {
+        "last5": "WWLWW",
+        "win": 5,
+        "lose": 4,
+        "draw": 4
+      },
       "첼시": {
         "last5": "WLLLW",
         "win": 6,
@@ -871,18 +883,6 @@
         "win": 4,
         "lose": 3,
         "draw": 6
-      },
-      "토트넘 홋스퍼": {
-        "last5": "WWLWW",
-        "win": 5,
-        "lose": 4,
-        "draw": 3
-      },
-      "토트넘": {
-        "last5": "WWLWW",
-        "win": 5,
-        "lose": 4,
-        "draw": 3
       },
       "애스턴 빌라": {
         "last5": "WDDDD",
@@ -926,6 +926,12 @@
         "lose": 6,
         "draw": 4
       },
+      "풀럼": {
+        "last5": "LDDDW",
+        "win": 2,
+        "lose": 5,
+        "draw": 6
+      },
       "입스위치 타운": {
         "last5": "LDLLD",
         "win": 3,
@@ -937,12 +943,6 @@
         "win": 3,
         "lose": 7,
         "draw": 3
-      },
-      "풀럼": {
-        "last5": "LDDDW",
-        "win": 2,
-        "lose": 5,
-        "draw": 5
       },
       "선덜랜드": {
         "last5": "LLDWL",
@@ -2933,16 +2933,10 @@
         "wra": 0.8
       },
       "안양 정관장": {
-        "last5": "WWWWW",
+        "last5": "LWWWW",
         "win": 12,
-        "lose": 4,
-        "wra": 0.75
-      },
-      "서울 SK": {
-        "last5": "LWLLW",
-        "win": 7,
-        "lose": 6,
-        "wra": 0.53846154
+        "lose": 5,
+        "wra": 0.70588235
       },
       "원주 DB": {
         "last5": "LLWLW",
@@ -2950,14 +2944,32 @@
         "lose": 8,
         "wra": 0.5
       },
-      "수원 KT": {
-        "last5": "WLLLW",
+      "서울 SK": {
+        "last5": "LLWLL",
         "win": 7,
-        "lose": 9,
-        "wra": 0.4375
+        "lose": 7,
+        "wra": 0.5
       },
       "창원 LG": {
-        "last5": "LWLWL",
+        "last5": "WLWLW",
+        "win": 8,
+        "lose": 9,
+        "wra": 0.47058824
+      },
+      "고양 소노": {
+        "last5": "WWWWL",
+        "win": 8,
+        "lose": 9,
+        "wra": 0.47058824
+      },
+      "소노": {
+        "last5": "WWWWL",
+        "win": 8,
+        "lose": 9,
+        "wra": 0.47058824
+      },
+      "수원 KT": {
+        "last5": "WLLLW",
         "win": 7,
         "lose": 9,
         "wra": 0.4375
@@ -2970,18 +2982,6 @@
       },
       "KCC": {
         "last5": "LWWWW",
-        "win": 7,
-        "lose": 9,
-        "wra": 0.4375
-      },
-      "고양 소노": {
-        "last5": "WWWLL",
-        "win": 7,
-        "lose": 9,
-        "wra": 0.4375
-      },
-      "소노": {
-        "last5": "WWWLL",
         "win": 7,
         "lose": 9,
         "wra": 0.4375
@@ -3206,6 +3206,11 @@
       }
     },
     "V리그": {
+      "한국전력": {
+        "last5": "WLLWW",
+        "win": 6,
+        "lose": 3
+      },
       "삼성화재": {
         "last5": "WWWWW",
         "win": 6,
@@ -3216,15 +3221,10 @@
         "win": 6,
         "lose": 3
       },
-      "한국전력": {
-        "last5": "LLWWW",
-        "win": 5,
-        "lose": 3
-      },
       "대한항공": {
-        "last5": "WWWLL",
+        "last5": "LWWWL",
         "win": 4,
-        "lose": 3
+        "lose": 4
       },
       "우리카드": {
         "last5": "WLLLL",
@@ -3248,13 +3248,13 @@
       },
       "GS칼텍스": {
         "last5": "WWWWW",
-        "win": 6,
+        "win": 7,
         "lose": 1
       },
       "IBK기업은행": {
-        "last5": "WLLLW",
+        "last5": "LWLLL",
         "win": 5,
-        "lose": 3
+        "lose": 4
       },
       "흥국생명": {
         "last5": "WLLLL",

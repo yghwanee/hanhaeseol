@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T11:25:52.905Z",
+  "lastUpdated": "2026-12-03T21:37:19.286Z",
   "byKey": {
     "2026-05-18|denmark|쇠네르위스케|노르셸란": {
       "date": "2026-05-18",
@@ -95188,7 +95188,8 @@
           "player": "자니올로",
           "minute": 67
         }
-      ]
+      ],
+      "highlightVideoId": "nuFJoRWpF-E"
     },
     "2026-11-22|spl|폴커크|세인트 존스턴": {
       "date": "2026-11-22",
@@ -103377,6 +103378,39 @@
       ],
       "highlightVideoId": "XloPV9o_ZB8"
     },
+    "2026-12-03|kbl|창원 LG|안양 정관장": {
+      "date": "2026-12-03",
+      "categoryId": "kbl",
+      "gameId": "202612035070490179",
+      "homeTeam": "창원 LG",
+      "awayTeam": "안양 정관장",
+      "homeScore": 82,
+      "awayScore": 79,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    "2026-12-03|kbl|소노|서울 SK": {
+      "date": "2026-12-03",
+      "categoryId": "kbl",
+      "gameId": "202612036655490178",
+      "homeTeam": "소노",
+      "awayTeam": "서울 SK",
+      "homeScore": 81,
+      "awayScore": 73,
+      "status": "finished",
+      "period": "1차 연장"
+    },
+    "2026-12-03|kovo|대한항공|한국전력": {
+      "date": "2026-12-03",
+      "categoryId": "kovo",
+      "gameId": "20261203023M57",
+      "homeTeam": "대한항공",
+      "awayTeam": "한국전력",
+      "homeScore": 0,
+      "awayScore": 3,
+      "status": "finished",
+      "period": "종료"
+    },
     "2026-12-03|mls|뉴잉글랜드 레볼루션|필라델피아": {
       "date": "2026-12-03",
       "categoryId": "mls",
@@ -103831,6 +103865,17 @@
           "minute": 82
         }
       ]
+    },
+    "2026-12-03|wkovo|GS칼텍스|IBK기업은행": {
+      "date": "2026-12-03",
+      "categoryId": "wkovo",
+      "gameId": "20261203023F58",
+      "homeTeam": "GS칼텍스",
+      "awayTeam": "IBK기업은행",
+      "homeScore": 3,
+      "awayScore": 2,
+      "status": "finished",
+      "period": "종료"
     }
   },
   "results": [
@@ -199021,7 +199066,8 @@
           "player": "자니올로",
           "minute": 67
         }
-      ]
+      ],
+      "highlightVideoId": "nuFJoRWpF-E"
     },
     {
       "date": "2026-11-22",
@@ -207212,6 +207258,39 @@
     },
     {
       "date": "2026-12-03",
+      "categoryId": "kbl",
+      "gameId": "202612035070490179",
+      "homeTeam": "창원 LG",
+      "awayTeam": "안양 정관장",
+      "homeScore": 82,
+      "awayScore": 79,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    {
+      "date": "2026-12-03",
+      "categoryId": "kbl",
+      "gameId": "202612036655490178",
+      "homeTeam": "소노",
+      "awayTeam": "서울 SK",
+      "homeScore": 81,
+      "awayScore": 73,
+      "status": "finished",
+      "period": "1차 연장"
+    },
+    {
+      "date": "2026-12-03",
+      "categoryId": "kovo",
+      "gameId": "20261203023M57",
+      "homeTeam": "대한항공",
+      "awayTeam": "한국전력",
+      "homeScore": 0,
+      "awayScore": 3,
+      "status": "finished",
+      "period": "종료"
+    },
+    {
+      "date": "2026-12-03",
       "categoryId": "mls",
       "gameId": "xiZ9S9YiWrVt5wM",
       "homeTeam": "뉴잉글랜드 레볼루션",
@@ -207664,6 +207743,17 @@
           "minute": 82
         }
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "categoryId": "wkovo",
+      "gameId": "20261203023F58",
+      "homeTeam": "GS칼텍스",
+      "awayTeam": "IBK기업은행",
+      "homeScore": 3,
+      "awayScore": 2,
+      "status": "finished",
+      "period": "종료"
     }
   ]
 }
