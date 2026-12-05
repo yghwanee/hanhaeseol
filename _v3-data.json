@@ -1,0 +1,113 @@
+{
+  "mast": "TODAY",
+  "dateLong": "12월 6일 일요일",
+  "dateShort": "12.06",
+  "hero": {
+    "home": "프로시노네 칼초",
+    "away": "인터 밀란",
+    "league": "세리에A",
+    "when": "새벽 2시, SPOTV NOW"
+  },
+  "slides": [
+    {
+      "kind": "hero",
+      "ball": "soccer"
+    },
+    {
+      "kind": "match",
+      "title": "경기 정보",
+      "ball": "soccer",
+      "matchup": "프로시노네 칼초 vs 인터 밀란",
+      "time": "02:00",
+      "platform": "SPOTV NOW"
+    },
+    {
+      "kind": "list",
+      "title": "KBL 3경기",
+      "ball": "basketball",
+      "rows": [
+        {
+          "time": "14:00",
+          "home": "수원 KT",
+          "away": "부산 KCC",
+          "matchup": "수원 KT vs 부산 KCC",
+          "platform": "tvN SPORTS"
+        },
+        {
+          "time": "14:00",
+          "home": "대구 한국가스공사",
+          "away": "서울 삼성",
+          "matchup": "대구 한국가스공사 vs 서울 삼성",
+          "platform": "티빙"
+        },
+        {
+          "time": "16:30",
+          "home": "원주 DB",
+          "away": "울산 현대모비스",
+          "matchup": "원주 DB vs 울산 현대모비스",
+          "platform": "tvN SPORTS"
+        }
+      ],
+      "more": 0
+    },
+    {
+      "kind": "list",
+      "title": "V리그 2경기",
+      "ball": "volleyball",
+      "rows": [
+        {
+          "time": "13:45",
+          "home": "현대캐피탈",
+          "away": "대한항공",
+          "matchup": "현대캐피탈 vs 대한항공",
+          "platform": "KBS N SPORTS"
+        },
+        {
+          "time": "15:45",
+          "home": "한국도로공사",
+          "away": "GS칼텍스",
+          "matchup": "한국도로공사 vs GS칼텍스",
+          "platform": "SBS Sports"
+        }
+      ],
+      "more": 0
+    },
+    {
+      "kind": "summary",
+      "title": "오늘 한눈에",
+      "ball": "soccer",
+      "rows": [
+        {
+          "time": "02:00",
+          "sport": "축구",
+          "label": "세리에A 1경기"
+        },
+        {
+          "time": "13:45",
+          "sport": "배구",
+          "label": "V리그 2경기"
+        },
+        {
+          "time": "14:00",
+          "sport": "농구",
+          "label": "KBL 3경기"
+        },
+        {
+          "time": "15:50",
+          "sport": "농구",
+          "label": "WKBL 2경기"
+        }
+      ]
+    }
+  ],
+  "color": {
+    "stub": "#D7102B",
+    "acc": "#C80F28",
+    "hero": "#FF6B7D",
+    "bgA": "#3a0b14",
+    "bgB": "#0c0d10"
+  },
+  "photo": "file:///home/runner/work/hanhaeseol/hanhaeseol/templates/instagram/hooks/ChatGPT%20Image%202026%EB%85%84%204%EC%9B%94%2029%EC%9D%BC%20%EC%98%A4%ED%9B%84%2005_22_20.png",
+  "logo": "file:///home/runner/work/hanhaeseol/hanhaeseol/assets/logo.png",
+  "noUrl": false
+}
