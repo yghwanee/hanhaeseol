@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T23:10:58.630Z",
+  "lastUpdated": "2026-12-06T03:20:03.465Z",
   "byKey": {
     "2026-12-05|kbl|창원 LG|대구 한국가스공사": {
       "date": "2026-12-05",
@@ -128,10 +128,10 @@
       "gameId": "2026120508",
       "homeTeam": "디트로이트",
       "awayTeam": "보스턴",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "1쿼터"
+      "homeScore": 103,
+      "awayScore": 117,
+      "status": "finished",
+      "period": "4쿼터"
     },
     "2026-12-06|nba|포틀랜드|멤피스": {
       "date": "2026-12-06",
@@ -139,9 +139,10 @@
       "gameId": "2026120522",
       "homeTeam": "포틀랜드",
       "awayTeam": "멤피스",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled"
+      "homeScore": 9,
+      "awayScore": 6,
+      "status": "live",
+      "period": "1쿼터"
     },
     "2026-12-07|nba|휴스턴|피닉스": {
       "date": "2026-12-07",
@@ -944,7 +945,8 @@
           "player": "해킷 페어차일드",
           "minute": 63
         }
-      ]
+      ],
+      "highlightVideoId": "U5bJ4YTMvKs"
     },
     "2026-12-06|england2|스토크|QPR": {
       "date": "2026-12-06",
@@ -1469,7 +1471,8 @@
           "player": "포베가",
           "minute": 44
         }
-      ]
+      ],
+      "highlightVideoId": "rKic_NFqaUw"
     },
     "2026-12-05|seria|볼로냐|AS 로마": {
       "date": "2026-12-05",
@@ -1487,7 +1490,8 @@
           "player": "포베가",
           "minute": 44
         }
-      ]
+      ],
+      "highlightVideoId": "rKic_NFqaUw"
     },
     "2026-12-05|seria|몬차|코모": {
       "date": "2026-12-05",
@@ -1510,7 +1514,8 @@
           "player": "히카르두 망가스",
           "minute": 56
         }
-      ]
+      ],
+      "highlightVideoId": "tm2U3f0rEZU"
     },
     "2026-12-05|seria|몬차|코모 1907": {
       "date": "2026-12-05",
@@ -1533,7 +1538,8 @@
           "player": "히카르두 망가스",
           "minute": 56
         }
-      ]
+      ],
+      "highlightVideoId": "tm2U3f0rEZU"
     },
     "2026-12-06|seria|프로시노네|인테르": {
       "date": "2026-12-06",
@@ -1588,7 +1594,8 @@
           "minute": 90,
           "addedTime": 1
         }
-      ]
+      ],
+      "highlightVideoId": "6-exBQV9z2I"
     },
     "2026-12-06|seria|프로시노네|인터 밀란": {
       "date": "2026-12-06",
@@ -1643,7 +1650,8 @@
           "minute": 90,
           "addedTime": 1
         }
-      ]
+      ],
+      "highlightVideoId": "6-exBQV9z2I"
     },
     "2026-12-06|seria|프로시노네 칼초|인테르": {
       "date": "2026-12-06",
@@ -1698,7 +1706,8 @@
           "minute": 90,
           "addedTime": 1
         }
-      ]
+      ],
+      "highlightVideoId": "6-exBQV9z2I"
     },
     "2026-12-06|seria|프로시노네 칼초|인터 밀란": {
       "date": "2026-12-06",
@@ -1753,7 +1762,8 @@
           "minute": 90,
           "addedTime": 1
         }
-      ]
+      ],
+      "highlightVideoId": "6-exBQV9z2I"
     },
     "2026-12-06|seria|나폴리|레체": {
       "date": "2026-12-06",
@@ -2289,10 +2299,27 @@
       "gameId": "m0iWH0mmXtPqzUp",
       "homeTeam": "뉴잉글랜드 레볼루션",
       "awayTeam": "콜롬버스",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "해리슨",
+          "minute": 8
+        },
+        {
+          "team": "away",
+          "player": "타피아",
+          "minute": 40
+        },
+        {
+          "team": "home",
+          "player": "카를레스 힐",
+          "minute": 89
+        }
+      ]
     },
     "2026-12-06|mls|뉴잉글랜드 레볼루션|콜롬버스": {
       "date": "2026-12-06",
@@ -2300,10 +2327,27 @@
       "gameId": "m0iWH0mmXtPqzUp",
       "homeTeam": "뉴잉글랜드 레볼루션",
       "awayTeam": "콜롬버스",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "해리슨",
+          "minute": 8
+        },
+        {
+          "team": "away",
+          "player": "타피아",
+          "minute": 40
+        },
+        {
+          "team": "home",
+          "player": "카를레스 힐",
+          "minute": 89
+        }
+      ]
     },
     "2026-12-07|mls|샬럿|신시내티": {
       "date": "2026-12-07",
@@ -3205,10 +3249,10 @@
       "gameId": "2026120508",
       "homeTeam": "디트로이트",
       "awayTeam": "보스턴",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "1쿼터"
+      "homeScore": 103,
+      "awayScore": 117,
+      "status": "finished",
+      "period": "4쿼터"
     },
     {
       "date": "2026-12-06",
@@ -3216,9 +3260,10 @@
       "gameId": "2026120522",
       "homeTeam": "포틀랜드",
       "awayTeam": "멤피스",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled"
+      "homeScore": 9,
+      "awayScore": 6,
+      "status": "live",
+      "period": "1쿼터"
     },
     {
       "date": "2026-12-07",
@@ -3846,7 +3891,8 @@
           "player": "해킷 페어차일드",
           "minute": 63
         }
-      ]
+      ],
+      "highlightVideoId": "U5bJ4YTMvKs"
     },
     {
       "date": "2026-12-06",
@@ -4165,7 +4211,8 @@
           "player": "포베가",
           "minute": 44
         }
-      ]
+      ],
+      "highlightVideoId": "rKic_NFqaUw"
     },
     {
       "date": "2026-12-05",
@@ -4188,7 +4235,8 @@
           "player": "히카르두 망가스",
           "minute": 56
         }
-      ]
+      ],
+      "highlightVideoId": "tm2U3f0rEZU"
     },
     {
       "date": "2026-12-06",
@@ -4243,7 +4291,8 @@
           "minute": 90,
           "addedTime": 1
         }
-      ]
+      ],
+      "highlightVideoId": "6-exBQV9z2I"
     },
     {
       "date": "2026-12-06",
@@ -4690,10 +4739,27 @@
       "gameId": "m0iWH0mmXtPqzUp",
       "homeTeam": "뉴잉글랜드 레볼루션",
       "awayTeam": "콜롬버스",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "해리슨",
+          "minute": 8
+        },
+        {
+          "team": "away",
+          "player": "타피아",
+          "minute": 40
+        },
+        {
+          "team": "home",
+          "player": "카를레스 힐",
+          "minute": 89
+        }
+      ]
     },
     {
       "date": "2026-12-07",
