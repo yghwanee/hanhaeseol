@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T03:35:51.609Z",
+  "lastUpdated": "2026-12-07T15:06:45.977Z",
   "byKey": {
     "2026-05-18|denmark|쇠네르위스케|노르셸란": {
       "date": "2026-05-18",
@@ -104461,7 +104461,8 @@
           "player": "이건희",
           "minute": 64
         }
-      ]
+      ],
+      "highlightVideoId": "tzHoI8IWTIM"
     },
     "2026-12-05|kleague|안양|광주": {
       "date": "2026-12-05",
@@ -104479,7 +104480,8 @@
           "player": "마테우스",
           "minute": 40
         }
-      ]
+      ],
+      "highlightVideoId": "o8lbemn6f88"
     },
     "2026-12-05|kleague|김천|포항": {
       "date": "2026-12-05",
@@ -104518,7 +104520,8 @@
           "minute": 90,
           "addedTime": 3
         }
-      ]
+      ],
+      "highlightVideoId": "9C8Xlf6KEuo"
     },
     "2026-12-05|kleague2|서울E|대구": {
       "date": "2026-12-05",
@@ -104541,7 +104544,8 @@
           "player": "고재현",
           "minute": 65
         }
-      ]
+      ],
+      "highlightVideoId": "08XIFC2gzys"
     },
     "2026-12-05|kovo|우리카드|OK저축은행": {
       "date": "2026-12-05",
@@ -106368,6 +106372,17 @@
       "status": "canceled",
       "period": "경기연기"
     },
+    "2026-12-07|kbl|창원 LG|서울 SK": {
+      "date": "2026-12-07",
+      "categoryId": "kbl",
+      "gameId": "202612075055490188",
+      "homeTeam": "창원 LG",
+      "awayTeam": "서울 SK",
+      "homeScore": 85,
+      "awayScore": 61,
+      "status": "finished",
+      "period": "4쿼터"
+    },
     "2026-12-07|ligue1|스타드 렌|브레스트": {
       "date": "2026-12-07",
       "categoryId": "ligue1",
@@ -106603,6 +106618,17 @@
       "status": "finished",
       "period": "4쿼터"
     },
+    "2026-12-07|nba|덴버|새크라멘토": {
+      "date": "2026-12-07",
+      "categoryId": "nba",
+      "gameId": "2026120607",
+      "homeTeam": "덴버",
+      "awayTeam": "새크라멘토",
+      "homeScore": 115,
+      "awayScore": 102,
+      "status": "finished",
+      "period": "4쿼터"
+    },
     "2026-12-07|primera|아틀레틱|레알 마드리드": {
       "date": "2026-12-07",
       "categoryId": "primera",
@@ -106776,6 +106802,17 @@
           "minute": 83
         }
       ]
+    },
+    "2026-12-07|wkbl|KB스타즈|우리은행 우리WON": {
+      "date": "2026-12-07",
+      "categoryId": "wkbl",
+      "gameId": "202612070470132",
+      "homeTeam": "KB스타즈",
+      "awayTeam": "우리은행 우리WON",
+      "homeScore": 77,
+      "awayScore": 62,
+      "status": "finished",
+      "period": "4쿼터"
     }
   },
   "results": [
@@ -211239,7 +211276,8 @@
           "player": "이건희",
           "minute": 64
         }
-      ]
+      ],
+      "highlightVideoId": "tzHoI8IWTIM"
     },
     {
       "date": "2026-12-05",
@@ -211257,7 +211295,8 @@
           "player": "마테우스",
           "minute": 40
         }
-      ]
+      ],
+      "highlightVideoId": "o8lbemn6f88"
     },
     {
       "date": "2026-12-05",
@@ -211296,7 +211335,8 @@
           "minute": 90,
           "addedTime": 3
         }
-      ]
+      ],
+      "highlightVideoId": "9C8Xlf6KEuo"
     },
     {
       "date": "2026-12-05",
@@ -211319,7 +211359,8 @@
           "player": "고재현",
           "minute": 65
         }
-      ]
+      ],
+      "highlightVideoId": "08XIFC2gzys"
     },
     {
       "date": "2026-12-05",
@@ -213148,6 +213189,17 @@
     },
     {
       "date": "2026-12-07",
+      "categoryId": "kbl",
+      "gameId": "202612075055490188",
+      "homeTeam": "창원 LG",
+      "awayTeam": "서울 SK",
+      "homeScore": 85,
+      "awayScore": 61,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    {
+      "date": "2026-12-07",
       "categoryId": "ligue1",
       "gameId": "L3jgGm2Jlh7QOod",
       "homeTeam": "스타드 렌",
@@ -213383,6 +213435,17 @@
     },
     {
       "date": "2026-12-07",
+      "categoryId": "nba",
+      "gameId": "2026120607",
+      "homeTeam": "덴버",
+      "awayTeam": "새크라멘토",
+      "homeScore": 115,
+      "awayScore": 102,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    {
+      "date": "2026-12-07",
       "categoryId": "primera",
       "gameId": "yiVAABCNZieKzRH",
       "homeTeam": "아틀레틱",
@@ -213554,6 +213617,17 @@
           "minute": 83
         }
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "categoryId": "wkbl",
+      "gameId": "202612070470132",
+      "homeTeam": "KB스타즈",
+      "awayTeam": "우리은행 우리WON",
+      "homeScore": 77,
+      "awayScore": 62,
+      "status": "finished",
+      "period": "4쿼터"
     }
   ]
 }
