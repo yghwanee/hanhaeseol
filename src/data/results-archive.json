@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T06:54:09.620Z",
+  "lastUpdated": "2026-12-09T16:27:52.693Z",
   "byKey": {
     "2026-05-18|denmark|쇠네르위스케|노르셸란": {
       "date": "2026-05-18",
@@ -106208,7 +106208,8 @@
           "player": "맥페이크",
           "minute": 83
         }
-      ]
+      ],
+      "highlightVideoId": "sCKtvo97xU8"
     },
     "2026-12-06|wkbl|신한은행 에스버드|삼성생명 블루밍스": {
       "date": "2026-12-06",
@@ -107310,7 +107311,8 @@
           "minute": 90,
           "addedTime": 5
         }
-      ]
+      ],
+      "highlightVideoId": "ibZxLcZnUl4"
     },
     "2026-12-09|acl|알 아흘리 SFC|샤바브 알 아흘리": {
       "date": "2026-12-09",
@@ -107388,7 +107390,8 @@
           "minute": 90,
           "addedTime": 5
         }
-      ]
+      ],
+      "highlightVideoId": "l0ozjAev4f4"
     },
     "2026-12-09|champs|비킹 FK|페예노르트": {
       "date": "2026-12-09",
@@ -107792,7 +107795,7 @@
         {
           "team": "home",
           "player": "세르베",
-          "minute": 72
+          "minute": 73
         },
         {
           "team": "away",
@@ -107874,6 +107877,54 @@
       ],
       "highlightVideoId": "cXohw7I0jQ8"
     },
+    "2026-12-09|kbl|서울 삼성|KCC": {
+      "date": "2026-12-09",
+      "categoryId": "kbl",
+      "gameId": "202612093560490190",
+      "homeTeam": "서울 삼성",
+      "awayTeam": "KCC",
+      "homeScore": 78,
+      "awayScore": 86,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    "2026-12-09|kleague|서울E|광주": {
+      "date": "2026-12-09",
+      "categoryId": "kleague",
+      "gameId": "2026120931221",
+      "homeTeam": "서울E",
+      "awayTeam": "광주",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "이주혁",
+          "minute": 19
+        },
+        {
+          "team": "away",
+          "player": "백지웅",
+          "minute": 45,
+          "addedTime": 2,
+          "ownGoal": true
+        }
+      ],
+      "highlightVideoId": "spPexOMZ9W0"
+    },
+    "2026-12-09|kovo|OK저축은행|삼성화재": {
+      "date": "2026-12-09",
+      "categoryId": "kovo",
+      "gameId": "20261209023M67",
+      "homeTeam": "OK저축은행",
+      "awayTeam": "삼성화재",
+      "homeScore": 3,
+      "awayScore": 2,
+      "status": "finished",
+      "period": "종료"
+    },
     "2026-12-09|nba|애틀랜타|보스턴": {
       "date": "2026-12-09",
       "categoryId": "nba",
@@ -107895,6 +107946,28 @@
       "awayScore": 109,
       "status": "finished",
       "period": "4쿼터"
+    },
+    "2026-12-09|wkbl|BNK 썸|하나은행": {
+      "date": "2026-12-09",
+      "categoryId": "wkbl",
+      "gameId": "202612090470133",
+      "homeTeam": "BNK 썸",
+      "awayTeam": "하나은행",
+      "homeScore": 53,
+      "awayScore": 69,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    "2026-12-09|wkovo|정관장|SOOP": {
+      "date": "2026-12-09",
+      "categoryId": "wkovo",
+      "gameId": "20261209023F68",
+      "homeTeam": "정관장",
+      "awayTeam": "SOOP",
+      "homeScore": 1,
+      "awayScore": 3,
+      "status": "finished",
+      "period": "종료"
     }
   },
   "results": [
@@ -214105,7 +214178,8 @@
           "player": "맥페이크",
           "minute": 83
         }
-      ]
+      ],
+      "highlightVideoId": "sCKtvo97xU8"
     },
     {
       "date": "2026-12-06",
@@ -215207,7 +215281,8 @@
           "minute": 90,
           "addedTime": 5
         }
-      ]
+      ],
+      "highlightVideoId": "ibZxLcZnUl4"
     },
     {
       "date": "2026-12-09",
@@ -215285,7 +215360,8 @@
           "minute": 90,
           "addedTime": 5
         }
-      ]
+      ],
+      "highlightVideoId": "l0ozjAev4f4"
     },
     {
       "date": "2026-12-09",
@@ -215689,7 +215765,7 @@
         {
           "team": "home",
           "player": "세르베",
-          "minute": 72
+          "minute": 73
         },
         {
           "team": "away",
@@ -215773,6 +215849,54 @@
     },
     {
       "date": "2026-12-09",
+      "categoryId": "kbl",
+      "gameId": "202612093560490190",
+      "homeTeam": "서울 삼성",
+      "awayTeam": "KCC",
+      "homeScore": 78,
+      "awayScore": 86,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    {
+      "date": "2026-12-09",
+      "categoryId": "kleague",
+      "gameId": "2026120931221",
+      "homeTeam": "서울E",
+      "awayTeam": "광주",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "이주혁",
+          "minute": 19
+        },
+        {
+          "team": "away",
+          "player": "백지웅",
+          "minute": 45,
+          "addedTime": 2,
+          "ownGoal": true
+        }
+      ],
+      "highlightVideoId": "spPexOMZ9W0"
+    },
+    {
+      "date": "2026-12-09",
+      "categoryId": "kovo",
+      "gameId": "20261209023M67",
+      "homeTeam": "OK저축은행",
+      "awayTeam": "삼성화재",
+      "homeScore": 3,
+      "awayScore": 2,
+      "status": "finished",
+      "period": "종료"
+    },
+    {
+      "date": "2026-12-09",
       "categoryId": "nba",
       "gameId": "2026120801",
       "homeTeam": "애틀랜타",
@@ -215792,6 +215916,28 @@
       "awayScore": 109,
       "status": "finished",
       "period": "4쿼터"
+    },
+    {
+      "date": "2026-12-09",
+      "categoryId": "wkbl",
+      "gameId": "202612090470133",
+      "homeTeam": "BNK 썸",
+      "awayTeam": "하나은행",
+      "homeScore": 53,
+      "awayScore": 69,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    {
+      "date": "2026-12-09",
+      "categoryId": "wkovo",
+      "gameId": "20261209023F68",
+      "homeTeam": "정관장",
+      "awayTeam": "SOOP",
+      "homeScore": 1,
+      "awayScore": 3,
+      "status": "finished",
+      "period": "종료"
     }
   ]
 }
