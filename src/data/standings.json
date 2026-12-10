@@ -6016,21 +6016,6 @@
         },
         {
           "rank": 3,
-          "teamName": "원주 DB",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/kbl/default/16.png?type=f92_88",
-          "gameCount": 18,
-          "win": 9,
-          "lose": 9,
-          "winRate": 0.5,
-          "gameBehind": 4.5,
-          "lastFive": "WLLLW",
-          "streak": {
-            "type": "W",
-            "count": 1
-          }
-        },
-        {
-          "rank": 3,
           "teamName": "서울 SK",
           "teamLogo": "https://sports-phinf.pstatic.net/team/kbl/default/55.png?type=f92_88",
           "gameCount": 16,
@@ -6039,6 +6024,36 @@
           "winRate": 0.5,
           "gameBehind": 4.5,
           "lastFive": "LWLLW",
+          "streak": {
+            "type": "L",
+            "count": 1
+          }
+        },
+        {
+          "rank": 3,
+          "teamName": "대구 한국가스공사",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/kbl/default/64.png?type=f92_88",
+          "gameCount": 18,
+          "win": 9,
+          "lose": 9,
+          "winRate": 0.5,
+          "gameBehind": 4.5,
+          "lastFive": "WWWLL",
+          "streak": {
+            "type": "W",
+            "count": 3
+          }
+        },
+        {
+          "rank": 5,
+          "teamName": "원주 DB",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/kbl/default/16.png?type=f92_88",
+          "gameCount": 19,
+          "win": 9,
+          "lose": 10,
+          "winRate": 0.47368421,
+          "gameBehind": 5,
+          "lastFive": "LWLLL",
           "streak": {
             "type": "L",
             "count": 1
@@ -6069,21 +6084,6 @@
           "winRate": 0.47368421,
           "gameBehind": 5,
           "lastFive": "WWLLW",
-          "streak": {
-            "type": "W",
-            "count": 2
-          }
-        },
-        {
-          "rank": 7,
-          "teamName": "대구 한국가스공사",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/kbl/default/64.png?type=f92_88",
-          "gameCount": 17,
-          "win": 8,
-          "lose": 9,
-          "winRate": 0.47058824,
-          "gameBehind": 5,
-          "lastFive": "WWLLL",
           "streak": {
             "type": "W",
             "count": 2
@@ -6288,32 +6288,32 @@
         },
         {
           "rank": 4,
-          "teamName": "우리카드",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/kovo/default/1009.png?type=f92_88",
-          "gameCount": 9,
+          "teamName": "대한항공",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/kovo/default/1001.png?type=f92_88",
+          "gameCount": 10,
           "win": 5,
-          "lose": 4,
-          "points": 14,
-          "setRatio": 0.944444,
-          "lastFive": "WWLLL",
+          "lose": 5,
+          "points": 15,
+          "setRatio": 1,
+          "lastFive": "WLLWW",
           "streak": {
             "type": "W",
-            "count": 2
+            "count": 1
           }
         },
         {
           "rank": 5,
-          "teamName": "대한항공",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/kovo/default/1001.png?type=f92_88",
-          "gameCount": 9,
-          "win": 4,
+          "teamName": "우리카드",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/kovo/default/1009.png?type=f92_88",
+          "gameCount": 10,
+          "win": 5,
           "lose": 5,
-          "points": 12,
-          "setRatio": 0.842105,
-          "lastFive": "LLWWW",
+          "points": 14,
+          "setRatio": 0.809524,
+          "lastFive": "LWWLL",
           "streak": {
             "type": "L",
-            "count": 2
+            "count": 1
           }
         },
         {
@@ -6358,15 +6358,15 @@
           "rank": 1,
           "teamName": "GS칼텍스",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wkovo/default/2005.png?type=f92_88",
-          "gameCount": 9,
+          "gameCount": 10,
           "win": 8,
-          "lose": 1,
+          "lose": 2,
           "points": 23,
-          "setRatio": 3.125,
-          "lastFive": "WWWWW",
+          "setRatio": 2.27273,
+          "lastFive": "LWWWW",
           "streak": {
-            "type": "W",
-            "count": 5
+            "type": "L",
+            "count": 1
           }
         },
         {
@@ -6403,15 +6403,15 @@
           "rank": 4,
           "teamName": "현대건설",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wkovo/default/2001.png?type=f92_88",
-          "gameCount": 9,
-          "win": 4,
+          "gameCount": 10,
+          "win": 5,
           "lose": 5,
-          "points": 12,
-          "setRatio": 0.823529,
-          "lastFive": "WLWWW",
+          "points": 15,
+          "setRatio": 1,
+          "lastFive": "WWLWW",
           "streak": {
             "type": "W",
-            "count": 1
+            "count": 2
           }
         },
         {
@@ -6468,5 +6468,5 @@
     "postSeasonStartDate": "2026-09-28",
     "postSeasonEndDate": "2026-10-28"
   },
-  "lastUpdated": "2026-12-10T06:17:28.704Z"
+  "lastUpdated": "2026-12-10T16:01:39.076Z"
 }
