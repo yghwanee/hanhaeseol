@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T06:47:53.624Z",
+  "lastUpdated": "2026-12-10T10:30:55.685Z",
   "byKey": {
     "2026-12-09|kbl|서울 삼성|부산 KCC": {
       "date": "2026-12-09",
@@ -29,10 +29,10 @@
       "gameId": "202612106416490191",
       "homeTeam": "대구 한국가스공사",
       "awayTeam": "원주 DB",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 32,
+      "awayScore": 23,
+      "status": "live",
+      "period": "2쿼터"
     },
     "2026-12-11|kbl|서울 SK|부산 KCC": {
       "date": "2026-12-11",
@@ -300,8 +300,8 @@
       "awayTeam": "우리카드",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "status": "live",
+      "period": "1세트"
     },
     "2026-12-11|kovo|KB손해보험|현대캐피탈": {
       "date": "2026-12-11",
@@ -332,9 +332,9 @@
       "homeTeam": "GS칼텍스",
       "awayTeam": "현대건설",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "awayScore": 1,
+      "status": "live",
+      "period": "1세트"
     },
     "2026-12-11|wkovo|흥국생명|한국도로공사": {
       "date": "2026-12-11",
@@ -2452,7 +2452,8 @@
           "player": "루푸",
           "minute": 84
         }
-      ]
+      ],
+      "highlightVideoId": "I1jIf0AYxZI"
     }
   },
   "results": [
@@ -2473,10 +2474,10 @@
       "gameId": "202612106416490191",
       "homeTeam": "대구 한국가스공사",
       "awayTeam": "원주 DB",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 32,
+      "awayScore": 23,
+      "status": "live",
+      "period": "2쿼터"
     },
     {
       "date": "2026-12-11",
@@ -2682,8 +2683,8 @@
       "awayTeam": "우리카드",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "status": "live",
+      "period": "1세트"
     },
     {
       "date": "2026-12-11",
@@ -2714,9 +2715,9 @@
       "homeTeam": "GS칼텍스",
       "awayTeam": "현대건설",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "awayScore": 1,
+      "status": "live",
+      "period": "1세트"
     },
     {
       "date": "2026-12-11",
@@ -4173,7 +4174,8 @@
           "player": "루푸",
           "minute": 84
         }
-      ]
+      ],
+      "highlightVideoId": "I1jIf0AYxZI"
     }
   ]
 }
