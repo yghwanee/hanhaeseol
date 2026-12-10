@@ -491,6 +491,25 @@
         },
         {
           "rank": 6,
+          "teamName": "아틀레틱 빌바오",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/26313.png?type=f92_88",
+          "matchesPlayed": 15,
+          "wins": 6,
+          "draws": 5,
+          "losses": 4,
+          "goals": 25,
+          "goalsConceded": 16,
+          "goalsDifference": 9,
+          "points": 23,
+          "lastFive": "WDWLD",
+          "streak": {
+            "type": "W",
+            "count": 1
+          },
+          "rankStatus": "UEFA Conference League Qualifiers"
+        },
+        {
+          "rank": 7,
           "teamName": "레알 소시에다드",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/26308.png?type=f92_88",
           "matchesPlayed": 16,
@@ -506,10 +525,10 @@
             "type": "L",
             "count": 4
           },
-          "rankStatus": "UEFA Conference League Qualifiers"
+          "rankStatus": null
         },
         {
-          "rank": 7,
+          "rank": 8,
           "teamName": "비야레알",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/38295.png?type=f92_88",
           "matchesPlayed": 15,
@@ -524,25 +543,6 @@
           "streak": {
             "type": "W",
             "count": 2
-          },
-          "rankStatus": null
-        },
-        {
-          "rank": 8,
-          "teamName": "아틀레틱 빌바오",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/26313.png?type=f92_88",
-          "matchesPlayed": 15,
-          "wins": 5,
-          "draws": 5,
-          "losses": 4,
-          "goals": 20,
-          "goalsConceded": 16,
-          "goalsDifference": 4,
-          "points": 20,
-          "lastFive": "DWLDW",
-          "streak": {
-            "type": "D",
-            "count": 1
           },
           "rankStatus": null
         },
@@ -629,15 +629,15 @@
           "matchesPlayed": 15,
           "wins": 5,
           "draws": 3,
-          "losses": 6,
+          "losses": 7,
           "goals": 18,
-          "goalsConceded": 23,
-          "goalsDifference": -5,
+          "goalsConceded": 28,
+          "goalsDifference": -10,
           "points": 18,
-          "lastFive": "WWLLW",
+          "lastFive": "LWWLL",
           "streak": {
-            "type": "W",
-            "count": 2
+            "type": "L",
+            "count": 1
           },
           "rankStatus": null
         },
@@ -1872,6 +1872,25 @@
       "teams": [
         {
           "rank": 1,
+          "teamName": "레알 마드리드",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/26303.png?type=f92_88",
+          "matchesPlayed": 6,
+          "wins": 6,
+          "draws": 0,
+          "losses": 0,
+          "goals": 22,
+          "goalsConceded": 10,
+          "goalsDifference": 12,
+          "points": 18,
+          "lastFive": "WWWWW",
+          "streak": {
+            "type": "W",
+            "count": 5
+          },
+          "rankStatus": "8th Finals"
+        },
+        {
+          "rank": 2,
           "teamName": "바르셀로나",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/26300.png?type=f92_88",
           "matchesPlayed": 6,
@@ -1886,25 +1905,6 @@
           "streak": {
             "type": "W",
             "count": 3
-          },
-          "rankStatus": "8th Finals"
-        },
-        {
-          "rank": 2,
-          "teamName": "레알 마드리드",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/26303.png?type=f92_88",
-          "matchesPlayed": 5,
-          "wins": 5,
-          "draws": 0,
-          "losses": 0,
-          "goals": 18,
-          "goalsConceded": 8,
-          "goalsDifference": 10,
-          "points": 15,
-          "lastFive": "WWWWW",
-          "streak": {
-            "type": "W",
-            "count": 5
           },
           "rankStatus": "8th Finals"
         },
@@ -1931,7 +1931,7 @@
           "rank": 4,
           "teamName": "코모",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/2704.png?type=f92_88",
-          "matchesPlayed": 5,
+          "matchesPlayed": 6,
           "wins": 4,
           "draws": 1,
           "losses": 1,
@@ -1939,10 +1939,10 @@
           "goalsConceded": 6,
           "goalsDifference": 14,
           "points": 13,
-          "lastFive": "WWWLW",
+          "lastFive": "DWWWL",
           "streak": {
-            "type": "W",
-            "count": 3
+            "type": "D",
+            "count": 1
           },
           "rankStatus": "8th Finals"
         },
@@ -1950,7 +1950,7 @@
           "rank": 5,
           "teamName": "레알 베티스",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/26314.png?type=f92_88",
-          "matchesPlayed": 5,
+          "matchesPlayed": 6,
           "wins": 4,
           "draws": 1,
           "losses": 1,
@@ -1958,26 +1958,26 @@
           "goalsConceded": 6,
           "goalsDifference": 4,
           "points": 13,
-          "lastFive": "WLWWW",
+          "lastFive": "DWLWW",
           "streak": {
-            "type": "W",
+            "type": "D",
             "count": 1
           },
           "rankStatus": "8th Finals"
         },
         {
           "rank": 6,
-          "teamName": "리버풀",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/9.png?type=f92_88",
-          "matchesPlayed": 5,
+          "teamName": "보루시아 도르트문트",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/26261.png?type=f92_88",
+          "matchesPlayed": 6,
           "wins": 4,
-          "draws": 0,
+          "draws": 1,
           "losses": 1,
-          "goals": 17,
-          "goalsConceded": 10,
-          "goalsDifference": 7,
-          "points": 12,
-          "lastFive": "WLWWW",
+          "goals": 10,
+          "goalsConceded": 7,
+          "goalsDifference": 3,
+          "points": 13,
+          "lastFive": "WDWWL",
           "streak": {
             "type": "W",
             "count": 1
@@ -1986,19 +1986,19 @@
         },
         {
           "rank": 7,
-          "teamName": "아스널",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/1006.png?type=f92_88",
-          "matchesPlayed": 5,
-          "wins": 3,
-          "draws": 2,
-          "losses": 0,
-          "goals": 9,
-          "goalsConceded": 4,
-          "goalsDifference": 5,
-          "points": 11,
-          "lastFive": "DWDWW",
+          "teamName": "리버풀",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/9.png?type=f92_88",
+          "matchesPlayed": 6,
+          "wins": 4,
+          "draws": 0,
+          "losses": 2,
+          "goals": 18,
+          "goalsConceded": 12,
+          "goalsDifference": 6,
+          "points": 12,
+          "lastFive": "LWLWW",
           "streak": {
-            "type": "D",
+            "type": "L",
             "count": 1
           },
           "rankStatus": "8th Finals"
@@ -2024,6 +2024,25 @@
         },
         {
           "rank": 9,
+          "teamName": "아스널",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/1006.png?type=f92_88",
+          "matchesPlayed": 6,
+          "wins": 3,
+          "draws": 2,
+          "losses": 1,
+          "goals": 11,
+          "goalsConceded": 8,
+          "goalsDifference": 3,
+          "points": 11,
+          "lastFive": "LDWDW",
+          "streak": {
+            "type": "L",
+            "count": 1
+          },
+          "rankStatus": "Play-off"
+        },
+        {
+          "rank": 10,
           "teamName": "애스턴 빌라",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/2.png?type=f92_88",
           "matchesPlayed": 6,
@@ -2042,7 +2061,7 @@
           "rankStatus": "Play-off"
         },
         {
-          "rank": 10,
+          "rank": 11,
           "teamName": "맨체스터 시티",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/11.png?type=f92_88",
           "matchesPlayed": 6,
@@ -2056,25 +2075,6 @@
           "lastFive": "LDWWL",
           "streak": {
             "type": "L",
-            "count": 1
-          },
-          "rankStatus": "Play-off"
-        },
-        {
-          "rank": 11,
-          "teamName": "보루시아 도르트문트",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/26261.png?type=f92_88",
-          "matchesPlayed": 5,
-          "wins": 3,
-          "draws": 1,
-          "losses": 1,
-          "goals": 8,
-          "goalsConceded": 6,
-          "goalsDifference": 2,
-          "points": 10,
-          "lastFive": "DWWLW",
-          "streak": {
-            "type": "D",
             "count": 1
           },
           "rankStatus": "Play-off"
@@ -2102,13 +2102,32 @@
           "rank": 13,
           "teamName": "인테르나치오날레",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/6136.png?type=f92_88",
-          "matchesPlayed": 5,
+          "matchesPlayed": 6,
           "wins": 3,
           "draws": 0,
-          "losses": 2,
-          "goals": 10,
-          "goalsConceded": 6,
-          "goalsDifference": 4,
+          "losses": 3,
+          "goals": 11,
+          "goalsConceded": 8,
+          "goalsDifference": 3,
+          "points": 9,
+          "lastFive": "LWWWL",
+          "streak": {
+            "type": "L",
+            "count": 1
+          },
+          "rankStatus": "Play-off"
+        },
+        {
+          "rank": 14,
+          "teamName": "포르투",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/26264.png?type=f92_88",
+          "matchesPlayed": 6,
+          "wins": 3,
+          "draws": 0,
+          "losses": 3,
+          "goals": 9,
+          "goalsConceded": 8,
+          "goalsDifference": 1,
           "points": 9,
           "lastFive": "WWWLL",
           "streak": {
@@ -2118,7 +2137,7 @@
           "rankStatus": "Play-off"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "teamName": "클럽 브뤼헤",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/26282.png?type=f92_88",
           "matchesPlayed": 6,
@@ -2137,7 +2156,7 @@
           "rankStatus": "Play-off"
         },
         {
-          "rank": 15,
+          "rank": 16,
           "teamName": "비야레알",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/38295.png?type=f92_88",
           "matchesPlayed": 6,
@@ -2156,7 +2175,26 @@
           "rankStatus": "Play-off"
         },
         {
-          "rank": 16,
+          "rank": 17,
+          "teamName": "페네르바체",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/26449.png?type=f92_88",
+          "matchesPlayed": 6,
+          "wins": 2,
+          "draws": 3,
+          "losses": 1,
+          "goals": 9,
+          "goalsConceded": 13,
+          "goalsDifference": -4,
+          "points": 9,
+          "lastFive": "DWWDL",
+          "streak": {
+            "type": "D",
+            "count": 1
+          },
+          "rankStatus": "Play-off"
+        },
+        {
+          "rank": 18,
           "teamName": "바이에른 뮌헨",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/26247.png?type=f92_88",
           "matchesPlayed": 6,
@@ -2175,7 +2213,26 @@
           "rankStatus": "Play-off"
         },
         {
-          "rank": 17,
+          "rank": 19,
+          "teamName": "아틀레티코 마드리드",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/26305.png?type=f92_88",
+          "matchesPlayed": 6,
+          "wins": 2,
+          "draws": 2,
+          "losses": 2,
+          "goals": 7,
+          "goalsConceded": 6,
+          "goalsDifference": 1,
+          "points": 8,
+          "lastFive": "DWLDW",
+          "streak": {
+            "type": "D",
+            "count": 1
+          },
+          "rankStatus": "Play-off"
+        },
+        {
+          "rank": 20,
           "teamName": "맨체스터 유나이티드",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/12.png?type=f92_88",
           "matchesPlayed": 6,
@@ -2194,56 +2251,18 @@
           "rankStatus": "Play-off"
         },
         {
-          "rank": 18,
-          "teamName": "페네르바체",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/26449.png?type=f92_88",
-          "matchesPlayed": 5,
-          "wins": 2,
-          "draws": 2,
-          "losses": 1,
-          "goals": 7,
-          "goalsConceded": 11,
-          "goalsDifference": -4,
-          "points": 8,
-          "lastFive": "WWDLD",
-          "streak": {
-            "type": "W",
-            "count": 2
-          },
-          "rankStatus": "Play-off"
-        },
-        {
-          "rank": 19,
-          "teamName": "슈투트가르트",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/26250.png?type=f92_88",
-          "matchesPlayed": 5,
+          "rank": 21,
+          "teamName": "샤흐타르 도네츠크",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/38299.png?type=f92_88",
+          "matchesPlayed": 6,
           "wins": 2,
           "draws": 1,
-          "losses": 2,
+          "losses": 3,
           "goals": 7,
-          "goalsConceded": 6,
-          "goalsDifference": 1,
-          "points": 7,
-          "lastFive": "LLDWW",
-          "streak": {
-            "type": "L",
-            "count": 2
-          },
-          "rankStatus": "Play-off"
-        },
-        {
-          "rank": 20,
-          "teamName": "아틀레티코 마드리드",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/26305.png?type=f92_88",
-          "matchesPlayed": 5,
-          "wins": 2,
-          "draws": 1,
-          "losses": 2,
-          "goals": 6,
           "goalsConceded": 5,
-          "goalsDifference": 1,
+          "goalsDifference": 2,
           "points": 7,
-          "lastFive": "WLDWL",
+          "lastFive": "WLLLW",
           "streak": {
             "type": "W",
             "count": 1
@@ -2251,18 +2270,37 @@
           "rankStatus": "Play-off"
         },
         {
-          "rank": 21,
-          "teamName": "샤흐타르 도네츠크",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/38299.png?type=f92_88",
-          "matchesPlayed": 5,
+          "rank": 22,
+          "teamName": "LASK 린츠",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/2058.png?type=f92_88",
+          "matchesPlayed": 6,
           "wins": 2,
           "draws": 1,
           "losses": 3,
-          "goals": 4,
-          "goalsConceded": 5,
-          "goalsDifference": -1,
+          "goals": 12,
+          "goalsConceded": 12,
+          "goalsDifference": 0,
           "points": 7,
-          "lastFive": "LLLWD",
+          "lastFive": "DLWWL",
+          "streak": {
+            "type": "D",
+            "count": 1
+          },
+          "rankStatus": "Play-off"
+        },
+        {
+          "rank": 23,
+          "teamName": "슈투트가르트",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/26250.png?type=f92_88",
+          "matchesPlayed": 6,
+          "wins": 2,
+          "draws": 1,
+          "losses": 3,
+          "goals": 7,
+          "goalsConceded": 7,
+          "goalsDifference": 0,
+          "points": 7,
+          "lastFive": "LLLDW",
           "streak": {
             "type": "L",
             "count": 3
@@ -2270,7 +2308,7 @@
           "rankStatus": "Play-off"
         },
         {
-          "rank": 22,
+          "rank": 24,
           "teamName": "바이킹",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/98BGtB.png?type=f92_88",
           "matchesPlayed": 6,
@@ -2289,7 +2327,7 @@
           "rankStatus": "Play-off"
         },
         {
-          "rank": 23,
+          "rank": 25,
           "teamName": "나폴리",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/26370.png?type=f92_88",
           "matchesPlayed": 6,
@@ -2305,10 +2343,10 @@
             "type": "W",
             "count": 1
           },
-          "rankStatus": "Play-off"
+          "rankStatus": null
         },
         {
-          "rank": 24,
+          "rank": 26,
           "teamName": "RB 라이프치히",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/61019.png?type=f92_88",
           "matchesPlayed": 6,
@@ -2324,29 +2362,48 @@
             "type": "D",
             "count": 1
           },
-          "rankStatus": "Play-off"
+          "rankStatus": null
         },
         {
-          "rank": 25,
-          "teamName": "보되 / 글림트",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/656.png?type=f92_88",
-          "matchesPlayed": 5,
+          "rank": 27,
+          "teamName": "릴",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/27372.png?type=f92_88",
+          "matchesPlayed": 6,
           "wins": 2,
           "draws": 1,
-          "losses": 2,
-          "goals": 5,
-          "goalsConceded": 9,
+          "losses": 3,
+          "goals": 7,
+          "goalsConceded": 11,
           "goalsDifference": -4,
           "points": 7,
-          "lastFive": "WDLWL",
+          "lastFive": "WWDLL",
           "streak": {
             "type": "W",
+            "count": 2
+          },
+          "rankStatus": null
+        },
+        {
+          "rank": 28,
+          "teamName": "보되 / 글림트",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/656.png?type=f92_88",
+          "matchesPlayed": 6,
+          "wins": 2,
+          "draws": 1,
+          "losses": 3,
+          "goals": 5,
+          "goalsConceded": 13,
+          "goalsDifference": -8,
+          "points": 7,
+          "lastFive": "LWDLW",
+          "streak": {
+            "type": "L",
             "count": 1
           },
           "rankStatus": null
         },
         {
-          "rank": 26,
+          "rank": 29,
           "teamName": "로마",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/26357.png?type=f92_88",
           "matchesPlayed": 6,
@@ -2365,45 +2422,45 @@
           "rankStatus": null
         },
         {
-          "rank": 27,
-          "teamName": "LASK 린츠",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/2058.png?type=f92_88",
-          "matchesPlayed": 5,
+          "rank": 30,
+          "teamName": "랑스",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/26342.png?type=f92_88",
+          "matchesPlayed": 6,
           "wins": 2,
           "draws": 0,
-          "losses": 3,
-          "goals": 10,
-          "goalsConceded": 10,
-          "goalsDifference": 0,
+          "losses": 4,
+          "goals": 9,
+          "goalsConceded": 19,
+          "goalsDifference": -10,
           "points": 6,
-          "lastFive": "LWWLL",
+          "lastFive": "WLLLL",
           "streak": {
-            "type": "L",
+            "type": "W",
             "count": 1
           },
           "rankStatus": null
         },
         {
-          "rank": 28,
-          "teamName": "포르투",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/26264.png?type=f92_88",
-          "matchesPlayed": 5,
-          "wins": 2,
-          "draws": 0,
+          "rank": 31,
+          "teamName": "아인트호벤",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/2994.png?type=f92_88",
+          "matchesPlayed": 6,
+          "wins": 1,
+          "draws": 2,
           "losses": 3,
-          "goals": 7,
-          "goalsConceded": 7,
-          "goalsDifference": 0,
-          "points": 6,
-          "lastFive": "WWLLL",
+          "goals": 5,
+          "goalsConceded": 10,
+          "goalsDifference": -5,
+          "points": 5,
+          "lastFive": "DLLWL",
           "streak": {
-            "type": "W",
-            "count": 2
+            "type": "D",
+            "count": 1
           },
           "rankStatus": null
         },
         {
-          "rank": 29,
+          "rank": 32,
           "teamName": "슬라비아 프라하",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/7332.png?type=f92_88",
           "matchesPlayed": 6,
@@ -2422,45 +2479,7 @@
           "rankStatus": null
         },
         {
-          "rank": 30,
-          "teamName": "릴",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/27372.png?type=f92_88",
-          "matchesPlayed": 5,
-          "wins": 1,
-          "draws": 1,
-          "losses": 3,
-          "goals": 6,
-          "goalsConceded": 11,
-          "goalsDifference": -5,
-          "points": 4,
-          "lastFive": "WDLLL",
-          "streak": {
-            "type": "W",
-            "count": 1
-          },
-          "rankStatus": null
-        },
-        {
-          "rank": 31,
-          "teamName": "아인트호벤",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/2994.png?type=f92_88",
-          "matchesPlayed": 5,
-          "wins": 1,
-          "draws": 1,
-          "losses": 3,
-          "goals": 4,
-          "goalsConceded": 9,
-          "goalsDifference": -5,
-          "points": 4,
-          "lastFive": "LLWLD",
-          "streak": {
-            "type": "L",
-            "count": 2
-          },
-          "rankStatus": null
-        },
-        {
-          "rank": 32,
+          "rank": 33,
           "teamName": "AEK 아테네",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/6422.png?type=f92_88",
           "matchesPlayed": 6,
@@ -2479,7 +2498,7 @@
           "rankStatus": null
         },
         {
-          "rank": 33,
+          "rank": 34,
           "teamName": "페예노르트",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/26323.png?type=f92_88",
           "matchesPlayed": 6,
@@ -2498,7 +2517,7 @@
           "rankStatus": null
         },
         {
-          "rank": 34,
+          "rank": 35,
           "teamName": "사바하",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/lphWjW.png?type=f92_88",
           "matchesPlayed": 6,
@@ -2517,35 +2536,16 @@
           "rankStatus": null
         },
         {
-          "rank": 35,
-          "teamName": "랑스",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/26342.png?type=f92_88",
-          "matchesPlayed": 5,
-          "wins": 1,
-          "draws": 0,
-          "losses": 4,
-          "goals": 5,
-          "goalsConceded": 19,
-          "goalsDifference": -14,
-          "points": 3,
-          "lastFive": "LLLLW",
-          "streak": {
-            "type": "L",
-            "count": 4
-          },
-          "rankStatus": null
-        },
-        {
           "rank": 36,
           "teamName": "슬로반",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/I3h6Yf.png?type=f92_88",
-          "matchesPlayed": 5,
+          "matchesPlayed": 6,
           "wins": 0,
           "draws": 0,
           "losses": 6,
           "goals": 1,
-          "goalsConceded": 19,
-          "goalsDifference": -18,
+          "goalsConceded": 22,
+          "goalsDifference": -21,
           "points": 0,
           "lastFive": "LLLLL",
           "streak": {
@@ -6468,5 +6468,5 @@
     "postSeasonStartDate": "2026-09-28",
     "postSeasonEndDate": "2026-10-28"
   },
-  "lastUpdated": "2026-12-09T18:32:34.856Z"
+  "lastUpdated": "2026-12-10T06:17:28.704Z"
 }
