@@ -6018,19 +6018,19 @@
           "rank": 3,
           "teamName": "서울 SK",
           "teamLogo": "https://sports-phinf.pstatic.net/team/kbl/default/55.png?type=f92_88",
-          "gameCount": 16,
-          "win": 8,
+          "gameCount": 17,
+          "win": 9,
           "lose": 8,
-          "winRate": 0.5,
-          "gameBehind": 4.5,
-          "lastFive": "LWLLW",
+          "winRate": 0.52941176,
+          "gameBehind": 4,
+          "lastFive": "WLWLL",
           "streak": {
-            "type": "L",
+            "type": "W",
             "count": 1
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
           "teamName": "대구 한국가스공사",
           "teamLogo": "https://sports-phinf.pstatic.net/team/kbl/default/64.png?type=f92_88",
           "gameCount": 18,
@@ -6075,18 +6075,18 @@
           }
         },
         {
-          "rank": 5,
+          "rank": 7,
           "teamName": "부산 KCC",
           "teamLogo": "https://sports-phinf.pstatic.net/team/kbl/default/60.png?type=f92_88",
-          "gameCount": 19,
+          "gameCount": 20,
           "win": 9,
-          "lose": 10,
-          "winRate": 0.47368421,
-          "gameBehind": 5,
-          "lastFive": "WWLLW",
+          "lose": 11,
+          "winRate": 0.45,
+          "gameBehind": 5.5,
+          "lastFive": "LWWLL",
           "streak": {
-            "type": "W",
-            "count": 2
+            "type": "L",
+            "count": 1
           }
         },
         {
@@ -6143,21 +6143,6 @@
       "teams": [
         {
           "rank": 1,
-          "teamName": "삼성생명",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/wkbl/default/03.png?type=f92_88",
-          "gameCount": 11,
-          "win": 7,
-          "lose": 4,
-          "winRate": 0.636,
-          "gameBehind": 0,
-          "lastFive": "WLLWL",
-          "streak": {
-            "type": "W",
-            "count": 1
-          }
-        },
-        {
-          "rank": 1,
           "teamName": "신한은행",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wkbl/default/07.png?type=f92_88",
           "gameCount": 11,
@@ -6172,18 +6157,33 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 2,
           "teamName": "KB스타즈",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wkbl/default/01.png?type=f92_88",
-          "gameCount": 11,
-          "win": 6,
+          "gameCount": 12,
+          "win": 7,
           "lose": 5,
-          "winRate": 0.545,
-          "gameBehind": 1,
+          "winRate": 0.583,
+          "gameBehind": 0.5,
           "lastFive": "WWWWW",
           "streak": {
             "type": "W",
             "count": 5
+          }
+        },
+        {
+          "rank": 2,
+          "teamName": "삼성생명",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/wkbl/default/03.png?type=f92_88",
+          "gameCount": 12,
+          "win": 7,
+          "lose": 5,
+          "winRate": 0.583,
+          "gameBehind": 0.5,
+          "lastFive": "LWLLW",
+          "streak": {
+            "type": "L",
+            "count": 1
           }
         },
         {
@@ -6245,15 +6245,15 @@
           "rank": 1,
           "teamName": "현대캐피탈",
           "teamLogo": "https://sports-phinf.pstatic.net/team/kovo/default/1005.png?type=f92_88",
-          "gameCount": 10,
-          "win": 7,
+          "gameCount": 11,
+          "win": 8,
           "lose": 3,
-          "points": 20,
-          "setRatio": 1.5,
-          "lastFive": "WWLWL",
+          "points": 23,
+          "setRatio": 1.58824,
+          "lastFive": "WWWLW",
           "streak": {
             "type": "W",
-            "count": 2
+            "count": 3
           }
         },
         {
@@ -6335,15 +6335,15 @@
           "rank": 7,
           "teamName": "KB손해보험",
           "teamLogo": "https://sports-phinf.pstatic.net/team/kovo/default/1004.png?type=f92_88",
-          "gameCount": 10,
+          "gameCount": 11,
           "win": 2,
-          "lose": 8,
+          "lose": 9,
           "points": 6,
-          "setRatio": 0.538462,
-          "lastFive": "LWLLW",
+          "setRatio": 0.517241,
+          "lastFive": "LLWLL",
           "streak": {
             "type": "L",
-            "count": 1
+            "count": 2
           }
         }
       ]
@@ -6373,15 +6373,15 @@
           "rank": 2,
           "teamName": "한국도로공사",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wkovo/default/2002.png?type=f92_88",
-          "gameCount": 10,
+          "gameCount": 11,
           "win": 7,
-          "lose": 3,
-          "points": 21,
-          "setRatio": 1.69231,
-          "lastFive": "LWLWW",
+          "lose": 4,
+          "points": 22,
+          "setRatio": 1.5,
+          "lastFive": "LLWLW",
           "streak": {
             "type": "L",
-            "count": 1
+            "count": 2
           }
         },
         {
@@ -6418,14 +6418,14 @@
           "rank": 5,
           "teamName": "흥국생명",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wkovo/default/2004.png?type=f92_88",
-          "gameCount": 10,
-          "win": 4,
+          "gameCount": 11,
+          "win": 5,
           "lose": 6,
-          "points": 12,
-          "setRatio": 0.789474,
-          "lastFive": "LWWLL",
+          "points": 14,
+          "setRatio": 0.857143,
+          "lastFive": "WLWWL",
           "streak": {
-            "type": "L",
+            "type": "W",
             "count": 1
           }
         },
@@ -6468,5 +6468,5 @@
     "postSeasonStartDate": "2026-09-28",
     "postSeasonEndDate": "2026-10-28"
   },
-  "lastUpdated": "2026-12-11T08:06:58.228Z"
+  "lastUpdated": "2026-12-11T17:13:02.999Z"
 }
