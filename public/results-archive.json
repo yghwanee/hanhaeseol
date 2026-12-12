@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T07:40:09.072Z",
+  "lastUpdated": "2026-12-12T11:54:36.736Z",
   "byKey": {
     "2026-05-18|denmark|쇠네르위스케|노르셸란": {
       "date": "2026-05-18",
@@ -104654,7 +104654,8 @@
           "minute": 90,
           "addedTime": 4
         }
-      ]
+      ],
+      "highlightVideoId": "zu-seZjzZFE"
     },
     "2026-12-05|primera|라싱|데포르티보": {
       "date": "2026-12-05",
@@ -105226,7 +105227,8 @@
       "homeScore": 0,
       "awayScore": 0,
       "status": "finished",
-      "period": "경기종료"
+      "period": "경기종료",
+      "highlightVideoId": "-fgymc3Egkw"
     },
     "2026-12-06|epl|브렌트포드|맨시티": {
       "date": "2026-12-06",
@@ -109809,6 +109811,58 @@
       "status": "finished",
       "period": "4쿼터"
     },
+    "2026-12-12|kbl|서울 삼성|원주 DB": {
+      "date": "2026-12-12",
+      "categoryId": "kbl",
+      "gameId": "202612123516490195",
+      "homeTeam": "서울 삼성",
+      "awayTeam": "원주 DB",
+      "homeScore": 73,
+      "awayScore": 92,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    "2026-12-12|kleague|광주|서울E": {
+      "date": "2026-12-12",
+      "categoryId": "kleague",
+      "gameId": "2026121222312",
+      "homeTeam": "광주",
+      "awayTeam": "서울E",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "away",
+          "player": "서진석",
+          "minute": 60
+        },
+        {
+          "team": "home",
+          "player": "반 흐룬스벤",
+          "minute": 90,
+          "addedTime": 1
+        },
+        {
+          "team": "home",
+          "player": "아이데일",
+          "minute": 92
+        }
+      ],
+      "highlightVideoId": "YojzHSiduNU"
+    },
+    "2026-12-12|kovo|한국전력|삼성화재": {
+      "date": "2026-12-12",
+      "categoryId": "kovo",
+      "gameId": "20261212023M73",
+      "homeTeam": "한국전력",
+      "awayTeam": "삼성화재",
+      "homeScore": 2,
+      "awayScore": 3,
+      "status": "finished",
+      "period": "종료"
+    },
     "2026-12-12|ligue1|오세르|툴루즈": {
       "date": "2026-12-12",
       "categoryId": "ligue1",
@@ -109906,6 +109960,28 @@
       "awayScore": 63,
       "status": "finished",
       "period": "4쿼터"
+    },
+    "2026-12-12|wkbl|신한은행 에스버드|BNK 썸": {
+      "date": "2026-12-12",
+      "categoryId": "wkbl",
+      "gameId": "202612120470136",
+      "homeTeam": "신한은행 에스버드",
+      "awayTeam": "BNK 썸",
+      "homeScore": 64,
+      "awayScore": 71,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    "2026-12-12|wkovo|IBK기업은행|SOOP": {
+      "date": "2026-12-12",
+      "categoryId": "wkovo",
+      "gameId": "20261212023F74",
+      "homeTeam": "IBK기업은행",
+      "awayTeam": "SOOP",
+      "homeScore": 3,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "종료"
     }
   },
   "results": [
@@ -214562,7 +214638,8 @@
           "minute": 90,
           "addedTime": 4
         }
-      ]
+      ],
+      "highlightVideoId": "zu-seZjzZFE"
     },
     {
       "date": "2026-12-05",
@@ -215134,7 +215211,8 @@
       "homeScore": 0,
       "awayScore": 0,
       "status": "finished",
-      "period": "경기종료"
+      "period": "경기종료",
+      "highlightVideoId": "-fgymc3Egkw"
     },
     {
       "date": "2026-12-06",
@@ -219719,6 +219797,58 @@
     },
     {
       "date": "2026-12-12",
+      "categoryId": "kbl",
+      "gameId": "202612123516490195",
+      "homeTeam": "서울 삼성",
+      "awayTeam": "원주 DB",
+      "homeScore": 73,
+      "awayScore": 92,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    {
+      "date": "2026-12-12",
+      "categoryId": "kleague",
+      "gameId": "2026121222312",
+      "homeTeam": "광주",
+      "awayTeam": "서울E",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "away",
+          "player": "서진석",
+          "minute": 60
+        },
+        {
+          "team": "home",
+          "player": "반 흐룬스벤",
+          "minute": 90,
+          "addedTime": 1
+        },
+        {
+          "team": "home",
+          "player": "아이데일",
+          "minute": 92
+        }
+      ],
+      "highlightVideoId": "YojzHSiduNU"
+    },
+    {
+      "date": "2026-12-12",
+      "categoryId": "kovo",
+      "gameId": "20261212023M73",
+      "homeTeam": "한국전력",
+      "awayTeam": "삼성화재",
+      "homeScore": 2,
+      "awayScore": 3,
+      "status": "finished",
+      "period": "종료"
+    },
+    {
+      "date": "2026-12-12",
       "categoryId": "ligue1",
       "gameId": "Jp9BxClZz6NDIs4",
       "homeTeam": "오세르",
@@ -219814,6 +219944,28 @@
       "awayScore": 63,
       "status": "finished",
       "period": "4쿼터"
+    },
+    {
+      "date": "2026-12-12",
+      "categoryId": "wkbl",
+      "gameId": "202612120470136",
+      "homeTeam": "신한은행 에스버드",
+      "awayTeam": "BNK 썸",
+      "homeScore": 64,
+      "awayScore": 71,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    {
+      "date": "2026-12-12",
+      "categoryId": "wkovo",
+      "gameId": "20261212023F74",
+      "homeTeam": "IBK기업은행",
+      "awayTeam": "SOOP",
+      "homeScore": 3,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "종료"
     }
   ]
 }

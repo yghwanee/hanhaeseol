@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T07:40:01.054Z",
+  "lastUpdated": "2026-12-12T11:54:27.877Z",
   "byKey": {
     "2026-12-11|kbl|서울 SK|부산 KCC": {
       "date": "2026-12-11",
@@ -62,10 +62,10 @@
       "gameId": "202612123516490195",
       "homeTeam": "서울 삼성",
       "awayTeam": "원주 DB",
-      "homeScore": 2,
-      "awayScore": 8,
-      "status": "live",
-      "period": "1쿼터"
+      "homeScore": 73,
+      "awayScore": 92,
+      "status": "finished",
+      "period": "4쿼터"
     },
     "2026-12-13|kbl|울산 현대모비스|수원 KT": {
       "date": "2026-12-13",
@@ -439,10 +439,10 @@
       "gameId": "202612120470136",
       "homeTeam": "신한은행 에스버드",
       "awayTeam": "BNK 썸",
-      "homeScore": 25,
-      "awayScore": 23,
-      "status": "live",
-      "period": "2쿼터"
+      "homeScore": 64,
+      "awayScore": 71,
+      "status": "finished",
+      "period": "4쿼터"
     },
     "2026-12-12|wkbl|신한은행 에스버드|BNK 썸": {
       "date": "2026-12-12",
@@ -450,10 +450,10 @@
       "gameId": "202612120470136",
       "homeTeam": "신한은행 에스버드",
       "awayTeam": "BNK 썸",
-      "homeScore": 25,
-      "awayScore": 23,
-      "status": "live",
-      "period": "2쿼터"
+      "homeScore": 64,
+      "awayScore": 71,
+      "status": "finished",
+      "period": "4쿼터"
     },
     "2026-12-13|wkbl|하나은행|KB스타즈": {
       "date": "2026-12-13",
@@ -484,9 +484,9 @@
       "homeTeam": "한국전력",
       "awayTeam": "삼성화재",
       "homeScore": 2,
-      "awayScore": 2,
-      "status": "live",
-      "period": "5세트"
+      "awayScore": 3,
+      "status": "finished",
+      "period": "종료"
     },
     "2026-12-13|kovo|대한항공|OK저축은행": {
       "date": "2026-12-13",
@@ -516,10 +516,10 @@
       "gameId": "20261212023F74",
       "homeTeam": "IBK기업은행",
       "awayTeam": "SOOP",
-      "homeScore": 0,
+      "homeScore": 3,
       "awayScore": 1,
-      "status": "live",
-      "period": "2세트"
+      "status": "finished",
+      "period": "종료"
     },
     "2026-12-13|wkovo|정관장|GS칼텍스": {
       "date": "2026-12-13",
@@ -1435,8 +1435,8 @@
       "awayTeam": "서울E",
       "homeScore": 2,
       "awayScore": 1,
-      "status": "live",
-      "period": "연장후반종료",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
@@ -1454,7 +1454,8 @@
           "player": "아이데일",
           "minute": 92
         }
-      ]
+      ],
+      "highlightVideoId": "YojzHSiduNU"
     },
     "2026-12-11|europa|하포엘 브엘셰바|유벤투스": {
       "date": "2026-12-11",
@@ -3088,10 +3089,10 @@
       "gameId": "202612123516490195",
       "homeTeam": "서울 삼성",
       "awayTeam": "원주 DB",
-      "homeScore": 2,
-      "awayScore": 8,
-      "status": "live",
-      "period": "1쿼터"
+      "homeScore": 73,
+      "awayScore": 92,
+      "status": "finished",
+      "period": "4쿼터"
     },
     {
       "date": "2026-12-13",
@@ -3388,10 +3389,10 @@
       "gameId": "202612120470136",
       "homeTeam": "신한은행 에스버드",
       "awayTeam": "BNK 썸",
-      "homeScore": 25,
-      "awayScore": 23,
-      "status": "live",
-      "period": "2쿼터"
+      "homeScore": 64,
+      "awayScore": 71,
+      "status": "finished",
+      "period": "4쿼터"
     },
     {
       "date": "2026-12-13",
@@ -3422,9 +3423,9 @@
       "homeTeam": "한국전력",
       "awayTeam": "삼성화재",
       "homeScore": 2,
-      "awayScore": 2,
-      "status": "live",
-      "period": "5세트"
+      "awayScore": 3,
+      "status": "finished",
+      "period": "종료"
     },
     {
       "date": "2026-12-13",
@@ -3454,10 +3455,10 @@
       "gameId": "20261212023F74",
       "homeTeam": "IBK기업은행",
       "awayTeam": "SOOP",
-      "homeScore": 0,
+      "homeScore": 3,
       "awayScore": 1,
-      "status": "live",
-      "period": "2세트"
+      "status": "finished",
+      "period": "종료"
     },
     {
       "date": "2026-12-13",
@@ -4069,8 +4070,8 @@
       "awayTeam": "서울E",
       "homeScore": 2,
       "awayScore": 1,
-      "status": "live",
-      "period": "연장후반종료",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
@@ -4088,7 +4089,8 @@
           "player": "아이데일",
           "minute": 92
         }
-      ]
+      ],
+      "highlightVideoId": "YojzHSiduNU"
     },
     {
       "date": "2026-12-11",
