@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T10:02:32.516Z",
+  "lastUpdated": "2026-12-14T22:24:17.123Z",
   "records": {
     "KBO": {
       "삼성": {
@@ -830,6 +830,12 @@
         "lose": 2,
         "draw": 7
       },
+      "헐 시티": {
+        "last5": "WWDWW",
+        "win": 6,
+        "lose": 3,
+        "draw": 6
+      },
       "리즈 유나이티드": {
         "last5": "DWLWW",
         "win": 6,
@@ -878,22 +884,16 @@
         "lose": 5,
         "draw": 4
       },
-      "헐 시티": {
-        "last5": "WDWWL",
-        "win": 5,
-        "lose": 3,
-        "draw": 6
-      },
       "토트넘 홋스퍼": {
-        "last5": "DDWWL",
+        "last5": "LDDWW",
         "win": 5,
-        "lose": 4,
+        "lose": 5,
         "draw": 5
       },
       "토트넘": {
-        "last5": "DDWWL",
+        "last5": "LDDWW",
         "win": 5,
-        "lose": 4,
+        "lose": 5,
         "draw": 5
       },
       "에버턴": {
@@ -1066,6 +1066,12 @@
         "lose": 7,
         "draw": 4
       },
+      "에스파뇰": {
+        "last5": "DDDWD",
+        "win": 4,
+        "lose": 6,
+        "draw": 6
+      },
       "바예카노": {
         "last5": "LLWWL",
         "win": 5,
@@ -1078,12 +1084,6 @@
         "lose": 8,
         "draw": 3
       },
-      "에스파뇰": {
-        "last5": "DDWDW",
-        "win": 4,
-        "lose": 6,
-        "draw": 5
-      },
       "발렌시아": {
         "last5": "DWDWL",
         "win": 4,
@@ -1091,16 +1091,16 @@
         "draw": 5
       },
       "셀타 데 비고": {
-        "last5": "LLLDL",
+        "last5": "DLLLD",
         "win": 2,
         "lose": 6,
-        "draw": 7
+        "draw": 8
       },
       "셀타 비고": {
-        "last5": "LLLDL",
+        "last5": "DLLLD",
         "win": 2,
         "lose": 6,
-        "draw": 7
+        "draw": 8
       },
       "레반테": {
         "last5": "DLLDD",
@@ -1195,13 +1195,19 @@
         "draw": 3
       },
       "유벤투스": {
-        "last5": "WLWDW",
+        "last5": "LWLWD",
         "win": 7,
-        "lose": 4,
+        "lose": 5,
         "draw": 3
       },
       "볼로냐": {
         "last5": "LWDDW",
+        "win": 6,
+        "lose": 5,
+        "draw": 4
+      },
+      "아탈란타": {
+        "last5": "WDWDW",
         "win": 6,
         "lose": 5,
         "draw": 4
@@ -1212,16 +1218,10 @@
         "lose": 5,
         "draw": 5
       },
-      "아탈란타": {
-        "last5": "DWDWL",
-        "win": 5,
-        "lose": 5,
-        "draw": 4
-      },
       "제노아": {
-        "last5": "DLWLW",
+        "last5": "LDLWL",
         "win": 5,
-        "lose": 7,
+        "lose": 8,
         "draw": 2
       },
       "칼리아리": {
@@ -1243,8 +1243,8 @@
         "draw": 4
       },
       "몬차": {
-        "last5": "WLWLL",
-        "win": 4,
+        "last5": "WWLWL",
+        "win": 5,
         "lose": 9,
         "draw": 1
       },
@@ -2933,10 +2933,10 @@
         "wra": 0.71428571
       },
       "서울 삼성": {
-        "last5": "LLLWW",
+        "last5": "LLLLW",
         "win": 13,
-        "lose": 6,
-        "wra": 0.68421053
+        "lose": 7,
+        "wra": 0.65
       },
       "서울 SK": {
         "last5": "WWLWL",
@@ -2950,14 +2950,14 @@
         "lose": 9,
         "wra": 0.52631579
       },
+      "창원 LG": {
+        "last5": "WWWLW",
+        "win": 11,
+        "lose": 10,
+        "wra": 0.52380952
+      },
       "원주 DB": {
         "last5": "WLWLL",
-        "win": 10,
-        "lose": 10,
-        "wra": 0.5
-      },
-      "창원 LG": {
-        "last5": "WWLWL",
         "win": 10,
         "lose": 10,
         "wra": 0.5
@@ -3278,18 +3278,6 @@
       }
     },
     "WKBL": {
-      "삼성생명": {
-        "last5": "LWLLW",
-        "win": 7,
-        "lose": 5,
-        "wra": 0.583
-      },
-      "삼성생명 블루밍스": {
-        "last5": "LWLLW",
-        "win": 7,
-        "lose": 5,
-        "wra": 0.583
-      },
       "신한은행": {
         "last5": "LLWLL",
         "win": 7,
@@ -3308,6 +3296,24 @@
         "lose": 6,
         "wra": 0.538
       },
+      "삼성생명": {
+        "last5": "LLWLL",
+        "win": 7,
+        "lose": 6,
+        "wra": 0.538
+      },
+      "삼성생명 블루밍스": {
+        "last5": "LLWLL",
+        "win": 7,
+        "lose": 6,
+        "wra": 0.538
+      },
+      "BNK 썸": {
+        "last5": "WWLLW",
+        "win": 7,
+        "lose": 6,
+        "wra": 0.538
+      },
       "우리은행": {
         "last5": "WLWWL",
         "win": 6,
@@ -3316,12 +3322,6 @@
       },
       "우리은행 우리WON": {
         "last5": "WLWWL",
-        "win": 6,
-        "lose": 6,
-        "wra": 0.5
-      },
-      "BNK 썸": {
-        "last5": "WLLWW",
         "win": 6,
         "lose": 6,
         "wra": 0.5
