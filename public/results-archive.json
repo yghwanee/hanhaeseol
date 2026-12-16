@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T16:44:15.890Z",
+  "lastUpdated": "2026-12-16T03:42:35.013Z",
   "byKey": {
     "2026-05-18|denmark|쇠네르위스케|노르셸란": {
       "date": "2026-05-18",
@@ -104792,7 +104792,8 @@
           "player": "샤이비",
           "minute": 64
         }
-      ]
+      ],
+      "highlightVideoId": "YZradnSYexs"
     },
     "2026-12-06|bundesliga|샬케|도르트문트": {
       "date": "2026-12-06",
@@ -112441,6 +112442,32 @@
       "awayScore": 1,
       "status": "finished",
       "period": "종료"
+    },
+    "2026-12-16|coppaitalia|볼로냐|팔레르모": {
+      "date": "2026-12-16",
+      "categoryId": "coppaitalia",
+      "gameId": "NZEzLdzGyjACL2D",
+      "homeTeam": "볼로냐",
+      "awayTeam": "팔레르모",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
+      "winner": "home",
+      "goals": [
+        {
+          "team": "home",
+          "player": "음방굴라",
+          "minute": 35
+        },
+        {
+          "team": "away",
+          "player": "가브리엘로니",
+          "minute": 62
+        }
+      ],
+      "homePtScore": 2,
+      "awayPtScore": 1
     }
   },
   "results": [
@@ -217235,7 +217262,8 @@
           "player": "샤이비",
           "minute": 64
         }
-      ]
+      ],
+      "highlightVideoId": "YZradnSYexs"
     },
     {
       "date": "2026-12-06",
@@ -224884,6 +224912,32 @@
       "awayScore": 1,
       "status": "finished",
       "period": "종료"
+    },
+    {
+      "date": "2026-12-16",
+      "categoryId": "coppaitalia",
+      "gameId": "NZEzLdzGyjACL2D",
+      "homeTeam": "볼로냐",
+      "awayTeam": "팔레르모",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
+      "winner": "home",
+      "goals": [
+        {
+          "team": "home",
+          "player": "음방굴라",
+          "minute": 35
+        },
+        {
+          "team": "away",
+          "player": "가브리엘로니",
+          "minute": 62
+        }
+      ],
+      "homePtScore": 2,
+      "awayPtScore": 1
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T16:44:13.411Z",
+  "lastUpdated": "2026-12-16T03:42:31.537Z",
   "byKey": {
     "2026-12-15|kbl|서울 SK|수원 KT": {
       "date": "2026-12-15",
@@ -205,9 +205,10 @@
       "gameId": "2026121505",
       "homeTeam": "클리블랜드",
       "awayTeam": "샌안토니오",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled"
+      "homeScore": 111,
+      "awayScore": 112,
+      "status": "live",
+      "period": "4쿼터"
     },
     "2026-12-16|nba|포틀랜드|덴버": {
       "date": "2026-12-16",
@@ -217,7 +218,8 @@
       "awayTeam": "덴버",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled"
+      "status": "scheduled",
+      "period": "1쿼터"
     },
     "2026-12-17|nba|보스턴|워싱턴": {
       "date": "2026-12-17",
@@ -638,10 +640,25 @@
       "gameId": "NZEzLdzGyjACL2D",
       "homeTeam": "볼로냐",
       "awayTeam": "팔레르모",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
+      "winner": "home",
+      "goals": [
+        {
+          "team": "home",
+          "player": "음방굴라",
+          "minute": 35
+        },
+        {
+          "team": "away",
+          "player": "가브리엘로니",
+          "minute": 62
+        }
+      ],
+      "homePtScore": 2,
+      "awayPtScore": 1
     },
     "2026-12-17|coppaitalia|나폴리|피오렌티나": {
       "date": "2026-12-17",
@@ -816,9 +833,10 @@
       "gameId": "2026121505",
       "homeTeam": "클리블랜드",
       "awayTeam": "샌안토니오",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled"
+      "homeScore": 111,
+      "awayScore": 112,
+      "status": "live",
+      "period": "4쿼터"
     },
     {
       "date": "2026-12-16",
@@ -828,7 +846,8 @@
       "awayTeam": "덴버",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled"
+      "status": "scheduled",
+      "period": "1쿼터"
     },
     {
       "date": "2026-12-17",
@@ -1152,10 +1171,25 @@
       "gameId": "NZEzLdzGyjACL2D",
       "homeTeam": "볼로냐",
       "awayTeam": "팔레르모",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
+      "winner": "home",
+      "goals": [
+        {
+          "team": "home",
+          "player": "음방굴라",
+          "minute": 35
+        },
+        {
+          "team": "away",
+          "player": "가브리엘로니",
+          "minute": 62
+        }
+      ],
+      "homePtScore": 2,
+      "awayPtScore": 1
     },
     {
       "date": "2026-12-17",
