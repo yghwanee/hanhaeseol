@@ -1,28 +1,6 @@
 {
-  "lastUpdated": "2026-12-17T14:17:19.756Z",
+  "lastUpdated": "2026-12-17T15:03:21.647Z",
   "byKey": {
-    "2026-12-16|kbl|부산 KCC|안양 정관장": {
-      "date": "2026-12-16",
-      "categoryId": "kbl",
-      "gameId": "2026121660704901101",
-      "homeTeam": "KCC",
-      "awayTeam": "안양 정관장",
-      "homeScore": 90,
-      "awayScore": 80,
-      "status": "finished",
-      "period": "4쿼터"
-    },
-    "2026-12-16|kbl|KCC|안양 정관장": {
-      "date": "2026-12-16",
-      "categoryId": "kbl",
-      "gameId": "2026121660704901101",
-      "homeTeam": "KCC",
-      "awayTeam": "안양 정관장",
-      "homeScore": 90,
-      "awayScore": 80,
-      "status": "finished",
-      "period": "4쿼터"
-    },
     "2026-12-17|kbl|울산 현대모비스|원주 DB": {
       "date": "2026-12-17",
       "categoryId": "kbl",
@@ -56,27 +34,49 @@
       "status": "scheduled",
       "period": "경기전"
     },
-    "2026-12-16|nba|클리블랜드|샌안토니오": {
-      "date": "2026-12-16",
-      "categoryId": "nba",
-      "gameId": "2026121505",
-      "homeTeam": "클리블랜드",
-      "awayTeam": "샌안토니오",
-      "homeScore": 113,
-      "awayScore": 117,
-      "status": "finished",
-      "period": "4쿼터"
+    "2026-12-19|kbl|서울 SK|원주 DB": {
+      "date": "2026-12-19",
+      "categoryId": "kbl",
+      "gameId": "2026121955164901105",
+      "homeTeam": "서울 SK",
+      "awayTeam": "원주 DB",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
     },
-    "2026-12-16|nba|포틀랜드|덴버": {
-      "date": "2026-12-16",
-      "categoryId": "nba",
-      "gameId": "2026121522",
-      "homeTeam": "포틀랜드",
-      "awayTeam": "덴버",
-      "homeScore": 111,
-      "awayScore": 120,
-      "status": "finished",
-      "period": "4쿼터"
+    "2026-12-19|kbl|부산 KCC|울산 현대모비스": {
+      "date": "2026-12-19",
+      "categoryId": "kbl",
+      "gameId": "2026121960104901104",
+      "homeTeam": "KCC",
+      "awayTeam": "울산 현대모비스",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    "2026-12-19|kbl|KCC|울산 현대모비스": {
+      "date": "2026-12-19",
+      "categoryId": "kbl",
+      "gameId": "2026121960104901104",
+      "homeTeam": "KCC",
+      "awayTeam": "울산 현대모비스",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    "2026-12-19|kbl|수원 KT|창원 LG": {
+      "date": "2026-12-19",
+      "categoryId": "kbl",
+      "gameId": "2026121906504901106",
+      "homeTeam": "수원 KT",
+      "awayTeam": "창원 LG",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
     },
     "2026-12-17|nba|보스턴|워싱턴": {
       "date": "2026-12-17",
@@ -295,49 +295,165 @@
       "awayScore": 0,
       "status": "scheduled"
     },
-    "2026-12-16|wkbl|우리은행|신한은행": {
-      "date": "2026-12-16",
-      "categoryId": "wkbl",
-      "gameId": "202612160470139",
-      "homeTeam": "우리은행 우리WON",
-      "awayTeam": "신한은행 에스버드",
-      "homeScore": 59,
-      "awayScore": 73,
-      "status": "finished",
-      "period": "4쿼터"
+    "2026-12-19|nba|워싱턴|뉴욕": {
+      "date": "2026-12-19",
+      "categoryId": "nba",
+      "gameId": "2026121827",
+      "homeTeam": "워싱턴",
+      "awayTeam": "뉴욕",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled"
     },
-    "2026-12-16|wkbl|우리은행|신한은행 에스버드": {
-      "date": "2026-12-16",
-      "categoryId": "wkbl",
-      "gameId": "202612160470139",
-      "homeTeam": "우리은행 우리WON",
-      "awayTeam": "신한은행 에스버드",
-      "homeScore": 59,
-      "awayScore": 73,
-      "status": "finished",
-      "period": "4쿼터"
+    "2026-12-19|nba|토론토|골든스테이트": {
+      "date": "2026-12-19",
+      "categoryId": "nba",
+      "gameId": "2026121828",
+      "homeTeam": "토론토",
+      "awayTeam": "골든스테이트",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled"
     },
-    "2026-12-16|wkbl|우리은행 우리WON|신한은행": {
-      "date": "2026-12-16",
-      "categoryId": "wkbl",
-      "gameId": "202612160470139",
-      "homeTeam": "우리은행 우리WON",
-      "awayTeam": "신한은행 에스버드",
-      "homeScore": 59,
-      "awayScore": 73,
-      "status": "finished",
-      "period": "4쿼터"
+    "2026-12-19|nba|샬럿|오클라호마": {
+      "date": "2026-12-19",
+      "categoryId": "nba",
+      "gameId": "2026121830",
+      "homeTeam": "샬럿",
+      "awayTeam": "오클라호마시티",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled"
     },
-    "2026-12-16|wkbl|우리은행 우리WON|신한은행 에스버드": {
-      "date": "2026-12-16",
-      "categoryId": "wkbl",
-      "gameId": "202612160470139",
-      "homeTeam": "우리은행 우리WON",
-      "awayTeam": "신한은행 에스버드",
-      "homeScore": 59,
-      "awayScore": 73,
-      "status": "finished",
-      "period": "4쿼터"
+    "2026-12-19|nba|샬럿|오클라호마시티": {
+      "date": "2026-12-19",
+      "categoryId": "nba",
+      "gameId": "2026121830",
+      "homeTeam": "샬럿",
+      "awayTeam": "오클라호마시티",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled"
+    },
+    "2026-12-19|nba|보스턴|유타": {
+      "date": "2026-12-19",
+      "categoryId": "nba",
+      "gameId": "2026121802",
+      "homeTeam": "보스턴",
+      "awayTeam": "유타",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled"
+    },
+    "2026-12-19|nba|디트로이트|클리블랜드": {
+      "date": "2026-12-19",
+      "categoryId": "nba",
+      "gameId": "2026121808",
+      "homeTeam": "디트로이트",
+      "awayTeam": "클리블랜드",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled"
+    },
+    "2026-12-19|nba|브루클린|올랜도": {
+      "date": "2026-12-19",
+      "categoryId": "nba",
+      "gameId": "2026121817",
+      "homeTeam": "브루클린",
+      "awayTeam": "올랜도",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled"
+    },
+    "2026-12-19|nba|뉴올리언즈|새크라멘토": {
+      "date": "2026-12-19",
+      "categoryId": "nba",
+      "gameId": "2026121803",
+      "homeTeam": "뉴올리언스",
+      "awayTeam": "새크라멘토",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled"
+    },
+    "2026-12-19|nba|뉴올리언스|새크라멘토": {
+      "date": "2026-12-19",
+      "categoryId": "nba",
+      "gameId": "2026121803",
+      "homeTeam": "뉴올리언스",
+      "awayTeam": "새크라멘토",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled"
+    },
+    "2026-12-19|nba|마이애미|LA클리퍼스": {
+      "date": "2026-12-19",
+      "categoryId": "nba",
+      "gameId": "2026121814",
+      "homeTeam": "마이애미",
+      "awayTeam": "LA 클리퍼스",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled"
+    },
+    "2026-12-19|nba|마이애미|LA 클리퍼스": {
+      "date": "2026-12-19",
+      "categoryId": "nba",
+      "gameId": "2026121814",
+      "homeTeam": "마이애미",
+      "awayTeam": "LA 클리퍼스",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled"
+    },
+    "2026-12-19|nba|밀워키|피닉스": {
+      "date": "2026-12-19",
+      "categoryId": "nba",
+      "gameId": "2026121815",
+      "homeTeam": "밀워키",
+      "awayTeam": "피닉스",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled"
+    },
+    "2026-12-19|nba|미네소타|LA레이커스": {
+      "date": "2026-12-19",
+      "categoryId": "nba",
+      "gameId": "2026121816",
+      "homeTeam": "미네소타",
+      "awayTeam": "LA 레이커스",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled"
+    },
+    "2026-12-19|nba|미네소타|LA 레이커스": {
+      "date": "2026-12-19",
+      "categoryId": "nba",
+      "gameId": "2026121816",
+      "homeTeam": "미네소타",
+      "awayTeam": "LA 레이커스",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled"
+    },
+    "2026-12-19|nba|샌안토니오|시카고": {
+      "date": "2026-12-19",
+      "categoryId": "nba",
+      "gameId": "2026121824",
+      "homeTeam": "샌안토니오",
+      "awayTeam": "시카고",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled"
+    },
+    "2026-12-19|nba|멤피스|휴스턴": {
+      "date": "2026-12-19",
+      "categoryId": "nba",
+      "gameId": "2026121829",
+      "homeTeam": "멤피스",
+      "awayTeam": "휴스턴",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled"
     },
     "2026-12-18|wkbl|삼성생명|하나은행": {
       "date": "2026-12-18",
@@ -361,16 +477,49 @@
       "status": "scheduled",
       "period": "경기전"
     },
-    "2026-12-16|kovo|OK저축은행|KB손해보험": {
-      "date": "2026-12-16",
-      "categoryId": "kovo",
-      "gameId": "20261216023M79",
-      "homeTeam": "OK저축은행",
-      "awayTeam": "KB손해보험",
-      "homeScore": 3,
-      "awayScore": 1,
-      "status": "finished",
-      "period": "종료"
+    "2026-12-19|wkbl|우리은행|BNK 썸": {
+      "date": "2026-12-19",
+      "categoryId": "wkbl",
+      "gameId": "202612190470141",
+      "homeTeam": "우리은행 우리WON",
+      "awayTeam": "BNK 썸",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    "2026-12-19|wkbl|우리은행 우리WON|BNK 썸": {
+      "date": "2026-12-19",
+      "categoryId": "wkbl",
+      "gameId": "202612190470141",
+      "homeTeam": "우리은행 우리WON",
+      "awayTeam": "BNK 썸",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    "2026-12-19|wkbl|신한은행|KB스타즈": {
+      "date": "2026-12-19",
+      "categoryId": "wkbl",
+      "gameId": "202612190470142",
+      "homeTeam": "신한은행 에스버드",
+      "awayTeam": "KB스타즈",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    "2026-12-19|wkbl|신한은행 에스버드|KB스타즈": {
+      "date": "2026-12-19",
+      "categoryId": "wkbl",
+      "gameId": "202612190470142",
+      "homeTeam": "신한은행 에스버드",
+      "awayTeam": "KB스타즈",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
     },
     "2026-12-17|kovo|삼성화재|대한항공": {
       "date": "2026-12-17",
@@ -394,16 +543,16 @@
       "status": "scheduled",
       "period": "경기전"
     },
-    "2026-12-16|wkovo|정관장|흥국생명": {
-      "date": "2026-12-16",
-      "categoryId": "wkovo",
-      "gameId": "20261216023F80",
-      "homeTeam": "정관장",
-      "awayTeam": "흥국생명",
-      "homeScore": 3,
-      "awayScore": 1,
-      "status": "finished",
-      "period": "종료"
+    "2026-12-19|kovo|현대캐피탈|KB손해보험": {
+      "date": "2026-12-19",
+      "categoryId": "kovo",
+      "gameId": "20261219023M85",
+      "homeTeam": "현대캐피탈",
+      "awayTeam": "KB손해보험",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
     },
     "2026-12-17|wkovo|SOOP|GS칼텍스": {
       "date": "2026-12-17",
@@ -427,31 +576,203 @@
       "status": "scheduled",
       "period": "경기전"
     },
-    "2026-12-16|coppaitalia|볼로냐|팔레르모": {
-      "date": "2026-12-16",
-      "categoryId": "coppaitalia",
-      "gameId": "NZEzLdzGyjACL2D",
-      "homeTeam": "볼로냐",
-      "awayTeam": "팔레르모",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "finished",
-      "period": "경기종료",
-      "winner": "home",
-      "goals": [
-        {
-          "team": "home",
-          "player": "음방굴라",
-          "minute": 35
-        },
-        {
-          "team": "away",
-          "player": "가브리엘로니",
-          "minute": 62
-        }
-      ],
-      "homePtScore": 2,
-      "awayPtScore": 1
+    "2026-12-19|wkovo|한국도로공사|흥국생명": {
+      "date": "2026-12-19",
+      "categoryId": "wkovo",
+      "gameId": "20261219023F86",
+      "homeTeam": "한국도로공사",
+      "awayTeam": "흥국생명",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    "2026-12-19|epl|브렌트퍼드|뉴캐슬": {
+      "date": "2026-12-19",
+      "categoryId": "epl",
+      "gameId": "sxpHjyU0pxyErfq",
+      "homeTeam": "브렌트포드",
+      "awayTeam": "뉴캐슬",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    "2026-12-19|epl|브렌트포드|뉴캐슬": {
+      "date": "2026-12-19",
+      "categoryId": "epl",
+      "gameId": "sxpHjyU0pxyErfq",
+      "homeTeam": "브렌트포드",
+      "awayTeam": "뉴캐슬",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    "2026-12-19|england2|웨스트 브롬|셰필드": {
+      "date": "2026-12-19",
+      "categoryId": "england2",
+      "gameId": "jYkv34Kwh9XXFVX",
+      "homeTeam": "웨스트 브롬",
+      "awayTeam": "셰필드",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    "2026-12-19|england2|버밍엄|웨스트햄": {
+      "date": "2026-12-19",
+      "categoryId": "england2",
+      "gameId": "3UtOr2qeEkVjkXY",
+      "homeTeam": "버밍엄",
+      "awayTeam": "웨스트햄",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    "2026-12-19|england2|밀월|찰튼": {
+      "date": "2026-12-19",
+      "categoryId": "england2",
+      "gameId": "CT1WGyDyxNL02xn",
+      "homeTeam": "밀월",
+      "awayTeam": "찰튼",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    "2026-12-19|england2|스완지|프레스턴": {
+      "date": "2026-12-19",
+      "categoryId": "england2",
+      "gameId": "jI5DyEvtyE0BexZ",
+      "homeTeam": "스완지",
+      "awayTeam": "프레스턴",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    "2026-12-19|england2|왓퍼드|볼튼": {
+      "date": "2026-12-19",
+      "categoryId": "england2",
+      "gameId": "SU6emxy2izylINp",
+      "homeTeam": "왓퍼드",
+      "awayTeam": "볼튼",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    "2026-12-19|england2|브리스톨 C|카디프": {
+      "date": "2026-12-19",
+      "categoryId": "england2",
+      "gameId": "ufiuwl88qlJFxqR",
+      "homeTeam": "브리스톨 C",
+      "awayTeam": "카디프",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    "2026-12-19|primera|세비야|라싱": {
+      "date": "2026-12-19",
+      "categoryId": "primera",
+      "gameId": "HbBMAD75AituA6P",
+      "homeTeam": "세비야",
+      "awayTeam": "라싱",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    "2026-12-19|seria|프로시노네|라치오": {
+      "date": "2026-12-19",
+      "categoryId": "seria",
+      "gameId": "S1BvQiRIPGCZVB3",
+      "homeTeam": "프로시노네 칼초",
+      "awayTeam": "라치오",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    "2026-12-19|seria|프로시노네 칼초|라치오": {
+      "date": "2026-12-19",
+      "categoryId": "seria",
+      "gameId": "S1BvQiRIPGCZVB3",
+      "homeTeam": "프로시노네 칼초",
+      "awayTeam": "라치오",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    "2026-12-19|seria|레체|인테르": {
+      "date": "2026-12-19",
+      "categoryId": "seria",
+      "gameId": "Yxr0uMYhWI4zzhq",
+      "homeTeam": "레체",
+      "awayTeam": "인터 밀란",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    "2026-12-19|seria|레체|인터 밀란": {
+      "date": "2026-12-19",
+      "categoryId": "seria",
+      "gameId": "Yxr0uMYhWI4zzhq",
+      "homeTeam": "레체",
+      "awayTeam": "인터 밀란",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    "2026-12-19|seria|사수올로|파르마": {
+      "date": "2026-12-19",
+      "categoryId": "seria",
+      "gameId": "wbYhw9gbFe4zF5C",
+      "homeTeam": "사수올로 칼초",
+      "awayTeam": "파르마 칼초",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    "2026-12-19|seria|사수올로|파르마 칼초": {
+      "date": "2026-12-19",
+      "categoryId": "seria",
+      "gameId": "wbYhw9gbFe4zF5C",
+      "homeTeam": "사수올로 칼초",
+      "awayTeam": "파르마 칼초",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    "2026-12-19|seria|사수올로 칼초|파르마": {
+      "date": "2026-12-19",
+      "categoryId": "seria",
+      "gameId": "wbYhw9gbFe4zF5C",
+      "homeTeam": "사수올로 칼초",
+      "awayTeam": "파르마 칼초",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    "2026-12-19|seria|사수올로 칼초|파르마 칼초": {
+      "date": "2026-12-19",
+      "categoryId": "seria",
+      "gameId": "wbYhw9gbFe4zF5C",
+      "homeTeam": "사수올로 칼초",
+      "awayTeam": "파르마 칼초",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
     },
     "2026-12-17|coppaitalia|나폴리|피오렌티나": {
       "date": "2026-12-17",
@@ -479,6 +800,105 @@
       "homePtScore": 4,
       "awayPtScore": 5,
       "highlightVideoId": "XPdxuhh64HM"
+    },
+    "2026-12-19|bundesliga|바이에른 뮌헨|브레멘": {
+      "date": "2026-12-19",
+      "categoryId": "bundesliga",
+      "gameId": "CFlu6jZwVgZ3zhQ",
+      "homeTeam": "바이에른 뮌헨",
+      "awayTeam": "브레멘",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    "2026-12-19|bundesliga|엘버스베르크|함부르크": {
+      "date": "2026-12-19",
+      "categoryId": "bundesliga",
+      "gameId": "EXQoZVvKygHrffJ",
+      "homeTeam": "엘버스베르크",
+      "awayTeam": "함부르크",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    "2026-12-19|bundesliga|레버쿠젠|프랑크푸르트": {
+      "date": "2026-12-19",
+      "categoryId": "bundesliga",
+      "gameId": "tgmojkPx2sCDGbV",
+      "homeTeam": "레버쿠젠",
+      "awayTeam": "프랑크푸르트",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    "2026-12-19|bundesliga|아우크스부르크|파더보른": {
+      "date": "2026-12-19",
+      "categoryId": "bundesliga",
+      "gameId": "VfP7ySaGM3jymOs",
+      "homeTeam": "아우크스부르크",
+      "awayTeam": "파더보른",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    "2026-12-19|bundesliga|마인츠|쾰른": {
+      "date": "2026-12-19",
+      "categoryId": "bundesliga",
+      "gameId": "WvMgxdfhNp1gz25",
+      "homeTeam": "마인츠",
+      "awayTeam": "쾰른",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    "2026-12-19|mls|화이트캡스|뉴잉글랜드": {
+      "date": "2026-12-19",
+      "categoryId": "mls",
+      "gameId": "AP2WdMig31I6wgT",
+      "homeTeam": "밴쿠버 화이트캡스 FC",
+      "awayTeam": "뉴잉글랜드 레볼루션",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    "2026-12-19|mls|화이트캡스|뉴잉글랜드 레볼루션": {
+      "date": "2026-12-19",
+      "categoryId": "mls",
+      "gameId": "AP2WdMig31I6wgT",
+      "homeTeam": "밴쿠버 화이트캡스 FC",
+      "awayTeam": "뉴잉글랜드 레볼루션",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    "2026-12-19|mls|밴쿠버 화이트캡스 FC|뉴잉글랜드": {
+      "date": "2026-12-19",
+      "categoryId": "mls",
+      "gameId": "AP2WdMig31I6wgT",
+      "homeTeam": "밴쿠버 화이트캡스 FC",
+      "awayTeam": "뉴잉글랜드 레볼루션",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    "2026-12-19|mls|밴쿠버 화이트캡스 FC|뉴잉글랜드 레볼루션": {
+      "date": "2026-12-19",
+      "categoryId": "mls",
+      "gameId": "AP2WdMig31I6wgT",
+      "homeTeam": "밴쿠버 화이트캡스 FC",
+      "awayTeam": "뉴잉글랜드 레볼루션",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
     },
     "2026-12-18|uecl|루가노|신트 트라이덴": {
       "date": "2026-12-18",
@@ -688,20 +1108,31 @@
       "awayScore": 0,
       "status": "scheduled",
       "period": "경기전"
+    },
+    "2026-12-19|eredivisie|텔스타|빌럼 II": {
+      "date": "2026-12-19",
+      "categoryId": "eredivisie",
+      "gameId": "AAivNjB8Bq48KIa",
+      "homeTeam": "텔스타",
+      "awayTeam": "빌럼",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    "2026-12-19|eredivisie|텔스타|빌럼": {
+      "date": "2026-12-19",
+      "categoryId": "eredivisie",
+      "gameId": "AAivNjB8Bq48KIa",
+      "homeTeam": "텔스타",
+      "awayTeam": "빌럼",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
     }
   },
   "results": [
-    {
-      "date": "2026-12-16",
-      "categoryId": "kbl",
-      "gameId": "2026121660704901101",
-      "homeTeam": "KCC",
-      "awayTeam": "안양 정관장",
-      "homeScore": 90,
-      "awayScore": 80,
-      "status": "finished",
-      "period": "4쿼터"
-    },
     {
       "date": "2026-12-17",
       "categoryId": "kbl",
@@ -725,26 +1156,37 @@
       "period": "경기전"
     },
     {
-      "date": "2026-12-16",
-      "categoryId": "nba",
-      "gameId": "2026121505",
-      "homeTeam": "클리블랜드",
-      "awayTeam": "샌안토니오",
-      "homeScore": 113,
-      "awayScore": 117,
-      "status": "finished",
-      "period": "4쿼터"
+      "date": "2026-12-19",
+      "categoryId": "kbl",
+      "gameId": "2026121955164901105",
+      "homeTeam": "서울 SK",
+      "awayTeam": "원주 DB",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
     },
     {
-      "date": "2026-12-16",
-      "categoryId": "nba",
-      "gameId": "2026121522",
-      "homeTeam": "포틀랜드",
-      "awayTeam": "덴버",
-      "homeScore": 111,
-      "awayScore": 120,
-      "status": "finished",
-      "period": "4쿼터"
+      "date": "2026-12-19",
+      "categoryId": "kbl",
+      "gameId": "2026121960104901104",
+      "homeTeam": "KCC",
+      "awayTeam": "울산 현대모비스",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "kbl",
+      "gameId": "2026121906504901106",
+      "homeTeam": "수원 KT",
+      "awayTeam": "창원 LG",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
     },
     {
       "date": "2026-12-17",
@@ -920,15 +1362,124 @@
       "status": "scheduled"
     },
     {
-      "date": "2026-12-16",
-      "categoryId": "wkbl",
-      "gameId": "202612160470139",
-      "homeTeam": "우리은행 우리WON",
-      "awayTeam": "신한은행 에스버드",
-      "homeScore": 59,
-      "awayScore": 73,
-      "status": "finished",
-      "period": "4쿼터"
+      "date": "2026-12-19",
+      "categoryId": "nba",
+      "gameId": "2026121827",
+      "homeTeam": "워싱턴",
+      "awayTeam": "뉴욕",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "nba",
+      "gameId": "2026121828",
+      "homeTeam": "토론토",
+      "awayTeam": "골든스테이트",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "nba",
+      "gameId": "2026121830",
+      "homeTeam": "샬럿",
+      "awayTeam": "오클라호마시티",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "nba",
+      "gameId": "2026121802",
+      "homeTeam": "보스턴",
+      "awayTeam": "유타",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "nba",
+      "gameId": "2026121808",
+      "homeTeam": "디트로이트",
+      "awayTeam": "클리블랜드",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "nba",
+      "gameId": "2026121817",
+      "homeTeam": "브루클린",
+      "awayTeam": "올랜도",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "nba",
+      "gameId": "2026121803",
+      "homeTeam": "뉴올리언스",
+      "awayTeam": "새크라멘토",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "nba",
+      "gameId": "2026121814",
+      "homeTeam": "마이애미",
+      "awayTeam": "LA 클리퍼스",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "nba",
+      "gameId": "2026121815",
+      "homeTeam": "밀워키",
+      "awayTeam": "피닉스",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "nba",
+      "gameId": "2026121816",
+      "homeTeam": "미네소타",
+      "awayTeam": "LA 레이커스",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "nba",
+      "gameId": "2026121824",
+      "homeTeam": "샌안토니오",
+      "awayTeam": "시카고",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "nba",
+      "gameId": "2026121829",
+      "homeTeam": "멤피스",
+      "awayTeam": "휴스턴",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled"
     },
     {
       "date": "2026-12-18",
@@ -942,15 +1493,26 @@
       "period": "경기전"
     },
     {
-      "date": "2026-12-16",
-      "categoryId": "kovo",
-      "gameId": "20261216023M79",
-      "homeTeam": "OK저축은행",
-      "awayTeam": "KB손해보험",
-      "homeScore": 3,
-      "awayScore": 1,
-      "status": "finished",
-      "period": "종료"
+      "date": "2026-12-19",
+      "categoryId": "wkbl",
+      "gameId": "202612190470141",
+      "homeTeam": "우리은행 우리WON",
+      "awayTeam": "BNK 썸",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "wkbl",
+      "gameId": "202612190470142",
+      "homeTeam": "신한은행 에스버드",
+      "awayTeam": "KB스타즈",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
     },
     {
       "date": "2026-12-17",
@@ -975,15 +1537,15 @@
       "period": "경기전"
     },
     {
-      "date": "2026-12-16",
-      "categoryId": "wkovo",
-      "gameId": "20261216023F80",
-      "homeTeam": "정관장",
-      "awayTeam": "흥국생명",
-      "homeScore": 3,
-      "awayScore": 1,
-      "status": "finished",
-      "period": "종료"
+      "date": "2026-12-19",
+      "categoryId": "kovo",
+      "gameId": "20261219023M85",
+      "homeTeam": "현대캐피탈",
+      "awayTeam": "KB손해보험",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
     },
     {
       "date": "2026-12-17",
@@ -1008,30 +1570,136 @@
       "period": "경기전"
     },
     {
-      "date": "2026-12-16",
-      "categoryId": "coppaitalia",
-      "gameId": "NZEzLdzGyjACL2D",
-      "homeTeam": "볼로냐",
-      "awayTeam": "팔레르모",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "finished",
-      "period": "경기종료",
-      "winner": "home",
-      "goals": [
-        {
-          "team": "home",
-          "player": "음방굴라",
-          "minute": 35
-        },
-        {
-          "team": "away",
-          "player": "가브리엘로니",
-          "minute": 62
-        }
-      ],
-      "homePtScore": 2,
-      "awayPtScore": 1
+      "date": "2026-12-19",
+      "categoryId": "wkovo",
+      "gameId": "20261219023F86",
+      "homeTeam": "한국도로공사",
+      "awayTeam": "흥국생명",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "epl",
+      "gameId": "sxpHjyU0pxyErfq",
+      "homeTeam": "브렌트포드",
+      "awayTeam": "뉴캐슬",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "england2",
+      "gameId": "jYkv34Kwh9XXFVX",
+      "homeTeam": "웨스트 브롬",
+      "awayTeam": "셰필드",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "england2",
+      "gameId": "3UtOr2qeEkVjkXY",
+      "homeTeam": "버밍엄",
+      "awayTeam": "웨스트햄",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "england2",
+      "gameId": "CT1WGyDyxNL02xn",
+      "homeTeam": "밀월",
+      "awayTeam": "찰튼",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "england2",
+      "gameId": "jI5DyEvtyE0BexZ",
+      "homeTeam": "스완지",
+      "awayTeam": "프레스턴",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "england2",
+      "gameId": "SU6emxy2izylINp",
+      "homeTeam": "왓퍼드",
+      "awayTeam": "볼튼",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "england2",
+      "gameId": "ufiuwl88qlJFxqR",
+      "homeTeam": "브리스톨 C",
+      "awayTeam": "카디프",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "primera",
+      "gameId": "HbBMAD75AituA6P",
+      "homeTeam": "세비야",
+      "awayTeam": "라싱",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "seria",
+      "gameId": "S1BvQiRIPGCZVB3",
+      "homeTeam": "프로시노네 칼초",
+      "awayTeam": "라치오",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "seria",
+      "gameId": "Yxr0uMYhWI4zzhq",
+      "homeTeam": "레체",
+      "awayTeam": "인터 밀란",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "seria",
+      "gameId": "wbYhw9gbFe4zF5C",
+      "homeTeam": "사수올로 칼초",
+      "awayTeam": "파르마 칼초",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
     },
     {
       "date": "2026-12-17",
@@ -1059,6 +1727,72 @@
       "homePtScore": 4,
       "awayPtScore": 5,
       "highlightVideoId": "XPdxuhh64HM"
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "bundesliga",
+      "gameId": "CFlu6jZwVgZ3zhQ",
+      "homeTeam": "바이에른 뮌헨",
+      "awayTeam": "브레멘",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "bundesliga",
+      "gameId": "EXQoZVvKygHrffJ",
+      "homeTeam": "엘버스베르크",
+      "awayTeam": "함부르크",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "bundesliga",
+      "gameId": "tgmojkPx2sCDGbV",
+      "homeTeam": "레버쿠젠",
+      "awayTeam": "프랑크푸르트",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "bundesliga",
+      "gameId": "VfP7ySaGM3jymOs",
+      "homeTeam": "아우크스부르크",
+      "awayTeam": "파더보른",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "bundesliga",
+      "gameId": "WvMgxdfhNp1gz25",
+      "homeTeam": "마인츠",
+      "awayTeam": "쾰른",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "mls",
+      "gameId": "AP2WdMig31I6wgT",
+      "homeTeam": "밴쿠버 화이트캡스 FC",
+      "awayTeam": "뉴잉글랜드 레볼루션",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
     },
     {
       "date": "2026-12-18",
@@ -1253,6 +1987,17 @@
       "gameId": "ZOqqKoruBHUhoUq",
       "homeTeam": "헨트",
       "awayTeam": "브란",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "period": "경기전"
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "eredivisie",
+      "gameId": "AAivNjB8Bq48KIa",
+      "homeTeam": "텔스타",
+      "awayTeam": "빌럼",
       "homeScore": 0,
       "awayScore": 0,
       "status": "scheduled",
