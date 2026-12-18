@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T16:46:25.273Z",
+  "lastUpdated": "2026-12-18T21:06:08.202Z",
   "byKey": {
     "2026-12-18|kbl|서울 삼성|고양 소노": {
       "date": "2026-12-18",
@@ -152,7 +152,8 @@
       "awayTeam": "뉴욕",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled"
+      "status": "scheduled",
+      "period": "1쿼터"
     },
     "2026-12-19|nba|토론토|골든스테이트": {
       "date": "2026-12-19",
@@ -162,7 +163,8 @@
       "awayTeam": "골든스테이트",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled"
+      "status": "scheduled",
+      "period": "1쿼터"
     },
     "2026-12-19|nba|샬럿|오클라호마": {
       "date": "2026-12-19",
@@ -172,7 +174,8 @@
       "awayTeam": "오클라호마시티",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled"
+      "status": "scheduled",
+      "period": "1쿼터"
     },
     "2026-12-19|nba|샬럿|오클라호마시티": {
       "date": "2026-12-19",
@@ -182,7 +185,8 @@
       "awayTeam": "오클라호마시티",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled"
+      "status": "scheduled",
+      "period": "1쿼터"
     },
     "2026-12-19|nba|보스턴|유타": {
       "date": "2026-12-19",
@@ -635,10 +639,17 @@
       "gameId": "jYkv34Kwh9XXFVX",
       "homeTeam": "웨스트 브롬",
       "awayTeam": "셰필드",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "status": "live",
+      "period": "후반 2'",
+      "goals": [
+        {
+          "team": "home",
+          "player": "휘트웰",
+          "minute": 6
+        }
+      ]
     },
     "2026-12-19|england2|버밍엄|웨스트햄": {
       "date": "2026-12-19",
@@ -855,10 +866,53 @@
       "gameId": "S1BvQiRIPGCZVB3",
       "homeTeam": "프로시노네 칼초",
       "awayTeam": "라치오",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 2,
+      "awayScore": 6,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "away",
+          "player": "피사요 델레 바시루",
+          "minute": 29
+        },
+        {
+          "team": "away",
+          "player": "이삭센",
+          "minute": 44
+        },
+        {
+          "team": "away",
+          "player": "로벨라",
+          "minute": 46
+        },
+        {
+          "team": "away",
+          "player": "로벨라",
+          "minute": 55
+        },
+        {
+          "team": "away",
+          "player": "자카니",
+          "minute": 63
+        },
+        {
+          "team": "away",
+          "player": "프라테시",
+          "minute": 64
+        },
+        {
+          "team": "home",
+          "player": "라이몬도",
+          "minute": 82
+        },
+        {
+          "team": "home",
+          "player": "슈미트",
+          "minute": 86
+        }
+      ],
+      "highlightVideoId": "OvjBndDKMe0"
     },
     "2026-12-19|seria|프로시노네 칼초|라치오": {
       "date": "2026-12-19",
@@ -866,10 +920,53 @@
       "gameId": "S1BvQiRIPGCZVB3",
       "homeTeam": "프로시노네 칼초",
       "awayTeam": "라치오",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 2,
+      "awayScore": 6,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "away",
+          "player": "피사요 델레 바시루",
+          "minute": 29
+        },
+        {
+          "team": "away",
+          "player": "이삭센",
+          "minute": 44
+        },
+        {
+          "team": "away",
+          "player": "로벨라",
+          "minute": 46
+        },
+        {
+          "team": "away",
+          "player": "로벨라",
+          "minute": 55
+        },
+        {
+          "team": "away",
+          "player": "자카니",
+          "minute": 63
+        },
+        {
+          "team": "away",
+          "player": "프라테시",
+          "minute": 64
+        },
+        {
+          "team": "home",
+          "player": "라이몬도",
+          "minute": 82
+        },
+        {
+          "team": "home",
+          "player": "슈미트",
+          "minute": 86
+        }
+      ],
+      "highlightVideoId": "OvjBndDKMe0"
     },
     "2026-12-19|seria|레체|인테르": {
       "date": "2026-12-19",
@@ -877,10 +974,32 @@
       "gameId": "Yxr0uMYhWI4zzhq",
       "homeTeam": "레체",
       "awayTeam": "인터 밀란",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 1,
+      "awayScore": 3,
+      "status": "live",
+      "period": "후반 15'",
+      "goals": [
+        {
+          "team": "away",
+          "player": "에스포지토",
+          "minute": 15
+        },
+        {
+          "team": "away",
+          "player": "바렐라",
+          "minute": 17
+        },
+        {
+          "team": "away",
+          "player": "바렐라",
+          "minute": 43
+        },
+        {
+          "team": "home",
+          "player": "제벨스",
+          "minute": 55
+        }
+      ]
     },
     "2026-12-19|seria|레체|인터 밀란": {
       "date": "2026-12-19",
@@ -888,10 +1007,32 @@
       "gameId": "Yxr0uMYhWI4zzhq",
       "homeTeam": "레체",
       "awayTeam": "인터 밀란",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 1,
+      "awayScore": 3,
+      "status": "live",
+      "period": "후반 15'",
+      "goals": [
+        {
+          "team": "away",
+          "player": "에스포지토",
+          "minute": 15
+        },
+        {
+          "team": "away",
+          "player": "바렐라",
+          "minute": 17
+        },
+        {
+          "team": "away",
+          "player": "바렐라",
+          "minute": 43
+        },
+        {
+          "team": "home",
+          "player": "제벨스",
+          "minute": 55
+        }
+      ]
     },
     "2026-12-19|seria|사수올로|파르마": {
       "date": "2026-12-19",
@@ -1053,10 +1194,22 @@
       "gameId": "CFlu6jZwVgZ3zhQ",
       "homeTeam": "바이에른 뮌헨",
       "awayTeam": "브레멘",
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "status": "live",
+      "period": "후반 30'",
+      "goals": [
+        {
+          "team": "home",
+          "player": "디아스",
+          "minute": 13
+        },
+        {
+          "team": "home",
+          "player": "다요 우파메카노",
+          "minute": 66
+        }
+      ]
     },
     "2026-12-19|bundesliga|엘버스베르크|함부르크": {
       "date": "2026-12-19",
@@ -1715,10 +1868,22 @@
       "gameId": "AAivNjB8Bq48KIa",
       "homeTeam": "텔스타",
       "awayTeam": "빌럼",
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "루이 멘데스",
+          "minute": 20
+        },
+        {
+          "team": "home",
+          "player": "피어스만",
+          "minute": 23
+        }
+      ]
     },
     "2026-12-19|eredivisie|텔스타|빌럼": {
       "date": "2026-12-19",
@@ -1726,10 +1891,22 @@
       "gameId": "AAivNjB8Bq48KIa",
       "homeTeam": "텔스타",
       "awayTeam": "빌럼",
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "루이 멘데스",
+          "minute": 20
+        },
+        {
+          "team": "home",
+          "player": "피어스만",
+          "minute": 23
+        }
+      ]
     },
     "2026-12-20|eredivisie|엑셀시오르|알크마르 잔스트리크": {
       "date": "2026-12-20",
@@ -2082,7 +2259,8 @@
       "awayTeam": "뉴욕",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled"
+      "status": "scheduled",
+      "period": "1쿼터"
     },
     {
       "date": "2026-12-19",
@@ -2092,7 +2270,8 @@
       "awayTeam": "골든스테이트",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled"
+      "status": "scheduled",
+      "period": "1쿼터"
     },
     {
       "date": "2026-12-19",
@@ -2102,7 +2281,8 @@
       "awayTeam": "오클라호마시티",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled"
+      "status": "scheduled",
+      "period": "1쿼터"
     },
     {
       "date": "2026-12-19",
@@ -2438,10 +2618,17 @@
       "gameId": "jYkv34Kwh9XXFVX",
       "homeTeam": "웨스트 브롬",
       "awayTeam": "셰필드",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "status": "live",
+      "period": "후반 2'",
+      "goals": [
+        {
+          "team": "home",
+          "player": "휘트웰",
+          "minute": 6
+        }
+      ]
     },
     {
       "date": "2026-12-19",
@@ -2625,10 +2812,53 @@
       "gameId": "S1BvQiRIPGCZVB3",
       "homeTeam": "프로시노네 칼초",
       "awayTeam": "라치오",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 2,
+      "awayScore": 6,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "away",
+          "player": "피사요 델레 바시루",
+          "minute": 29
+        },
+        {
+          "team": "away",
+          "player": "이삭센",
+          "minute": 44
+        },
+        {
+          "team": "away",
+          "player": "로벨라",
+          "minute": 46
+        },
+        {
+          "team": "away",
+          "player": "로벨라",
+          "minute": 55
+        },
+        {
+          "team": "away",
+          "player": "자카니",
+          "minute": 63
+        },
+        {
+          "team": "away",
+          "player": "프라테시",
+          "minute": 64
+        },
+        {
+          "team": "home",
+          "player": "라이몬도",
+          "minute": 82
+        },
+        {
+          "team": "home",
+          "player": "슈미트",
+          "minute": 86
+        }
+      ],
+      "highlightVideoId": "OvjBndDKMe0"
     },
     {
       "date": "2026-12-19",
@@ -2636,10 +2866,32 @@
       "gameId": "Yxr0uMYhWI4zzhq",
       "homeTeam": "레체",
       "awayTeam": "인터 밀란",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 1,
+      "awayScore": 3,
+      "status": "live",
+      "period": "후반 15'",
+      "goals": [
+        {
+          "team": "away",
+          "player": "에스포지토",
+          "minute": 15
+        },
+        {
+          "team": "away",
+          "player": "바렐라",
+          "minute": 17
+        },
+        {
+          "team": "away",
+          "player": "바렐라",
+          "minute": 43
+        },
+        {
+          "team": "home",
+          "player": "제벨스",
+          "minute": 55
+        }
+      ]
     },
     {
       "date": "2026-12-19",
@@ -2713,10 +2965,22 @@
       "gameId": "CFlu6jZwVgZ3zhQ",
       "homeTeam": "바이에른 뮌헨",
       "awayTeam": "브레멘",
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "status": "live",
+      "period": "후반 30'",
+      "goals": [
+        {
+          "team": "home",
+          "player": "디아스",
+          "minute": 13
+        },
+        {
+          "team": "home",
+          "player": "다요 우파메카노",
+          "minute": 66
+        }
+      ]
     },
     {
       "date": "2026-12-19",
@@ -3314,10 +3578,22 @@
       "gameId": "AAivNjB8Bq48KIa",
       "homeTeam": "텔스타",
       "awayTeam": "빌럼",
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "루이 멘데스",
+          "minute": 20
+        },
+        {
+          "team": "home",
+          "player": "피어스만",
+          "minute": 23
+        }
+      ]
     },
     {
       "date": "2026-12-20",
