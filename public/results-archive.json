@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T11:13:27.666Z",
+  "lastUpdated": "2026-12-18T14:58:46.256Z",
   "byKey": {
     "2026-05-18|denmark|쇠네르위스케|노르셸란": {
       "date": "2026-05-18",
@@ -109916,7 +109916,8 @@
           "player": "아헤",
           "minute": 72
         }
-      ]
+      ],
+      "highlightVideoId": "jgGjM1gYg5I"
     },
     "2026-12-12|bundesliga|파더보른|엘버스베르크": {
       "date": "2026-12-12",
@@ -112760,6 +112761,28 @@
       "status": "finished",
       "period": "종료"
     },
+    "2026-12-18|kbl|서울 삼성|소노": {
+      "date": "2026-12-18",
+      "categoryId": "kbl",
+      "gameId": "2026121835664901103",
+      "homeTeam": "서울 삼성",
+      "awayTeam": "소노",
+      "homeScore": 71,
+      "awayScore": 79,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    "2026-12-18|kovo|한국전력|우리카드": {
+      "date": "2026-12-18",
+      "categoryId": "kovo",
+      "gameId": "20261218023M83",
+      "homeTeam": "한국전력",
+      "awayTeam": "우리카드",
+      "homeScore": 3,
+      "awayScore": 0,
+      "status": "finished",
+      "period": "종료"
+    },
     "2026-12-18|nba|인디애나|포틀랜드": {
       "date": "2026-12-18",
       "categoryId": "nba",
@@ -113305,6 +113328,28 @@
           "minute": 48
         }
       ]
+    },
+    "2026-12-18|wkbl|삼성생명 블루밍스|하나은행": {
+      "date": "2026-12-18",
+      "categoryId": "wkbl",
+      "gameId": "202612180470140",
+      "homeTeam": "삼성생명 블루밍스",
+      "awayTeam": "하나은행",
+      "homeScore": 81,
+      "awayScore": 86,
+      "status": "finished",
+      "period": "1차 연장"
+    },
+    "2026-12-18|wkovo|IBK기업은행|현대건설": {
+      "date": "2026-12-18",
+      "categoryId": "wkovo",
+      "gameId": "20261218023F84",
+      "homeTeam": "IBK기업은행",
+      "awayTeam": "현대건설",
+      "homeScore": 3,
+      "awayScore": 0,
+      "status": "finished",
+      "period": "종료"
     }
   },
   "results": [
@@ -223223,7 +223268,8 @@
           "player": "아헤",
           "minute": 72
         }
-      ]
+      ],
+      "highlightVideoId": "jgGjM1gYg5I"
     },
     {
       "date": "2026-12-12",
@@ -226069,6 +226115,28 @@
     },
     {
       "date": "2026-12-18",
+      "categoryId": "kbl",
+      "gameId": "2026121835664901103",
+      "homeTeam": "서울 삼성",
+      "awayTeam": "소노",
+      "homeScore": 71,
+      "awayScore": 79,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    {
+      "date": "2026-12-18",
+      "categoryId": "kovo",
+      "gameId": "20261218023M83",
+      "homeTeam": "한국전력",
+      "awayTeam": "우리카드",
+      "homeScore": 3,
+      "awayScore": 0,
+      "status": "finished",
+      "period": "종료"
+    },
+    {
+      "date": "2026-12-18",
       "categoryId": "nba",
       "gameId": "2026121711",
       "homeTeam": "인디애나",
@@ -226612,6 +226680,28 @@
           "minute": 48
         }
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "categoryId": "wkbl",
+      "gameId": "202612180470140",
+      "homeTeam": "삼성생명 블루밍스",
+      "awayTeam": "하나은행",
+      "homeScore": 81,
+      "awayScore": 86,
+      "status": "finished",
+      "period": "1차 연장"
+    },
+    {
+      "date": "2026-12-18",
+      "categoryId": "wkovo",
+      "gameId": "20261218023F84",
+      "homeTeam": "IBK기업은행",
+      "awayTeam": "현대건설",
+      "homeScore": 3,
+      "awayScore": 0,
+      "status": "finished",
+      "period": "종료"
     }
   ]
 }
