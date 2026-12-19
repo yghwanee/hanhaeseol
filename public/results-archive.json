@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T16:57:48.218Z",
+  "lastUpdated": "2026-12-19T20:14:01.038Z",
   "byKey": {
     "2026-05-18|denmark|쇠네르위스케|노르셸란": {
       "date": "2026-05-18",
@@ -113717,7 +113717,8 @@
           "player": "페르난데스 파르도",
           "minute": 57
         }
-      ]
+      ],
+      "highlightVideoId": "YhINi6IOkus"
     },
     "2026-12-19|eredivisie|텔스타|빌럼": {
       "date": "2026-12-19",
@@ -114142,6 +114143,29 @@
       "status": "finished",
       "period": "종료"
     },
+    "2026-12-20|bundesliga|라이프치히|도르트문트": {
+      "date": "2026-12-20",
+      "categoryId": "bundesliga",
+      "gameId": "PZAiiqBTv81Wkyc",
+      "homeTeam": "라이프치히",
+      "awayTeam": "도르트문트",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "은쿤쿠",
+          "minute": 10
+        },
+        {
+          "team": "home",
+          "player": "은쿤쿠",
+          "minute": 81
+        }
+      ]
+    },
     "2026-12-20|england2|사우스햄튼|블랙번": {
       "date": "2026-12-20",
       "categoryId": "england2",
@@ -114294,6 +114318,39 @@
         }
       ]
     },
+    "2026-12-20|england2|노리치|울버햄튼": {
+      "date": "2026-12-20",
+      "categoryId": "england2",
+      "gameId": "3Tynbcqb7eGwCzs",
+      "homeTeam": "노리치",
+      "awayTeam": "울버햄튼",
+      "homeScore": 3,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "away",
+          "player": "호드리구 고메스",
+          "minute": 3
+        },
+        {
+          "team": "home",
+          "player": "브룩스",
+          "minute": 39
+        },
+        {
+          "team": "home",
+          "player": "라이트",
+          "minute": 51
+        },
+        {
+          "team": "home",
+          "player": "크비스트가르덴",
+          "minute": 78
+        }
+      ]
+    },
     "2026-12-20|epl|본머스|코벤트리": {
       "date": "2026-12-20",
       "categoryId": "epl",
@@ -114315,6 +114372,234 @@
           "team": "away",
           "player": "사카모토",
           "minute": 89
+        }
+      ]
+    },
+    "2026-12-20|epl|맨시티|헐 시티": {
+      "date": "2026-12-20",
+      "categoryId": "epl",
+      "gameId": "dxHykEW58rqTC0n",
+      "homeTeam": "맨시티",
+      "awayTeam": "헐 시티",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "홀란",
+          "minute": 42
+        },
+        {
+          "team": "home",
+          "player": "홀란",
+          "minute": 76
+        },
+        {
+          "team": "away",
+          "player": "안사",
+          "minute": 86
+        }
+      ],
+      "highlightVideoId": "J4bUtxMVOCM"
+    },
+    "2026-12-20|epl|리즈|풀럼": {
+      "date": "2026-12-20",
+      "categoryId": "epl",
+      "gameId": "peY94w1D13k3LPo",
+      "homeTeam": "리즈",
+      "awayTeam": "풀럼",
+      "homeScore": 3,
+      "awayScore": 0,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "칼버트-르윈",
+          "minute": 78
+        },
+        {
+          "team": "home",
+          "player": "제임스",
+          "minute": 86
+        },
+        {
+          "team": "home",
+          "player": "칼버트-르윈",
+          "minute": 90,
+          "addedTime": 2
+        }
+      ]
+    },
+    "2026-12-20|epl|리버풀|토트넘": {
+      "date": "2026-12-20",
+      "categoryId": "epl",
+      "gameId": "Bj2wOEdWKFr4N6r",
+      "homeTeam": "리버풀",
+      "awayTeam": "토트넘",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "학포",
+          "minute": 37
+        },
+        {
+          "team": "away",
+          "player": "매디슨",
+          "minute": 55
+        },
+        {
+          "team": "home",
+          "player": "학포",
+          "minute": 83
+        }
+      ]
+    },
+    "2026-12-20|eredivisie|엑셀시오르|알크마르 잔스트리크": {
+      "date": "2026-12-20",
+      "categoryId": "eredivisie",
+      "gameId": "oXV3X3vQvOqlPNN",
+      "homeTeam": "엑셀시오르",
+      "awayTeam": "알크마르 잔스트리크",
+      "homeScore": 1,
+      "awayScore": 3,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "예고이안",
+          "minute": 3
+        },
+        {
+          "team": "away",
+          "player": "코바치",
+          "minute": 33
+        },
+        {
+          "team": "away",
+          "player": "데 비트",
+          "minute": 69
+        },
+        {
+          "team": "away",
+          "player": "미어딩크",
+          "minute": 85
+        }
+      ]
+    },
+    "2026-12-20|eredivisie|시타르트|스파르타": {
+      "date": "2026-12-20",
+      "categoryId": "eredivisie",
+      "gameId": "PyK1wLGJtkft1hT",
+      "homeTeam": "시타르트",
+      "awayTeam": "스파르타",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "반 오텔레",
+          "minute": 36
+        },
+        {
+          "team": "away",
+          "player": "존네벨트",
+          "minute": 64
+        },
+        {
+          "team": "away",
+          "player": "미토",
+          "minute": 78
+        }
+      ]
+    },
+    "2026-12-20|primera|발렌시아|에스파뇰": {
+      "date": "2026-12-20",
+      "categoryId": "primera",
+      "gameId": "mUSTIVtswB5qjnf",
+      "homeTeam": "발렌시아",
+      "awayTeam": "에스파뇰",
+      "homeScore": 0,
+      "awayScore": 2,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "away",
+          "player": "로베르토 페르난데스",
+          "minute": 9
+        },
+        {
+          "team": "away",
+          "player": "코페테",
+          "minute": 45,
+          "addedTime": 1,
+          "ownGoal": true
+        }
+      ]
+    },
+    "2026-12-20|primera|오사수나|비야레알": {
+      "date": "2026-12-20",
+      "categoryId": "primera",
+      "gameId": "g73h3PrMd1ybDkD",
+      "homeTeam": "오사수나",
+      "awayTeam": "비야레알",
+      "homeScore": 1,
+      "awayScore": 3,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "아이마르 오로즈",
+          "minute": 5
+        },
+        {
+          "team": "away",
+          "player": "카를로스 로메로",
+          "minute": 8
+        },
+        {
+          "team": "away",
+          "player": "미카우타제",
+          "minute": 31
+        },
+        {
+          "team": "away",
+          "player": "미카우타제",
+          "minute": 35
+        }
+      ]
+    },
+    "2026-12-20|seria|AC 밀란|코모 1907": {
+      "date": "2026-12-20",
+      "categoryId": "seria",
+      "gameId": "4I1Mo6TimsNepmD",
+      "homeTeam": "AC 밀란",
+      "awayTeam": "코모 1907",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "풀리식",
+          "minute": 40
+        },
+        {
+          "team": "away",
+          "player": "니코 파스",
+          "minute": 62
         }
       ]
     },
@@ -228146,7 +228431,8 @@
           "player": "페르난데스 파르도",
           "minute": 57
         }
-      ]
+      ],
+      "highlightVideoId": "YhINi6IOkus"
     },
     {
       "date": "2026-12-19",
@@ -228573,6 +228859,29 @@
     },
     {
       "date": "2026-12-20",
+      "categoryId": "bundesliga",
+      "gameId": "PZAiiqBTv81Wkyc",
+      "homeTeam": "라이프치히",
+      "awayTeam": "도르트문트",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "은쿤쿠",
+          "minute": 10
+        },
+        {
+          "team": "home",
+          "player": "은쿤쿠",
+          "minute": 81
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
       "categoryId": "england2",
       "gameId": "0tmSbCQE4TeU0sz",
       "homeTeam": "사우스햄튼",
@@ -228725,6 +229034,39 @@
     },
     {
       "date": "2026-12-20",
+      "categoryId": "england2",
+      "gameId": "3Tynbcqb7eGwCzs",
+      "homeTeam": "노리치",
+      "awayTeam": "울버햄튼",
+      "homeScore": 3,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "away",
+          "player": "호드리구 고메스",
+          "minute": 3
+        },
+        {
+          "team": "home",
+          "player": "브룩스",
+          "minute": 39
+        },
+        {
+          "team": "home",
+          "player": "라이트",
+          "minute": 51
+        },
+        {
+          "team": "home",
+          "player": "크비스트가르덴",
+          "minute": 78
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
       "categoryId": "epl",
       "gameId": "H6YXXFwzFie2uQg",
       "homeTeam": "본머스",
@@ -228744,6 +229086,234 @@
           "team": "away",
           "player": "사카모토",
           "minute": 89
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "categoryId": "epl",
+      "gameId": "dxHykEW58rqTC0n",
+      "homeTeam": "맨시티",
+      "awayTeam": "헐 시티",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "홀란",
+          "minute": 42
+        },
+        {
+          "team": "home",
+          "player": "홀란",
+          "minute": 76
+        },
+        {
+          "team": "away",
+          "player": "안사",
+          "minute": 86
+        }
+      ],
+      "highlightVideoId": "J4bUtxMVOCM"
+    },
+    {
+      "date": "2026-12-20",
+      "categoryId": "epl",
+      "gameId": "peY94w1D13k3LPo",
+      "homeTeam": "리즈",
+      "awayTeam": "풀럼",
+      "homeScore": 3,
+      "awayScore": 0,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "칼버트-르윈",
+          "minute": 78
+        },
+        {
+          "team": "home",
+          "player": "제임스",
+          "minute": 86
+        },
+        {
+          "team": "home",
+          "player": "칼버트-르윈",
+          "minute": 90,
+          "addedTime": 2
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "categoryId": "epl",
+      "gameId": "Bj2wOEdWKFr4N6r",
+      "homeTeam": "리버풀",
+      "awayTeam": "토트넘",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "학포",
+          "minute": 37
+        },
+        {
+          "team": "away",
+          "player": "매디슨",
+          "minute": 55
+        },
+        {
+          "team": "home",
+          "player": "학포",
+          "minute": 83
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "categoryId": "eredivisie",
+      "gameId": "oXV3X3vQvOqlPNN",
+      "homeTeam": "엑셀시오르",
+      "awayTeam": "알크마르 잔스트리크",
+      "homeScore": 1,
+      "awayScore": 3,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "예고이안",
+          "minute": 3
+        },
+        {
+          "team": "away",
+          "player": "코바치",
+          "minute": 33
+        },
+        {
+          "team": "away",
+          "player": "데 비트",
+          "minute": 69
+        },
+        {
+          "team": "away",
+          "player": "미어딩크",
+          "minute": 85
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "categoryId": "eredivisie",
+      "gameId": "PyK1wLGJtkft1hT",
+      "homeTeam": "시타르트",
+      "awayTeam": "스파르타",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "반 오텔레",
+          "minute": 36
+        },
+        {
+          "team": "away",
+          "player": "존네벨트",
+          "minute": 64
+        },
+        {
+          "team": "away",
+          "player": "미토",
+          "minute": 78
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "categoryId": "primera",
+      "gameId": "mUSTIVtswB5qjnf",
+      "homeTeam": "발렌시아",
+      "awayTeam": "에스파뇰",
+      "homeScore": 0,
+      "awayScore": 2,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "away",
+          "player": "로베르토 페르난데스",
+          "minute": 9
+        },
+        {
+          "team": "away",
+          "player": "코페테",
+          "minute": 45,
+          "addedTime": 1,
+          "ownGoal": true
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "categoryId": "primera",
+      "gameId": "g73h3PrMd1ybDkD",
+      "homeTeam": "오사수나",
+      "awayTeam": "비야레알",
+      "homeScore": 1,
+      "awayScore": 3,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "아이마르 오로즈",
+          "minute": 5
+        },
+        {
+          "team": "away",
+          "player": "카를로스 로메로",
+          "minute": 8
+        },
+        {
+          "team": "away",
+          "player": "미카우타제",
+          "minute": 31
+        },
+        {
+          "team": "away",
+          "player": "미카우타제",
+          "minute": 35
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "categoryId": "seria",
+      "gameId": "4I1Mo6TimsNepmD",
+      "homeTeam": "AC 밀란",
+      "awayTeam": "코모 1907",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "풀리식",
+          "minute": 40
+        },
+        {
+          "team": "away",
+          "player": "니코 파스",
+          "minute": 62
         }
       ]
     },
