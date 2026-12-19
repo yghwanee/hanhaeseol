@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T20:13:48.948Z",
+  "lastUpdated": "2026-12-19T23:01:09.551Z",
   "byKey": {
     "2026-12-19|kbl|서울 SK|원주 DB": {
       "date": "2026-12-19",
@@ -306,7 +306,8 @@
       "awayTeam": "올랜도",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled"
+      "status": "scheduled",
+      "period": "1쿼터"
     },
     "2026-12-20|nba|댈러스|시카고": {
       "date": "2026-12-20",
@@ -316,7 +317,8 @@
       "awayTeam": "시카고",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled"
+      "status": "scheduled",
+      "period": "1쿼터"
     },
     "2026-12-20|nba|덴버|LA레이커스": {
       "date": "2026-12-20",
@@ -326,7 +328,8 @@
       "awayTeam": "LA 레이커스",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled"
+      "status": "scheduled",
+      "period": "1쿼터"
     },
     "2026-12-20|nba|덴버|LA 레이커스": {
       "date": "2026-12-20",
@@ -336,7 +339,8 @@
       "awayTeam": "LA 레이커스",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled"
+      "status": "scheduled",
+      "period": "1쿼터"
     },
     "2026-12-21|nba|브루클린|워싱턴": {
       "date": "2026-12-21",
@@ -808,7 +812,8 @@
           "player": "학포",
           "minute": 83
         }
-      ]
+      ],
+      "highlightVideoId": "AygzgzqnMhk"
     },
     "2026-12-20|epl|노팅엄|에버턴": {
       "date": "2026-12-20",
@@ -1355,10 +1360,10 @@
       "gameId": "zfJwnwuvWuaqhvV",
       "homeTeam": "바르셀로나",
       "awayTeam": "레알 소시에다드",
-      "homeScore": 2,
+      "homeScore": 3,
       "awayScore": 0,
-      "status": "live",
-      "period": "전반 8'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "home",
@@ -1369,6 +1374,11 @@
           "team": "home",
           "player": "하피냐",
           "minute": 5
+        },
+        {
+          "team": "home",
+          "player": "주앙 칸셀루",
+          "minute": 51
         }
       ]
     },
@@ -1378,10 +1388,10 @@
       "gameId": "zfJwnwuvWuaqhvV",
       "homeTeam": "바르셀로나",
       "awayTeam": "레알 소시에다드",
-      "homeScore": 2,
+      "homeScore": 3,
       "awayScore": 0,
-      "status": "live",
-      "period": "전반 8'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "home",
@@ -1392,6 +1402,11 @@
           "team": "home",
           "player": "하피냐",
           "minute": 5
+        },
+        {
+          "team": "home",
+          "player": "주앙 칸셀루",
+          "minute": 51
         }
       ]
     },
@@ -1975,14 +1990,24 @@
       "homeTeam": "AS 로마",
       "awayTeam": "유벤투스",
       "homeScore": 0,
-      "awayScore": 1,
-      "status": "live",
-      "period": "전반 28'",
+      "awayScore": 3,
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
           "player": "콜로 무아니",
           "minute": 18
+        },
+        {
+          "team": "away",
+          "player": "볼테마데",
+          "minute": 42
+        },
+        {
+          "team": "away",
+          "player": "프란시스코 콘세이상",
+          "minute": 79
         }
       ]
     },
@@ -1993,14 +2018,24 @@
       "homeTeam": "AS 로마",
       "awayTeam": "유벤투스",
       "homeScore": 0,
-      "awayScore": 1,
-      "status": "live",
-      "period": "전반 28'",
+      "awayScore": 3,
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
           "player": "콜로 무아니",
           "minute": 18
+        },
+        {
+          "team": "away",
+          "player": "볼테마데",
+          "minute": 42
+        },
+        {
+          "team": "away",
+          "player": "프란시스코 콘세이상",
+          "minute": 79
         }
       ]
     },
@@ -2497,8 +2532,8 @@
       "awayTeam": "히렌빈",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "live",
-      "period": "전반 10'"
+      "status": "finished",
+      "period": "경기종료"
     },
     "2026-12-20|eredivisie|NEC 네이메헌|ADO 덴 하그": {
       "date": "2026-12-20",
@@ -3106,7 +3141,8 @@
       "awayTeam": "올랜도",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled"
+      "status": "scheduled",
+      "period": "1쿼터"
     },
     {
       "date": "2026-12-20",
@@ -3116,7 +3152,8 @@
       "awayTeam": "시카고",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled"
+      "status": "scheduled",
+      "period": "1쿼터"
     },
     {
       "date": "2026-12-20",
@@ -3126,7 +3163,8 @@
       "awayTeam": "LA 레이커스",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled"
+      "status": "scheduled",
+      "period": "1쿼터"
     },
     {
       "date": "2026-12-21",
@@ -3463,7 +3501,8 @@
           "player": "학포",
           "minute": 83
         }
-      ]
+      ],
+      "highlightVideoId": "AygzgzqnMhk"
     },
     {
       "date": "2026-12-20",
@@ -3961,10 +4000,10 @@
       "gameId": "zfJwnwuvWuaqhvV",
       "homeTeam": "바르셀로나",
       "awayTeam": "레알 소시에다드",
-      "homeScore": 2,
+      "homeScore": 3,
       "awayScore": 0,
-      "status": "live",
-      "period": "전반 8'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "home",
@@ -3975,6 +4014,11 @@
           "team": "home",
           "player": "하피냐",
           "minute": 5
+        },
+        {
+          "team": "home",
+          "player": "주앙 칸셀루",
+          "minute": 51
         }
       ]
     },
@@ -4202,14 +4246,24 @@
       "homeTeam": "AS 로마",
       "awayTeam": "유벤투스",
       "homeScore": 0,
-      "awayScore": 1,
-      "status": "live",
-      "period": "전반 28'",
+      "awayScore": 3,
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
           "player": "콜로 무아니",
           "minute": 18
+        },
+        {
+          "team": "away",
+          "player": "볼테마데",
+          "minute": 42
+        },
+        {
+          "team": "away",
+          "player": "프란시스코 콘세이상",
+          "minute": 79
         }
       ]
     },
@@ -4593,8 +4647,8 @@
       "awayTeam": "히렌빈",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "live",
-      "period": "전반 10'"
+      "status": "finished",
+      "period": "경기종료"
     },
     {
       "date": "2026-12-20",
