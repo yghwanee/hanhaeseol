@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T06:07:23.271Z",
+  "lastUpdated": "2026-12-19T11:55:26.861Z",
   "byKey": {
     "2026-12-18|kbl|서울 삼성|고양 소노": {
       "date": "2026-12-18",
@@ -29,10 +29,10 @@
       "gameId": "2026121955164901105",
       "homeTeam": "서울 SK",
       "awayTeam": "원주 DB",
-      "homeScore": 39,
-      "awayScore": 42,
-      "status": "live",
-      "period": "3쿼터"
+      "homeScore": 85,
+      "awayScore": 83,
+      "status": "finished",
+      "period": "1차 연장"
     },
     "2026-12-19|kbl|부산 KCC|울산 현대모비스": {
       "date": "2026-12-19",
@@ -40,10 +40,10 @@
       "gameId": "2026121960104901104",
       "homeTeam": "KCC",
       "awayTeam": "울산 현대모비스",
-      "homeScore": 51,
-      "awayScore": 56,
-      "status": "live",
-      "period": "3쿼터"
+      "homeScore": 80,
+      "awayScore": 96,
+      "status": "finished",
+      "period": "4쿼터"
     },
     "2026-12-19|kbl|KCC|울산 현대모비스": {
       "date": "2026-12-19",
@@ -51,10 +51,10 @@
       "gameId": "2026121960104901104",
       "homeTeam": "KCC",
       "awayTeam": "울산 현대모비스",
-      "homeScore": 51,
-      "awayScore": 56,
-      "status": "live",
-      "period": "3쿼터"
+      "homeScore": 80,
+      "awayScore": 96,
+      "status": "finished",
+      "period": "4쿼터"
     },
     "2026-12-19|kbl|수원 KT|창원 LG": {
       "date": "2026-12-19",
@@ -62,10 +62,10 @@
       "gameId": "2026121906504901106",
       "homeTeam": "수원 KT",
       "awayTeam": "창원 LG",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 90,
+      "awayScore": 101,
+      "status": "finished",
+      "period": "4쿼터"
     },
     "2026-12-20|kbl|안양 정관장|대구 한국가스공사": {
       "date": "2026-12-20",
@@ -398,10 +398,10 @@
       "gameId": "202612190470141",
       "homeTeam": "우리은행 우리WON",
       "awayTeam": "BNK 썸",
-      "homeScore": 43,
-      "awayScore": 26,
-      "status": "live",
-      "period": "3쿼터"
+      "homeScore": 81,
+      "awayScore": 63,
+      "status": "finished",
+      "period": "4쿼터"
     },
     "2026-12-19|wkbl|우리은행 우리WON|BNK 썸": {
       "date": "2026-12-19",
@@ -409,10 +409,10 @@
       "gameId": "202612190470141",
       "homeTeam": "우리은행 우리WON",
       "awayTeam": "BNK 썸",
-      "homeScore": 43,
-      "awayScore": 26,
-      "status": "live",
-      "period": "3쿼터"
+      "homeScore": 81,
+      "awayScore": 63,
+      "status": "finished",
+      "period": "4쿼터"
     },
     "2026-12-19|wkbl|신한은행|KB스타즈": {
       "date": "2026-12-19",
@@ -420,10 +420,10 @@
       "gameId": "202612190470142",
       "homeTeam": "신한은행 에스버드",
       "awayTeam": "KB스타즈",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 77,
+      "awayScore": 80,
+      "status": "finished",
+      "period": "4쿼터"
     },
     "2026-12-19|wkbl|신한은행 에스버드|KB스타즈": {
       "date": "2026-12-19",
@@ -431,10 +431,10 @@
       "gameId": "202612190470142",
       "homeTeam": "신한은행 에스버드",
       "awayTeam": "KB스타즈",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 77,
+      "awayScore": 80,
+      "status": "finished",
+      "period": "4쿼터"
     },
     "2026-12-20|wkbl|우리은행|삼성생명": {
       "date": "2026-12-20",
@@ -497,10 +497,10 @@
       "gameId": "20261219023M85",
       "homeTeam": "현대캐피탈",
       "awayTeam": "KB손해보험",
-      "homeScore": 0,
+      "homeScore": 3,
       "awayScore": 1,
-      "status": "live",
-      "period": "2세트"
+      "status": "finished",
+      "period": "종료"
     },
     "2026-12-20|kovo|삼성화재|OK저축은행": {
       "date": "2026-12-20",
@@ -530,10 +530,10 @@
       "gameId": "20261219023F86",
       "homeTeam": "한국도로공사",
       "awayTeam": "흥국생명",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 3,
+      "awayScore": 2,
+      "status": "finished",
+      "period": "종료"
     },
     "2026-12-20|wkovo|SOOP|정관장": {
       "date": "2026-12-20",
@@ -1248,7 +1248,8 @@
           "player": "다요 우파메카노",
           "minute": 66
         }
-      ]
+      ],
+      "highlightVideoId": "w9jT0ojI1LM"
     },
     "2026-12-19|bundesliga|엘버스베르크|함부르크": {
       "date": "2026-12-19",
@@ -1332,7 +1333,8 @@
           "player": "라보르다",
           "minute": 62
         }
-      ]
+      ],
+      "highlightVideoId": "Y26Owh4ubTk"
     },
     "2026-12-19|mls|화이트캡스|뉴잉글랜드 레볼루션": {
       "date": "2026-12-19",
@@ -1350,7 +1352,8 @@
           "player": "라보르다",
           "minute": 62
         }
-      ]
+      ],
+      "highlightVideoId": "Y26Owh4ubTk"
     },
     "2026-12-19|mls|밴쿠버 화이트캡스 FC|뉴잉글랜드": {
       "date": "2026-12-19",
@@ -1368,7 +1371,8 @@
           "player": "라보르다",
           "minute": 62
         }
-      ]
+      ],
+      "highlightVideoId": "Y26Owh4ubTk"
     },
     "2026-12-19|mls|밴쿠버 화이트캡스 FC|뉴잉글랜드 레볼루션": {
       "date": "2026-12-19",
@@ -1386,7 +1390,8 @@
           "player": "라보르다",
           "minute": 62
         }
-      ]
+      ],
+      "highlightVideoId": "Y26Owh4ubTk"
     },
     "2026-12-18|uecl|루가노|신트 트라이덴": {
       "date": "2026-12-18",
@@ -2225,10 +2230,10 @@
       "gameId": "2026121955164901105",
       "homeTeam": "서울 SK",
       "awayTeam": "원주 DB",
-      "homeScore": 39,
-      "awayScore": 42,
-      "status": "live",
-      "period": "3쿼터"
+      "homeScore": 85,
+      "awayScore": 83,
+      "status": "finished",
+      "period": "1차 연장"
     },
     {
       "date": "2026-12-19",
@@ -2236,10 +2241,10 @@
       "gameId": "2026121960104901104",
       "homeTeam": "KCC",
       "awayTeam": "울산 현대모비스",
-      "homeScore": 51,
-      "awayScore": 56,
-      "status": "live",
-      "period": "3쿼터"
+      "homeScore": 80,
+      "awayScore": 96,
+      "status": "finished",
+      "period": "4쿼터"
     },
     {
       "date": "2026-12-19",
@@ -2247,10 +2252,10 @@
       "gameId": "2026121906504901106",
       "homeTeam": "수원 KT",
       "awayTeam": "창원 LG",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 90,
+      "awayScore": 101,
+      "status": "finished",
+      "period": "4쿼터"
     },
     {
       "date": "2026-12-20",
@@ -2507,10 +2512,10 @@
       "gameId": "202612190470141",
       "homeTeam": "우리은행 우리WON",
       "awayTeam": "BNK 썸",
-      "homeScore": 43,
-      "awayScore": 26,
-      "status": "live",
-      "period": "3쿼터"
+      "homeScore": 81,
+      "awayScore": 63,
+      "status": "finished",
+      "period": "4쿼터"
     },
     {
       "date": "2026-12-19",
@@ -2518,10 +2523,10 @@
       "gameId": "202612190470142",
       "homeTeam": "신한은행 에스버드",
       "awayTeam": "KB스타즈",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 77,
+      "awayScore": 80,
+      "status": "finished",
+      "period": "4쿼터"
     },
     {
       "date": "2026-12-20",
@@ -2551,10 +2556,10 @@
       "gameId": "20261219023M85",
       "homeTeam": "현대캐피탈",
       "awayTeam": "KB손해보험",
-      "homeScore": 0,
+      "homeScore": 3,
       "awayScore": 1,
-      "status": "live",
-      "period": "2세트"
+      "status": "finished",
+      "period": "종료"
     },
     {
       "date": "2026-12-20",
@@ -2584,10 +2589,10 @@
       "gameId": "20261219023F86",
       "homeTeam": "한국도로공사",
       "awayTeam": "흥국생명",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 3,
+      "awayScore": 2,
+      "status": "finished",
+      "period": "종료"
     },
     {
       "date": "2026-12-20",
@@ -3072,7 +3077,8 @@
           "player": "다요 우파메카노",
           "minute": 66
         }
-      ]
+      ],
+      "highlightVideoId": "w9jT0ojI1LM"
     },
     {
       "date": "2026-12-19",
@@ -3156,7 +3162,8 @@
           "player": "라보르다",
           "minute": 62
         }
-      ]
+      ],
+      "highlightVideoId": "Y26Owh4ubTk"
     },
     {
       "date": "2026-12-18",
