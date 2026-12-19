@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T21:06:16.182Z",
+  "lastUpdated": "2026-12-19T00:24:08.637Z",
   "byKey": {
     "2026-05-18|denmark|쇠네르위스케|노르셸란": {
       "date": "2026-05-18",
@@ -113353,6 +113353,52 @@
       "status": "finished",
       "period": "종료"
     },
+    "2026-12-19|bundesliga|바이에른 뮌헨|브레멘": {
+      "date": "2026-12-19",
+      "categoryId": "bundesliga",
+      "gameId": "CFlu6jZwVgZ3zhQ",
+      "homeTeam": "바이에른 뮌헨",
+      "awayTeam": "브레멘",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "디아스",
+          "minute": 13
+        },
+        {
+          "team": "home",
+          "player": "다요 우파메카노",
+          "minute": 66
+        }
+      ]
+    },
+    "2026-12-19|england2|웨스트 브롬|셰필드": {
+      "date": "2026-12-19",
+      "categoryId": "england2",
+      "gameId": "jYkv34Kwh9XXFVX",
+      "homeTeam": "웨스트 브롬",
+      "awayTeam": "셰필드",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "휘트웰",
+          "minute": 6
+        },
+        {
+          "team": "home",
+          "player": "은진굴라",
+          "minute": 52
+        }
+      ]
+    },
     "2026-12-19|eredivisie|텔스타|빌럼": {
       "date": "2026-12-19",
       "categoryId": "eredivisie",
@@ -113429,6 +113475,50 @@
         }
       ],
       "highlightVideoId": "OvjBndDKMe0"
+    },
+    "2026-12-19|seria|레체|인터 밀란": {
+      "date": "2026-12-19",
+      "categoryId": "seria",
+      "gameId": "Yxr0uMYhWI4zzhq",
+      "homeTeam": "레체",
+      "awayTeam": "인터 밀란",
+      "homeScore": 1,
+      "awayScore": 5,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "away",
+          "player": "에스포지토",
+          "minute": 15
+        },
+        {
+          "team": "away",
+          "player": "바렐라",
+          "minute": 17
+        },
+        {
+          "team": "away",
+          "player": "바렐라",
+          "minute": 43
+        },
+        {
+          "team": "home",
+          "player": "제벨스",
+          "minute": 55
+        },
+        {
+          "team": "away",
+          "player": "튀랑",
+          "minute": 64
+        },
+        {
+          "team": "away",
+          "player": "보니",
+          "minute": 83
+        }
+      ],
+      "highlightVideoId": "Wj-6vMMzrNU"
     }
   },
   "results": [
@@ -226786,6 +226876,52 @@
     },
     {
       "date": "2026-12-19",
+      "categoryId": "bundesliga",
+      "gameId": "CFlu6jZwVgZ3zhQ",
+      "homeTeam": "바이에른 뮌헨",
+      "awayTeam": "브레멘",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "디아스",
+          "minute": 13
+        },
+        {
+          "team": "home",
+          "player": "다요 우파메카노",
+          "minute": 66
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "england2",
+      "gameId": "jYkv34Kwh9XXFVX",
+      "homeTeam": "웨스트 브롬",
+      "awayTeam": "셰필드",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "휘트웰",
+          "minute": 6
+        },
+        {
+          "team": "home",
+          "player": "은진굴라",
+          "minute": 52
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
       "categoryId": "eredivisie",
       "gameId": "AAivNjB8Bq48KIa",
       "homeTeam": "텔스타",
@@ -226860,6 +226996,50 @@
         }
       ],
       "highlightVideoId": "OvjBndDKMe0"
+    },
+    {
+      "date": "2026-12-19",
+      "categoryId": "seria",
+      "gameId": "Yxr0uMYhWI4zzhq",
+      "homeTeam": "레체",
+      "awayTeam": "인터 밀란",
+      "homeScore": 1,
+      "awayScore": 5,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "away",
+          "player": "에스포지토",
+          "minute": 15
+        },
+        {
+          "team": "away",
+          "player": "바렐라",
+          "minute": 17
+        },
+        {
+          "team": "away",
+          "player": "바렐라",
+          "minute": 43
+        },
+        {
+          "team": "home",
+          "player": "제벨스",
+          "minute": 55
+        },
+        {
+          "team": "away",
+          "player": "튀랑",
+          "minute": 64
+        },
+        {
+          "team": "away",
+          "player": "보니",
+          "minute": 83
+        }
+      ],
+      "highlightVideoId": "Wj-6vMMzrNU"
     }
   ]
 }
