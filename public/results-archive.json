@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T07:58:42.191Z",
+  "lastUpdated": "2026-12-20T14:26:30.894Z",
   "byKey": {
     "2026-05-18|denmark|쇠네르위스케|노르셸란": {
       "date": "2026-05-18",
@@ -113171,7 +113171,8 @@
       "homeScore": 0,
       "awayScore": 0,
       "status": "finished",
-      "period": "경기종료"
+      "period": "경기종료",
+      "highlightVideoId": "s7kTT1aJdHw"
     },
     "2026-12-18|uecl|CS U 크라이오바|코펜하겐": {
       "date": "2026-12-18",
@@ -114227,7 +114228,8 @@
           "minute": 90,
           "addedTime": 1
         }
-      ]
+      ],
+      "highlightVideoId": "6-6wk57xv0U"
     },
     "2026-12-20|england2|렉섬|QPR": {
       "date": "2026-12-20",
@@ -114317,7 +114319,8 @@
           "player": "하마자니",
           "minute": 83
         }
-      ]
+      ],
+      "highlightVideoId": "1TPRXyjp9Vc"
     },
     "2026-12-20|england2|노리치|울버햄튼": {
       "date": "2026-12-20",
@@ -114535,6 +114538,34 @@
       "status": "finished",
       "period": "경기종료"
     },
+    "2026-12-20|eredivisie|NEC 네이메헌|덴하흐": {
+      "date": "2026-12-20",
+      "categoryId": "eredivisie",
+      "gameId": "8mCm6jEZQw9bn5K",
+      "homeTeam": "NEC 네이메헌",
+      "awayTeam": "덴하흐",
+      "homeScore": 3,
+      "awayScore": 0,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "타디치",
+          "minute": 18
+        },
+        {
+          "team": "home",
+          "player": "자미로 몬테이로",
+          "minute": 73
+        },
+        {
+          "team": "home",
+          "player": "린선",
+          "minute": 76
+        }
+      ]
+    },
     "2026-12-20|kbl|안양 정관장|대구 한국가스공사": {
       "date": "2026-12-20",
       "categoryId": "kbl",
@@ -114543,6 +114574,28 @@
       "awayTeam": "대구 한국가스공사",
       "homeScore": 92,
       "awayScore": 99,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    "2026-12-20|kbl|서울 삼성|수원 KT": {
+      "date": "2026-12-20",
+      "categoryId": "kbl",
+      "gameId": "2026122035064901109",
+      "homeTeam": "서울 삼성",
+      "awayTeam": "수원 KT",
+      "homeScore": 82,
+      "awayScore": 76,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    "2026-12-20|kbl|소노|서울 SK": {
+      "date": "2026-12-20",
+      "categoryId": "kbl",
+      "gameId": "2026122066554901108",
+      "homeTeam": "소노",
+      "awayTeam": "서울 SK",
+      "homeScore": 69,
+      "awayScore": 72,
       "status": "finished",
       "period": "4쿼터"
     },
@@ -114738,6 +114791,39 @@
         }
       ]
     },
+    "2026-12-20|seria|피오렌티나|볼로냐": {
+      "date": "2026-12-20",
+      "categoryId": "seria",
+      "gameId": "XFQHu1x7fzvJDoq",
+      "homeTeam": "피오렌티나",
+      "awayTeam": "볼로냐",
+      "homeScore": 1,
+      "awayScore": 3,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "펠레그리노",
+          "minute": 12
+        },
+        {
+          "team": "away",
+          "player": "다르미안",
+          "minute": 51
+        },
+        {
+          "team": "away",
+          "player": "피콜리",
+          "minute": 66
+        },
+        {
+          "team": "away",
+          "player": "오드가르드",
+          "minute": 87
+        }
+      ]
+    },
     "2026-12-20|spl|던디 유나이티드|킬마녹": {
       "date": "2026-12-20",
       "categoryId": "spl",
@@ -114847,6 +114933,56 @@
           "addedTime": 1
         }
       ]
+    },
+    "2026-12-20|spl|애버딘 FC|셀틱 FC": {
+      "date": "2026-12-20",
+      "categoryId": "spl",
+      "gameId": "CGtEn2aLGYufsgi",
+      "homeTeam": "애버딘 FC",
+      "awayTeam": "셀틱 FC",
+      "homeScore": 0,
+      "awayScore": 3,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "away",
+          "player": "두란",
+          "minute": 29
+        },
+        {
+          "team": "away",
+          "player": "판 덴 베르흐",
+          "minute": 35
+        },
+        {
+          "team": "away",
+          "player": "맥코완",
+          "minute": 81
+        }
+      ]
+    },
+    "2026-12-20|wkbl|우리은행 우리WON|삼성생명 블루밍스": {
+      "date": "2026-12-20",
+      "categoryId": "wkbl",
+      "gameId": "202612200470143",
+      "homeTeam": "우리은행 우리WON",
+      "awayTeam": "삼성생명 블루밍스",
+      "homeScore": 58,
+      "awayScore": 68,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    "2026-12-20|wkovo|SOOP|정관장": {
+      "date": "2026-12-20",
+      "categoryId": "wkovo",
+      "gameId": "20261220023F88",
+      "homeTeam": "SOOP",
+      "awayTeam": "정관장",
+      "homeScore": 2,
+      "awayScore": 3,
+      "status": "finished",
+      "period": "종료"
     }
   },
   "results": [
@@ -228020,7 +228156,8 @@
       "homeScore": 0,
       "awayScore": 0,
       "status": "finished",
-      "period": "경기종료"
+      "period": "경기종료",
+      "highlightVideoId": "s7kTT1aJdHw"
     },
     {
       "date": "2026-12-18",
@@ -229076,7 +229213,8 @@
           "minute": 90,
           "addedTime": 1
         }
-      ]
+      ],
+      "highlightVideoId": "6-6wk57xv0U"
     },
     {
       "date": "2026-12-20",
@@ -229166,7 +229304,8 @@
           "player": "하마자니",
           "minute": 83
         }
-      ]
+      ],
+      "highlightVideoId": "1TPRXyjp9Vc"
     },
     {
       "date": "2026-12-20",
@@ -229386,12 +229525,62 @@
     },
     {
       "date": "2026-12-20",
+      "categoryId": "eredivisie",
+      "gameId": "8mCm6jEZQw9bn5K",
+      "homeTeam": "NEC 네이메헌",
+      "awayTeam": "덴하흐",
+      "homeScore": 3,
+      "awayScore": 0,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "타디치",
+          "minute": 18
+        },
+        {
+          "team": "home",
+          "player": "자미로 몬테이로",
+          "minute": 73
+        },
+        {
+          "team": "home",
+          "player": "린선",
+          "minute": 76
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
       "categoryId": "kbl",
       "gameId": "2026122070644901107",
       "homeTeam": "안양 정관장",
       "awayTeam": "대구 한국가스공사",
       "homeScore": 92,
       "awayScore": 99,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    {
+      "date": "2026-12-20",
+      "categoryId": "kbl",
+      "gameId": "2026122035064901109",
+      "homeTeam": "서울 삼성",
+      "awayTeam": "수원 KT",
+      "homeScore": 82,
+      "awayScore": 76,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    {
+      "date": "2026-12-20",
+      "categoryId": "kbl",
+      "gameId": "2026122066554901108",
+      "homeTeam": "소노",
+      "awayTeam": "서울 SK",
+      "homeScore": 69,
+      "awayScore": 72,
       "status": "finished",
       "period": "4쿼터"
     },
@@ -229589,6 +229778,39 @@
     },
     {
       "date": "2026-12-20",
+      "categoryId": "seria",
+      "gameId": "XFQHu1x7fzvJDoq",
+      "homeTeam": "피오렌티나",
+      "awayTeam": "볼로냐",
+      "homeScore": 1,
+      "awayScore": 3,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "펠레그리노",
+          "minute": 12
+        },
+        {
+          "team": "away",
+          "player": "다르미안",
+          "minute": 51
+        },
+        {
+          "team": "away",
+          "player": "피콜리",
+          "minute": 66
+        },
+        {
+          "team": "away",
+          "player": "오드가르드",
+          "minute": 87
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
       "categoryId": "spl",
       "gameId": "7U5oB8SxmZv4uM9",
       "homeTeam": "던디 유나이티드",
@@ -229696,6 +229918,56 @@
           "addedTime": 1
         }
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "categoryId": "spl",
+      "gameId": "CGtEn2aLGYufsgi",
+      "homeTeam": "애버딘 FC",
+      "awayTeam": "셀틱 FC",
+      "homeScore": 0,
+      "awayScore": 3,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "away",
+          "player": "두란",
+          "minute": 29
+        },
+        {
+          "team": "away",
+          "player": "판 덴 베르흐",
+          "minute": 35
+        },
+        {
+          "team": "away",
+          "player": "맥코완",
+          "minute": 81
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "categoryId": "wkbl",
+      "gameId": "202612200470143",
+      "homeTeam": "우리은행 우리WON",
+      "awayTeam": "삼성생명 블루밍스",
+      "homeScore": 58,
+      "awayScore": 68,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    {
+      "date": "2026-12-20",
+      "categoryId": "wkovo",
+      "gameId": "20261220023F88",
+      "homeTeam": "SOOP",
+      "awayTeam": "정관장",
+      "homeScore": 2,
+      "awayScore": 3,
+      "status": "finished",
+      "period": "종료"
     }
   ]
 }
