@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T02:32:35.279Z",
+  "lastUpdated": "2026-12-23T07:10:03.109Z",
   "byKey": {
     "2026-05-18|denmark|쇠네르위스케|노르셸란": {
       "date": "2026-05-18",
@@ -109978,7 +109978,8 @@
           "player": "일링-주니어",
           "minute": 39
         }
-      ]
+      ],
+      "highlightVideoId": "_la6Pe7f-2c"
     },
     "2026-12-12|england2|프레스턴|미들즈브러": {
       "date": "2026-12-12",
@@ -110278,7 +110279,8 @@
           "minute": 90,
           "addedTime": 3
         }
-      ]
+      ],
+      "highlightVideoId": "U6TPJ3bGJgE"
     },
     "2026-12-12|seria|칼리아리 칼초|베네치아": {
       "date": "2026-12-12",
@@ -110289,7 +110291,8 @@
       "homeScore": 0,
       "awayScore": 0,
       "status": "finished",
-      "period": "경기종료"
+      "period": "경기종료",
+      "highlightVideoId": "3-T5MZHQrdg"
     },
     "2026-12-12|wkbl|하나은행|우리은행 우리WON": {
       "date": "2026-12-12",
@@ -110355,7 +110358,8 @@
           "player": "말루제",
           "minute": 79
         }
-      ]
+      ],
+      "highlightVideoId": "BEtKOwpf41s"
     },
     "2026-12-13|bundesliga|마인츠|프라이부르크": {
       "date": "2026-12-13",
@@ -115949,6 +115953,39 @@
       "awayScore": 3,
       "status": "finished",
       "period": "종료"
+    },
+    "2026-12-23|nba|워싱턴|토론토": {
+      "date": "2026-12-23",
+      "categoryId": "nba",
+      "gameId": "2026122227",
+      "homeTeam": "워싱턴",
+      "awayTeam": "토론토",
+      "homeScore": 109,
+      "awayScore": 102,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    "2026-12-23|nba|오클라호마시티|디트로이트": {
+      "date": "2026-12-23",
+      "categoryId": "nba",
+      "gameId": "2026122225",
+      "homeTeam": "오클라호마시티",
+      "awayTeam": "디트로이트",
+      "homeScore": 117,
+      "awayScore": 127,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    "2026-12-23|nba|골든스테이트|댈러스": {
+      "date": "2026-12-23",
+      "categoryId": "nba",
+      "gameId": "2026122209",
+      "homeTeam": "골든스테이트",
+      "awayTeam": "댈러스",
+      "homeScore": 118,
+      "awayScore": 128,
+      "status": "finished",
+      "period": "4쿼터"
     }
   },
   "results": [
@@ -225929,7 +225966,8 @@
           "player": "일링-주니어",
           "minute": 39
         }
-      ]
+      ],
+      "highlightVideoId": "_la6Pe7f-2c"
     },
     {
       "date": "2026-12-12",
@@ -226229,7 +226267,8 @@
           "minute": 90,
           "addedTime": 3
         }
-      ]
+      ],
+      "highlightVideoId": "U6TPJ3bGJgE"
     },
     {
       "date": "2026-12-12",
@@ -226240,7 +226279,8 @@
       "homeScore": 0,
       "awayScore": 0,
       "status": "finished",
-      "period": "경기종료"
+      "period": "경기종료",
+      "highlightVideoId": "3-T5MZHQrdg"
     },
     {
       "date": "2026-12-12",
@@ -226306,7 +226346,8 @@
           "player": "말루제",
           "minute": 79
         }
-      ]
+      ],
+      "highlightVideoId": "BEtKOwpf41s"
     },
     {
       "date": "2026-12-13",
@@ -231900,6 +231941,39 @@
       "awayScore": 3,
       "status": "finished",
       "period": "종료"
+    },
+    {
+      "date": "2026-12-23",
+      "categoryId": "nba",
+      "gameId": "2026122227",
+      "homeTeam": "워싱턴",
+      "awayTeam": "토론토",
+      "homeScore": 109,
+      "awayScore": 102,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    {
+      "date": "2026-12-23",
+      "categoryId": "nba",
+      "gameId": "2026122225",
+      "homeTeam": "오클라호마시티",
+      "awayTeam": "디트로이트",
+      "homeScore": 117,
+      "awayScore": 127,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    {
+      "date": "2026-12-23",
+      "categoryId": "nba",
+      "gameId": "2026122209",
+      "homeTeam": "골든스테이트",
+      "awayTeam": "댈러스",
+      "homeScore": 118,
+      "awayScore": 128,
+      "status": "finished",
+      "period": "4쿼터"
     }
   ]
 }
