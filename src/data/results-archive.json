@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T08:45:34.902Z",
+  "lastUpdated": "2026-12-24T15:40:31.402Z",
   "byKey": {
     "2026-05-18|denmark|쇠네르위스케|노르셸란": {
       "date": "2026-05-18",
@@ -109884,7 +109884,8 @@
           "player": "로테",
           "minute": 75
         }
-      ]
+      ],
+      "highlightVideoId": "BH52yEG0TjU"
     },
     "2026-12-12|bundesliga|쾰른|라이프치히": {
       "date": "2026-12-12",
@@ -110826,7 +110827,8 @@
           "player": "디블링",
           "minute": 72
         }
-      ]
+      ],
+      "highlightVideoId": "BXD5sF19W1M"
     },
     "2026-12-13|eredivisie|위트레흐트|시타르트": {
       "date": "2026-12-13",
@@ -116036,6 +116038,39 @@
       "status": "finished",
       "period": "종료"
     },
+    "2026-12-24|kbl|수원 KT|안양 정관장": {
+      "date": "2026-12-24",
+      "categoryId": "kbl",
+      "gameId": "2026122406704901114",
+      "homeTeam": "수원 KT",
+      "awayTeam": "안양 정관장",
+      "homeScore": 70,
+      "awayScore": 85,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    "2026-12-24|kbl|KCC|원주 DB": {
+      "date": "2026-12-24",
+      "categoryId": "kbl",
+      "gameId": "2026122460164901113",
+      "homeTeam": "KCC",
+      "awayTeam": "원주 DB",
+      "homeScore": 101,
+      "awayScore": 84,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    "2026-12-24|kovo|KB손해보험|삼성화재": {
+      "date": "2026-12-24",
+      "categoryId": "kovo",
+      "gameId": "20261224023M93",
+      "homeTeam": "KB손해보험",
+      "awayTeam": "삼성화재",
+      "homeScore": 3,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "종료"
+    },
     "2026-12-24|nba|애틀랜타|디트로이트": {
       "date": "2026-12-24",
       "categoryId": "nba",
@@ -116200,6 +116235,17 @@
       "awayScore": 109,
       "status": "finished",
       "period": "4쿼터"
+    },
+    "2026-12-24|wkovo|흥국생명|SOOP": {
+      "date": "2026-12-24",
+      "categoryId": "wkovo",
+      "gameId": "20261224023F94",
+      "homeTeam": "흥국생명",
+      "awayTeam": "SOOP",
+      "homeScore": 3,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "종료"
     }
   },
   "results": [
@@ -226086,7 +226132,8 @@
           "player": "로테",
           "minute": 75
         }
-      ]
+      ],
+      "highlightVideoId": "BH52yEG0TjU"
     },
     {
       "date": "2026-12-12",
@@ -227028,7 +227075,8 @@
           "player": "디블링",
           "minute": 72
         }
-      ]
+      ],
+      "highlightVideoId": "BXD5sF19W1M"
     },
     {
       "date": "2026-12-13",
@@ -232240,6 +232288,39 @@
     },
     {
       "date": "2026-12-24",
+      "categoryId": "kbl",
+      "gameId": "2026122406704901114",
+      "homeTeam": "수원 KT",
+      "awayTeam": "안양 정관장",
+      "homeScore": 70,
+      "awayScore": 85,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    {
+      "date": "2026-12-24",
+      "categoryId": "kbl",
+      "gameId": "2026122460164901113",
+      "homeTeam": "KCC",
+      "awayTeam": "원주 DB",
+      "homeScore": 101,
+      "awayScore": 84,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    {
+      "date": "2026-12-24",
+      "categoryId": "kovo",
+      "gameId": "20261224023M93",
+      "homeTeam": "KB손해보험",
+      "awayTeam": "삼성화재",
+      "homeScore": 3,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "종료"
+    },
+    {
+      "date": "2026-12-24",
       "categoryId": "nba",
       "gameId": "2026122301",
       "homeTeam": "애틀랜타",
@@ -232402,6 +232483,17 @@
       "awayScore": 109,
       "status": "finished",
       "period": "4쿼터"
+    },
+    {
+      "date": "2026-12-24",
+      "categoryId": "wkovo",
+      "gameId": "20261224023F94",
+      "homeTeam": "흥국생명",
+      "awayTeam": "SOOP",
+      "homeScore": 3,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "종료"
     }
   ]
 }
