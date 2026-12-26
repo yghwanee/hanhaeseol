@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T09:46:48.702Z",
+  "lastUpdated": "2026-12-26T14:53:09.745Z",
   "byKey": {
     "2026-12-25|kbl|창원 LG|대구 한국가스공사": {
       "date": "2026-12-25",
@@ -470,10 +470,23 @@
       "gameId": "nzPNYQr5Lh55vRO",
       "homeTeam": "아스톤 빌라",
       "awayTeam": "리즈",
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "잭슨",
+          "minute": 16
+        },
+        {
+          "team": "home",
+          "player": "그루예프",
+          "minute": 28,
+          "ownGoal": true
+        }
+      ]
     },
     "2026-12-26|epl|아스톤 빌라|리즈": {
       "date": "2026-12-26",
@@ -481,10 +494,23 @@
       "gameId": "nzPNYQr5Lh55vRO",
       "homeTeam": "아스톤 빌라",
       "awayTeam": "리즈",
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "잭슨",
+          "minute": 16
+        },
+        {
+          "team": "home",
+          "player": "그루예프",
+          "minute": 28,
+          "ownGoal": true
+        }
+      ]
     },
     "2026-12-27|epl|입스위치|브렌트퍼드": {
       "date": "2026-12-27",
@@ -580,10 +606,17 @@
       "gameId": "3pnBpUcQVG2ZGfk",
       "homeTeam": "셰필드",
       "awayTeam": "미들즈브러",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "브레레턴",
+          "minute": 18
+        }
+      ]
     },
     "2026-12-26|england2|볼튼|번리": {
       "date": "2026-12-26",
@@ -591,10 +624,27 @@
       "gameId": "jgRL6OAwXBM27PM",
       "homeTeam": "볼튼",
       "awayTeam": "번리",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "일링-주니어",
+          "minute": 47
+        },
+        {
+          "team": "away",
+          "player": "바넬",
+          "minute": 67
+        },
+        {
+          "team": "home",
+          "player": "하디",
+          "minute": 79
+        }
+      ]
     },
     "2026-12-27|england2|스토크|렉섬": {
       "date": "2026-12-27",
@@ -1190,10 +1240,23 @@
       "gameId": "nzPNYQr5Lh55vRO",
       "homeTeam": "아스톤 빌라",
       "awayTeam": "리즈",
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "잭슨",
+          "minute": 16
+        },
+        {
+          "team": "home",
+          "player": "그루예프",
+          "minute": 28,
+          "ownGoal": true
+        }
+      ]
     },
     {
       "date": "2026-12-27",
@@ -1278,10 +1341,17 @@
       "gameId": "3pnBpUcQVG2ZGfk",
       "homeTeam": "셰필드",
       "awayTeam": "미들즈브러",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "브레레턴",
+          "minute": 18
+        }
+      ]
     },
     {
       "date": "2026-12-26",
@@ -1289,10 +1359,27 @@
       "gameId": "jgRL6OAwXBM27PM",
       "homeTeam": "볼튼",
       "awayTeam": "번리",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "일링-주니어",
+          "minute": 47
+        },
+        {
+          "team": "away",
+          "player": "바넬",
+          "minute": 67
+        },
+        {
+          "team": "home",
+          "player": "하디",
+          "minute": 79
+        }
+      ]
     },
     {
       "date": "2026-12-27",
