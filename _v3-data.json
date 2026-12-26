@@ -1,0 +1,106 @@
+{
+  "mast": "TOMORROW",
+  "dateLong": "12월 27일 일요일",
+  "dateShort": "12.27",
+  "hero": {
+    "home": "서울 SK",
+    "away": "울산 현대모비스",
+    "league": "KBL",
+    "when": "낮 2시, 티빙"
+  },
+  "slides": [
+    {
+      "kind": "hero",
+      "ball": "basketball"
+    },
+    {
+      "kind": "match",
+      "title": "경기 정보",
+      "ball": "basketball",
+      "matchup": "서울 SK vs 울산 현대모비스",
+      "time": "14:00",
+      "platform": "티빙"
+    },
+    {
+      "kind": "list",
+      "title": "V리그 2경기",
+      "ball": "volleyball",
+      "rows": [
+        {
+          "time": "13:45",
+          "home": "삼성화재",
+          "away": "우리카드",
+          "matchup": "삼성화재 vs 우리카드",
+          "platform": "KBS N SPORTS"
+        },
+        {
+          "time": "15:45",
+          "home": "SOOP",
+          "away": "현대건설",
+          "matchup": "SOOP vs 현대건설",
+          "platform": "SBS Sports"
+        }
+      ],
+      "more": 0
+    },
+    {
+      "kind": "list",
+      "title": "KBL 2경기",
+      "ball": "basketball",
+      "rows": [
+        {
+          "time": "14:00",
+          "home": "대구 한국가스공사",
+          "away": "서울 삼성",
+          "matchup": "대구 한국가스공사 vs 서울 삼성",
+          "platform": "tvN SPORTS"
+        },
+        {
+          "time": "16:20",
+          "home": "창원 LG",
+          "away": "고양 소노",
+          "matchup": "창원 LG vs 고양 소노",
+          "platform": "tvN SPORTS"
+        }
+      ],
+      "more": 0
+    },
+    {
+      "kind": "summary",
+      "title": "내일 한눈에",
+      "ball": "basketball",
+      "rows": [
+        {
+          "time": "02:45",
+          "sport": "축구",
+          "label": "스코티시 프리미어십 1경기"
+        },
+        {
+          "time": "13:45",
+          "sport": "배구",
+          "label": "V리그 2경기"
+        },
+        {
+          "time": "14:00",
+          "sport": "농구",
+          "label": "KBL 3경기"
+        },
+        {
+          "time": "15:50",
+          "sport": "농구",
+          "label": "WKBL 2경기"
+        }
+      ]
+    }
+  ],
+  "color": {
+    "stub": "#1F5BFF",
+    "acc": "#1A4FE0",
+    "hero": "#8FB2FF",
+    "bgA": "#0b1a45",
+    "bgB": "#0c0d10"
+  },
+  "photo": "file:///home/runner/work/hanhaeseol/hanhaeseol/templates/instagram/hooks/ChatGPT%20Image%202026%EB%85%84%204%EC%9B%94%2029%EC%9D%BC%20%EC%98%A4%ED%9B%84%2004_20_04.png",
+  "logo": "file:///home/runner/work/hanhaeseol/hanhaeseol/assets/logo.png",
+  "noUrl": false
+}
