@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T16:17:56.924Z",
+  "lastUpdated": "2026-12-26T21:01:19.799Z",
   "byKey": {
     "2026-12-26|kbl|원주 DB|안양 정관장": {
       "date": "2026-12-26",
@@ -172,10 +172,10 @@
       "gameId": "2026122627",
       "homeTeam": "워싱턴",
       "awayTeam": "포틀랜드",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "1쿼터"
+      "homeScore": 123,
+      "awayScore": 113,
+      "status": "finished",
+      "period": "4쿼터"
     },
     "2026-12-27|nba|애틀랜타|샬럿": {
       "date": "2026-12-27",
@@ -183,9 +183,10 @@
       "gameId": "2026122601",
       "homeTeam": "애틀랜타",
       "awayTeam": "샬럿",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled"
+      "homeScore": 32,
+      "awayScore": 27,
+      "status": "live",
+      "period": "1쿼터"
     },
     "2026-12-27|nba|유타|인디애나": {
       "date": "2026-12-27",
@@ -195,7 +196,8 @@
       "awayTeam": "인디애나",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled"
+      "status": "scheduled",
+      "period": "1쿼터"
     },
     "2026-12-27|nba|브루클린|뉴올리언즈": {
       "date": "2026-12-27",
@@ -205,7 +207,8 @@
       "awayTeam": "뉴올리언스",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled"
+      "status": "scheduled",
+      "period": "1쿼터"
     },
     "2026-12-27|nba|브루클린|뉴올리언스": {
       "date": "2026-12-27",
@@ -215,7 +218,8 @@
       "awayTeam": "뉴올리언스",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled"
+      "status": "scheduled",
+      "period": "1쿼터"
     },
     "2026-12-27|nba|올랜도|토론토": {
       "date": "2026-12-27",
@@ -225,7 +229,8 @@
       "awayTeam": "토론토",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled"
+      "status": "scheduled",
+      "period": "1쿼터"
     },
     "2026-12-27|nba|시카고|디트로이트": {
       "date": "2026-12-27",
@@ -560,7 +565,8 @@
           "minute": 28,
           "ownGoal": true
         }
-      ]
+      ],
+      "highlightVideoId": "94M0q3MORxI"
     },
     "2026-12-26|epl|아스톤 빌라|리즈": {
       "date": "2026-12-26",
@@ -584,7 +590,8 @@
           "minute": 28,
           "ownGoal": true
         }
-      ]
+      ],
+      "highlightVideoId": "94M0q3MORxI"
     },
     "2026-12-27|epl|입스위치|브렌트퍼드": {
       "date": "2026-12-27",
@@ -594,8 +601,8 @@
       "awayTeam": "브렌트포드",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "live",
-      "period": "후반 13'"
+      "status": "finished",
+      "period": "경기종료"
     },
     "2026-12-27|epl|입스위치|브렌트포드": {
       "date": "2026-12-27",
@@ -605,8 +612,8 @@
       "awayTeam": "브렌트포드",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "live",
-      "period": "후반 13'"
+      "status": "finished",
+      "period": "경기종료"
     },
     "2026-12-27|epl|풀럼|브라이턴": {
       "date": "2026-12-27",
@@ -615,9 +622,9 @@
       "homeTeam": "풀럼",
       "awayTeam": "브라이턴",
       "homeScore": 0,
-      "awayScore": 3,
-      "status": "live",
-      "period": "후반 14'",
+      "awayScore": 4,
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
@@ -633,6 +640,11 @@
           "team": "away",
           "player": "코스툴라스",
           "minute": 57
+        },
+        {
+          "team": "away",
+          "player": "아야리",
+          "minute": 90
         }
       ]
     },
@@ -643,14 +655,19 @@
       "homeTeam": "에버턴",
       "awayTeam": "선덜랜드",
       "homeScore": 0,
-      "awayScore": 1,
-      "status": "live",
-      "period": "후반 12'",
+      "awayScore": 2,
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
           "player": "앙굴로",
           "minute": 41
+        },
+        {
+          "team": "away",
+          "player": "사디키",
+          "minute": 70
         }
       ]
     },
@@ -662,15 +679,16 @@
       "awayTeam": "본머스",
       "homeScore": 1,
       "awayScore": 0,
-      "status": "live",
-      "period": "후반 14'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "home",
           "player": "매디슨",
           "minute": 12
         }
-      ]
+      ],
+      "highlightVideoId": "7ggGhBFbwo0"
     },
     "2026-12-27|epl|헐 시티|리버풀": {
       "date": "2026-12-27",
@@ -678,10 +696,24 @@
       "gameId": "cn4m6Q7LvUOJfMJ",
       "homeTeam": "헐 시티",
       "awayTeam": "리버풀",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "away",
+          "player": "맥 알리스터",
+          "minute": 45,
+          "addedTime": 1
+        },
+        {
+          "team": "home",
+          "player": "이건",
+          "minute": 60
+        }
+      ],
+      "highlightVideoId": "eLNa7ZGYtKc"
     },
     "2026-12-27|epl|뉴캐슬|맨시티": {
       "date": "2026-12-27",
@@ -689,10 +721,27 @@
       "gameId": "mdkPSTU7TL4K064",
       "homeTeam": "뉴캐슬",
       "awayTeam": "맨시티",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "live",
+      "period": "전반종료",
+      "goals": [
+        {
+          "team": "away",
+          "player": "홀란",
+          "minute": 17
+        },
+        {
+          "team": "home",
+          "player": "머피",
+          "minute": 41
+        },
+        {
+          "team": "away",
+          "player": "도쿠",
+          "minute": 44
+        }
+      ]
     },
     "2026-12-27|epl|코벤트리|첼시": {
       "date": "2026-12-27",
@@ -791,10 +840,10 @@
       "gameId": "3qWvsgM7nALYRD9",
       "homeTeam": "스토크",
       "awayTeam": "렉섬",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 2,
-      "status": "live",
-      "period": "후반 13'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
@@ -805,6 +854,11 @@
           "team": "away",
           "player": "에코미에",
           "minute": 42
+        },
+        {
+          "team": "home",
+          "player": "마누프",
+          "minute": 59
         }
       ]
     },
@@ -816,8 +870,8 @@
       "awayTeam": "웨스트 브롬",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "live",
-      "period": "후반 15'"
+      "status": "finished",
+      "period": "경기종료"
     },
     "2026-12-27|england2|프레스턴|더비 카운티": {
       "date": "2026-12-27",
@@ -825,10 +879,23 @@
       "gameId": "ha4pxpkL2hsLtXa",
       "homeTeam": "프레스턴",
       "awayTeam": "더비 카운티",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "live",
-      "period": "후반 12'"
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "away",
+          "player": "프라울로",
+          "minute": 73
+        },
+        {
+          "team": "home",
+          "player": "디바인",
+          "minute": 90,
+          "addedTime": 3
+        }
+      ]
     },
     "2026-12-27|england2|카디프|밀월": {
       "date": "2026-12-27",
@@ -838,8 +905,8 @@
       "awayTeam": "밀월",
       "homeScore": 0,
       "awayScore": 1,
-      "status": "live",
-      "period": "후반 15'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
@@ -855,14 +922,19 @@
       "homeTeam": "블랙번",
       "awayTeam": "버밍엄",
       "homeScore": 0,
-      "awayScore": 1,
-      "status": "live",
-      "period": "후반 14'",
+      "awayScore": 2,
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
           "player": "카를로스 비센테",
           "minute": 39
+        },
+        {
+          "team": "away",
+          "player": "그레이",
+          "minute": 84
         }
       ]
     },
@@ -872,10 +944,23 @@
       "gameId": "uCCJ9E6OEePpDb0",
       "homeTeam": "QPR",
       "awayTeam": "브리스톨 C",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "live",
-      "period": "후반 17'"
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "알레마예후",
+          "minute": 86
+        },
+        {
+          "team": "away",
+          "player": "그린우드",
+          "minute": 90,
+          "addedTime": 2
+        }
+      ]
     },
     "2026-12-27|england2|울버햄튼|스완지": {
       "date": "2026-12-27",
@@ -883,15 +968,31 @@
       "gameId": "x1sj3gZDhf95oau",
       "homeTeam": "울버햄튼",
       "awayTeam": "스완지",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "live",
-      "period": "후반 15'",
+      "homeScore": 2,
+      "awayScore": 2,
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "home",
           "player": "암스트롱",
           "minute": 23
+        },
+        {
+          "team": "away",
+          "player": "스튜어트",
+          "minute": 72
+        },
+        {
+          "team": "home",
+          "player": "마테우스 마네",
+          "minute": 78
+        },
+        {
+          "team": "away",
+          "player": "오포쿠",
+          "minute": 90,
+          "addedTime": 1
         }
       ]
     },
@@ -903,8 +1004,8 @@
       "awayTeam": "노리치",
       "homeScore": 1,
       "awayScore": 1,
-      "status": "live",
-      "period": "후반 11'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "home",
@@ -924,10 +1025,10 @@
       "gameId": "XtlqsVxc17NOagC",
       "homeTeam": "찰튼",
       "awayTeam": "사우스햄튼",
-      "homeScore": 1,
+      "homeScore": 2,
       "awayScore": 1,
-      "status": "live",
-      "period": "후반 12'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "home",
@@ -939,6 +1040,11 @@
           "player": "아자즈",
           "minute": 45,
           "addedTime": 2
+        },
+        {
+          "team": "home",
+          "player": "고덴",
+          "minute": 64
         }
       ]
     },
@@ -948,10 +1054,10 @@
       "gameId": "XtlqsVxc17NOagC",
       "homeTeam": "찰튼",
       "awayTeam": "사우스햄튼",
-      "homeScore": 1,
+      "homeScore": 2,
       "awayScore": 1,
-      "status": "live",
-      "period": "후반 12'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "home",
@@ -963,6 +1069,11 @@
           "player": "아자즈",
           "minute": 45,
           "addedTime": 2
+        },
+        {
+          "team": "home",
+          "player": "고덴",
+          "minute": 64
         }
       ]
     },
@@ -972,10 +1083,10 @@
       "gameId": "z5wvPv3FL5XqxNM",
       "homeTeam": "포츠머스",
       "awayTeam": "왓퍼드",
-      "homeScore": 3,
-      "awayScore": 2,
-      "status": "live",
-      "period": "후반 14'",
+      "homeScore": 4,
+      "awayScore": 4,
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "home",
@@ -1002,6 +1113,22 @@
           "team": "away",
           "player": "보아두",
           "minute": 48
+        },
+        {
+          "team": "home",
+          "player": "카마라",
+          "minute": 78
+        },
+        {
+          "team": "away",
+          "player": "디아",
+          "minute": 87,
+          "ownGoal": true
+        },
+        {
+          "team": "away",
+          "player": "이케르 브라보",
+          "minute": 89
         }
       ]
     },
@@ -1022,10 +1149,23 @@
       "gameId": "1PHSYwcMjaIPFRf",
       "homeTeam": "셀틱 FC",
       "awayTeam": "마더웰",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "live",
-      "period": "후반 16'"
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "away",
+          "player": "레빗",
+          "minute": 85
+        },
+        {
+          "team": "home",
+          "player": "도노반",
+          "minute": 90,
+          "addedTime": 4
+        }
+      ]
     },
     "2026-12-27|spl|셀틱 FC|마더웰": {
       "date": "2026-12-27",
@@ -1033,10 +1173,23 @@
       "gameId": "1PHSYwcMjaIPFRf",
       "homeTeam": "셀틱 FC",
       "awayTeam": "마더웰",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "live",
-      "period": "후반 16'"
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "away",
+          "player": "레빗",
+          "minute": 85
+        },
+        {
+          "team": "home",
+          "player": "도노반",
+          "minute": 90,
+          "addedTime": 4
+        }
+      ]
     },
     "2026-12-27|spl|던디|세인트 미렌": {
       "date": "2026-12-27",
@@ -1044,10 +1197,10 @@
       "gameId": "6ieClcj6LuQc5CX",
       "homeTeam": "던디",
       "awayTeam": "세인트 미렌 FC",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "live",
-      "period": "후반 14'",
+      "homeScore": 3,
+      "awayScore": 2,
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
@@ -1059,6 +1212,21 @@
           "team": "home",
           "player": "웨슬리",
           "minute": 45
+        },
+        {
+          "team": "home",
+          "player": "헤이",
+          "minute": 62
+        },
+        {
+          "team": "home",
+          "player": "해밀턴",
+          "minute": 83
+        },
+        {
+          "team": "away",
+          "player": "니소",
+          "minute": 85
         }
       ]
     },
@@ -1068,10 +1236,10 @@
       "gameId": "6ieClcj6LuQc5CX",
       "homeTeam": "던디",
       "awayTeam": "세인트 미렌 FC",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "live",
-      "period": "후반 14'",
+      "homeScore": 3,
+      "awayScore": 2,
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
@@ -1083,6 +1251,21 @@
           "team": "home",
           "player": "웨슬리",
           "minute": 45
+        },
+        {
+          "team": "home",
+          "player": "헤이",
+          "minute": 62
+        },
+        {
+          "team": "home",
+          "player": "해밀턴",
+          "minute": 83
+        },
+        {
+          "team": "away",
+          "player": "니소",
+          "minute": 85
         }
       ]
     },
@@ -1093,9 +1276,9 @@
       "homeTeam": "세인트 존스턴",
       "awayTeam": "애버딘 FC",
       "homeScore": 2,
-      "awayScore": 1,
-      "status": "live",
-      "period": "후반 12'",
+      "awayScore": 3,
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
@@ -1112,6 +1295,16 @@
           "team": "home",
           "player": "디아바테",
           "minute": 34
+        },
+        {
+          "team": "away",
+          "player": "요가네",
+          "minute": 61
+        },
+        {
+          "team": "away",
+          "player": "마후",
+          "minute": 77
         }
       ]
     },
@@ -1122,9 +1315,9 @@
       "homeTeam": "세인트 존스턴",
       "awayTeam": "애버딘 FC",
       "homeScore": 2,
-      "awayScore": 1,
-      "status": "live",
-      "period": "후반 12'",
+      "awayScore": 3,
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
@@ -1141,6 +1334,16 @@
           "team": "home",
           "player": "디아바테",
           "minute": 34
+        },
+        {
+          "team": "away",
+          "player": "요가네",
+          "minute": 61
+        },
+        {
+          "team": "away",
+          "player": "마후",
+          "minute": 77
         }
       ]
     },
@@ -1152,8 +1355,8 @@
       "awayTeam": "던디 유나이티드",
       "homeScore": 0,
       "awayScore": 1,
-      "status": "live",
-      "period": "후반 15'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
@@ -1170,8 +1373,8 @@
       "awayTeam": "던디 유나이티드",
       "homeScore": 0,
       "awayScore": 1,
-      "status": "live",
-      "period": "후반 15'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
@@ -1186,10 +1389,38 @@
       "gameId": "dAfSDUkXeKCmdnV",
       "homeTeam": "킬마녹",
       "awayTeam": "레인저스 FC",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 1,
+      "awayScore": 4,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "away",
+          "player": "페르난데즈",
+          "minute": 6
+        },
+        {
+          "team": "away",
+          "player": "나데리",
+          "minute": 32
+        },
+        {
+          "team": "away",
+          "player": "맥카시",
+          "minute": 56,
+          "ownGoal": true
+        },
+        {
+          "team": "away",
+          "player": "김민수",
+          "minute": 70
+        },
+        {
+          "team": "home",
+          "player": "킬티",
+          "minute": 75
+        }
+      ]
     },
     "2026-12-27|spl|킬마녹|레인저스 FC": {
       "date": "2026-12-27",
@@ -1197,10 +1428,38 @@
       "gameId": "dAfSDUkXeKCmdnV",
       "homeTeam": "킬마녹",
       "awayTeam": "레인저스 FC",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 1,
+      "awayScore": 4,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "away",
+          "player": "페르난데즈",
+          "minute": 6
+        },
+        {
+          "team": "away",
+          "player": "나데리",
+          "minute": 32
+        },
+        {
+          "team": "away",
+          "player": "맥카시",
+          "minute": 56,
+          "ownGoal": true
+        },
+        {
+          "team": "away",
+          "player": "김민수",
+          "minute": 70
+        },
+        {
+          "team": "home",
+          "player": "킬티",
+          "minute": 75
+        }
+      ]
     },
     "2026-12-27|spl|하츠|하이버니언": {
       "date": "2026-12-27",
@@ -1353,10 +1612,10 @@
       "gameId": "2026122627",
       "homeTeam": "워싱턴",
       "awayTeam": "포틀랜드",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "1쿼터"
+      "homeScore": 123,
+      "awayScore": 113,
+      "status": "finished",
+      "period": "4쿼터"
     },
     {
       "date": "2026-12-27",
@@ -1364,9 +1623,10 @@
       "gameId": "2026122601",
       "homeTeam": "애틀랜타",
       "awayTeam": "샬럿",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled"
+      "homeScore": 32,
+      "awayScore": 27,
+      "status": "live",
+      "period": "1쿼터"
     },
     {
       "date": "2026-12-27",
@@ -1376,7 +1636,8 @@
       "awayTeam": "인디애나",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled"
+      "status": "scheduled",
+      "period": "1쿼터"
     },
     {
       "date": "2026-12-27",
@@ -1386,7 +1647,8 @@
       "awayTeam": "뉴올리언스",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled"
+      "status": "scheduled",
+      "period": "1쿼터"
     },
     {
       "date": "2026-12-27",
@@ -1396,7 +1658,8 @@
       "awayTeam": "토론토",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled"
+      "status": "scheduled",
+      "period": "1쿼터"
     },
     {
       "date": "2026-12-27",
@@ -1658,7 +1921,8 @@
           "minute": 28,
           "ownGoal": true
         }
-      ]
+      ],
+      "highlightVideoId": "94M0q3MORxI"
     },
     {
       "date": "2026-12-27",
@@ -1668,8 +1932,8 @@
       "awayTeam": "브렌트포드",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "live",
-      "period": "후반 13'"
+      "status": "finished",
+      "period": "경기종료"
     },
     {
       "date": "2026-12-27",
@@ -1678,9 +1942,9 @@
       "homeTeam": "풀럼",
       "awayTeam": "브라이턴",
       "homeScore": 0,
-      "awayScore": 3,
-      "status": "live",
-      "period": "후반 14'",
+      "awayScore": 4,
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
@@ -1696,6 +1960,11 @@
           "team": "away",
           "player": "코스툴라스",
           "minute": 57
+        },
+        {
+          "team": "away",
+          "player": "아야리",
+          "minute": 90
         }
       ]
     },
@@ -1706,14 +1975,19 @@
       "homeTeam": "에버턴",
       "awayTeam": "선덜랜드",
       "homeScore": 0,
-      "awayScore": 1,
-      "status": "live",
-      "period": "후반 12'",
+      "awayScore": 2,
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
           "player": "앙굴로",
           "minute": 41
+        },
+        {
+          "team": "away",
+          "player": "사디키",
+          "minute": 70
         }
       ]
     },
@@ -1725,15 +1999,16 @@
       "awayTeam": "본머스",
       "homeScore": 1,
       "awayScore": 0,
-      "status": "live",
-      "period": "후반 14'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "home",
           "player": "매디슨",
           "minute": 12
         }
-      ]
+      ],
+      "highlightVideoId": "7ggGhBFbwo0"
     },
     {
       "date": "2026-12-27",
@@ -1741,10 +2016,24 @@
       "gameId": "cn4m6Q7LvUOJfMJ",
       "homeTeam": "헐 시티",
       "awayTeam": "리버풀",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "away",
+          "player": "맥 알리스터",
+          "minute": 45,
+          "addedTime": 1
+        },
+        {
+          "team": "home",
+          "player": "이건",
+          "minute": 60
+        }
+      ],
+      "highlightVideoId": "eLNa7ZGYtKc"
     },
     {
       "date": "2026-12-27",
@@ -1752,10 +2041,27 @@
       "gameId": "mdkPSTU7TL4K064",
       "homeTeam": "뉴캐슬",
       "awayTeam": "맨시티",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "live",
+      "period": "전반종료",
+      "goals": [
+        {
+          "team": "away",
+          "player": "홀란",
+          "minute": 17
+        },
+        {
+          "team": "home",
+          "player": "머피",
+          "minute": 41
+        },
+        {
+          "team": "away",
+          "player": "도쿠",
+          "minute": 44
+        }
+      ]
     },
     {
       "date": "2026-12-27",
@@ -1843,10 +2149,10 @@
       "gameId": "3qWvsgM7nALYRD9",
       "homeTeam": "스토크",
       "awayTeam": "렉섬",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 2,
-      "status": "live",
-      "period": "후반 13'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
@@ -1857,6 +2163,11 @@
           "team": "away",
           "player": "에코미에",
           "minute": 42
+        },
+        {
+          "team": "home",
+          "player": "마누프",
+          "minute": 59
         }
       ]
     },
@@ -1868,8 +2179,8 @@
       "awayTeam": "웨스트 브롬",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "live",
-      "period": "후반 15'"
+      "status": "finished",
+      "period": "경기종료"
     },
     {
       "date": "2026-12-27",
@@ -1877,10 +2188,23 @@
       "gameId": "ha4pxpkL2hsLtXa",
       "homeTeam": "프레스턴",
       "awayTeam": "더비 카운티",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "live",
-      "period": "후반 12'"
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "away",
+          "player": "프라울로",
+          "minute": 73
+        },
+        {
+          "team": "home",
+          "player": "디바인",
+          "minute": 90,
+          "addedTime": 3
+        }
+      ]
     },
     {
       "date": "2026-12-27",
@@ -1890,8 +2214,8 @@
       "awayTeam": "밀월",
       "homeScore": 0,
       "awayScore": 1,
-      "status": "live",
-      "period": "후반 15'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
@@ -1907,14 +2231,19 @@
       "homeTeam": "블랙번",
       "awayTeam": "버밍엄",
       "homeScore": 0,
-      "awayScore": 1,
-      "status": "live",
-      "period": "후반 14'",
+      "awayScore": 2,
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
           "player": "카를로스 비센테",
           "minute": 39
+        },
+        {
+          "team": "away",
+          "player": "그레이",
+          "minute": 84
         }
       ]
     },
@@ -1924,10 +2253,23 @@
       "gameId": "uCCJ9E6OEePpDb0",
       "homeTeam": "QPR",
       "awayTeam": "브리스톨 C",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "live",
-      "period": "후반 17'"
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "알레마예후",
+          "minute": 86
+        },
+        {
+          "team": "away",
+          "player": "그린우드",
+          "minute": 90,
+          "addedTime": 2
+        }
+      ]
     },
     {
       "date": "2026-12-27",
@@ -1935,15 +2277,31 @@
       "gameId": "x1sj3gZDhf95oau",
       "homeTeam": "울버햄튼",
       "awayTeam": "스완지",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "live",
-      "period": "후반 15'",
+      "homeScore": 2,
+      "awayScore": 2,
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "home",
           "player": "암스트롱",
           "minute": 23
+        },
+        {
+          "team": "away",
+          "player": "스튜어트",
+          "minute": 72
+        },
+        {
+          "team": "home",
+          "player": "마테우스 마네",
+          "minute": 78
+        },
+        {
+          "team": "away",
+          "player": "오포쿠",
+          "minute": 90,
+          "addedTime": 1
         }
       ]
     },
@@ -1955,8 +2313,8 @@
       "awayTeam": "노리치",
       "homeScore": 1,
       "awayScore": 1,
-      "status": "live",
-      "period": "후반 11'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "home",
@@ -1976,10 +2334,10 @@
       "gameId": "XtlqsVxc17NOagC",
       "homeTeam": "찰튼",
       "awayTeam": "사우스햄튼",
-      "homeScore": 1,
+      "homeScore": 2,
       "awayScore": 1,
-      "status": "live",
-      "period": "후반 12'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "home",
@@ -1991,6 +2349,11 @@
           "player": "아자즈",
           "minute": 45,
           "addedTime": 2
+        },
+        {
+          "team": "home",
+          "player": "고덴",
+          "minute": 64
         }
       ]
     },
@@ -2000,10 +2363,10 @@
       "gameId": "z5wvPv3FL5XqxNM",
       "homeTeam": "포츠머스",
       "awayTeam": "왓퍼드",
-      "homeScore": 3,
-      "awayScore": 2,
-      "status": "live",
-      "period": "후반 14'",
+      "homeScore": 4,
+      "awayScore": 4,
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "home",
@@ -2030,6 +2393,22 @@
           "team": "away",
           "player": "보아두",
           "minute": 48
+        },
+        {
+          "team": "home",
+          "player": "카마라",
+          "minute": 78
+        },
+        {
+          "team": "away",
+          "player": "디아",
+          "minute": 87,
+          "ownGoal": true
+        },
+        {
+          "team": "away",
+          "player": "이케르 브라보",
+          "minute": 89
         }
       ]
     },
@@ -2050,10 +2429,23 @@
       "gameId": "1PHSYwcMjaIPFRf",
       "homeTeam": "셀틱 FC",
       "awayTeam": "마더웰",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "live",
-      "period": "후반 16'"
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "away",
+          "player": "레빗",
+          "minute": 85
+        },
+        {
+          "team": "home",
+          "player": "도노반",
+          "minute": 90,
+          "addedTime": 4
+        }
+      ]
     },
     {
       "date": "2026-12-27",
@@ -2061,10 +2453,10 @@
       "gameId": "6ieClcj6LuQc5CX",
       "homeTeam": "던디",
       "awayTeam": "세인트 미렌 FC",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "live",
-      "period": "후반 14'",
+      "homeScore": 3,
+      "awayScore": 2,
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
@@ -2076,6 +2468,21 @@
           "team": "home",
           "player": "웨슬리",
           "minute": 45
+        },
+        {
+          "team": "home",
+          "player": "헤이",
+          "minute": 62
+        },
+        {
+          "team": "home",
+          "player": "해밀턴",
+          "minute": 83
+        },
+        {
+          "team": "away",
+          "player": "니소",
+          "minute": 85
         }
       ]
     },
@@ -2086,9 +2493,9 @@
       "homeTeam": "세인트 존스턴",
       "awayTeam": "애버딘 FC",
       "homeScore": 2,
-      "awayScore": 1,
-      "status": "live",
-      "period": "후반 12'",
+      "awayScore": 3,
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
@@ -2105,6 +2512,16 @@
           "team": "home",
           "player": "디아바테",
           "minute": 34
+        },
+        {
+          "team": "away",
+          "player": "요가네",
+          "minute": 61
+        },
+        {
+          "team": "away",
+          "player": "마후",
+          "minute": 77
         }
       ]
     },
@@ -2116,8 +2533,8 @@
       "awayTeam": "던디 유나이티드",
       "homeScore": 0,
       "awayScore": 1,
-      "status": "live",
-      "period": "후반 15'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
@@ -2132,10 +2549,38 @@
       "gameId": "dAfSDUkXeKCmdnV",
       "homeTeam": "킬마녹",
       "awayTeam": "레인저스 FC",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 1,
+      "awayScore": 4,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "away",
+          "player": "페르난데즈",
+          "minute": 6
+        },
+        {
+          "team": "away",
+          "player": "나데리",
+          "minute": 32
+        },
+        {
+          "team": "away",
+          "player": "맥카시",
+          "minute": 56,
+          "ownGoal": true
+        },
+        {
+          "team": "away",
+          "player": "김민수",
+          "minute": 70
+        },
+        {
+          "team": "home",
+          "player": "킬티",
+          "minute": 75
+        }
+      ]
     },
     {
       "date": "2026-12-27",
