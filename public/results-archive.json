@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T07:05:52.775Z",
+  "lastUpdated": "2026-12-27T14:28:51.063Z",
   "byKey": {
     "2026-05-18|denmark|쇠네르위스케|노르셸란": {
       "date": "2026-05-18",
@@ -116939,6 +116939,39 @@
       "status": "finished",
       "period": "4쿼터"
     },
+    "2026-12-27|kbl|대구 한국가스공사|서울 삼성": {
+      "date": "2026-12-27",
+      "categoryId": "kbl",
+      "gameId": "2026122764354901121",
+      "homeTeam": "대구 한국가스공사",
+      "awayTeam": "서울 삼성",
+      "homeScore": 75,
+      "awayScore": 63,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    "2026-12-27|kbl|창원 LG|소노": {
+      "date": "2026-12-27",
+      "categoryId": "kbl",
+      "gameId": "2026122750664901122",
+      "homeTeam": "창원 LG",
+      "awayTeam": "소노",
+      "homeScore": 66,
+      "awayScore": 80,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    "2026-12-27|kovo|삼성화재|우리카드": {
+      "date": "2026-12-27",
+      "categoryId": "kovo",
+      "gameId": "20261227023M99",
+      "homeTeam": "삼성화재",
+      "awayTeam": "우리카드",
+      "homeScore": 3,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "종료"
+    },
     "2026-12-27|nba|워싱턴|포틀랜드": {
       "date": "2026-12-27",
       "categoryId": "nba",
@@ -117186,6 +117219,46 @@
           "minute": 75
         }
       ]
+    },
+    "2026-12-27|spl|하츠|하이버니언 FC": {
+      "date": "2026-12-27",
+      "categoryId": "spl",
+      "gameId": "LcLOTDivrsBQnDJ",
+      "homeTeam": "하츠",
+      "awayTeam": "하이버니언 FC",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "알테나",
+          "minute": 68
+        }
+      ]
+    },
+    "2026-12-27|wkbl|KB스타즈|신한은행 에스버드": {
+      "date": "2026-12-27",
+      "categoryId": "wkbl",
+      "gameId": "202612270470149",
+      "homeTeam": "KB스타즈",
+      "awayTeam": "신한은행 에스버드",
+      "homeScore": 77,
+      "awayScore": 67,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    "2026-12-27|wkovo|SOOP|현대건설": {
+      "date": "2026-12-27",
+      "categoryId": "wkovo",
+      "gameId": "20261227023F100",
+      "homeTeam": "SOOP",
+      "awayTeam": "현대건설",
+      "homeScore": 3,
+      "awayScore": 2,
+      "status": "finished",
+      "period": "종료"
     }
   },
   "results": [
@@ -234129,6 +234202,39 @@
     },
     {
       "date": "2026-12-27",
+      "categoryId": "kbl",
+      "gameId": "2026122764354901121",
+      "homeTeam": "대구 한국가스공사",
+      "awayTeam": "서울 삼성",
+      "homeScore": 75,
+      "awayScore": 63,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    {
+      "date": "2026-12-27",
+      "categoryId": "kbl",
+      "gameId": "2026122750664901122",
+      "homeTeam": "창원 LG",
+      "awayTeam": "소노",
+      "homeScore": 66,
+      "awayScore": 80,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    {
+      "date": "2026-12-27",
+      "categoryId": "kovo",
+      "gameId": "20261227023M99",
+      "homeTeam": "삼성화재",
+      "awayTeam": "우리카드",
+      "homeScore": 3,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "종료"
+    },
+    {
+      "date": "2026-12-27",
       "categoryId": "nba",
       "gameId": "2026122627",
       "homeTeam": "워싱턴",
@@ -234374,6 +234480,46 @@
           "minute": 75
         }
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "categoryId": "spl",
+      "gameId": "LcLOTDivrsBQnDJ",
+      "homeTeam": "하츠",
+      "awayTeam": "하이버니언 FC",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "알테나",
+          "minute": 68
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "categoryId": "wkbl",
+      "gameId": "202612270470149",
+      "homeTeam": "KB스타즈",
+      "awayTeam": "신한은행 에스버드",
+      "homeScore": 77,
+      "awayScore": 67,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    {
+      "date": "2026-12-27",
+      "categoryId": "wkovo",
+      "gameId": "20261227023F100",
+      "homeTeam": "SOOP",
+      "awayTeam": "현대건설",
+      "homeScore": 3,
+      "awayScore": 2,
+      "status": "finished",
+      "period": "종료"
     }
   ]
 }
