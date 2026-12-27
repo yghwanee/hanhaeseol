@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T19:40:58.966Z",
+  "lastUpdated": "2026-12-27T23:46:11.427Z",
   "byKey": {
     "2026-05-18|denmark|쇠네르위스케|노르셸란": {
       "date": "2026-05-18",
@@ -117324,7 +117324,8 @@
           "minute": 90,
           "addedTime": 3
         }
-      ]
+      ],
+      "highlightVideoId": "v5yeRo2HBlE"
     },
     "2026-12-28|epl|맨유|노팅엄": {
       "date": "2026-12-28",
@@ -117349,6 +117350,41 @@
         }
       ],
       "highlightVideoId": "2OKKMr8kGi0"
+    },
+    "2026-12-28|epl|크리스털|아스날": {
+      "date": "2026-12-28",
+      "categoryId": "epl",
+      "gameId": "OuzJbcSktQ4LCsE",
+      "homeTeam": "크리스털",
+      "awayTeam": "아스날",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "away",
+          "player": "하베르츠",
+          "minute": 71
+        },
+        {
+          "team": "home",
+          "player": "디사시",
+          "minute": 80
+        }
+      ],
+      "highlightVideoId": "25SG7WtrjIA"
+    },
+    "2026-12-28|nba|휴스턴|오클라호마시티": {
+      "date": "2026-12-28",
+      "categoryId": "nba",
+      "gameId": "2026122710",
+      "homeTeam": "휴스턴",
+      "awayTeam": "오클라호마시티",
+      "homeScore": 102,
+      "awayScore": 119,
+      "status": "finished",
+      "period": "4쿼터"
     }
   },
   "results": [
@@ -234675,7 +234711,8 @@
           "minute": 90,
           "addedTime": 3
         }
-      ]
+      ],
+      "highlightVideoId": "v5yeRo2HBlE"
     },
     {
       "date": "2026-12-28",
@@ -234700,6 +234737,41 @@
         }
       ],
       "highlightVideoId": "2OKKMr8kGi0"
+    },
+    {
+      "date": "2026-12-28",
+      "categoryId": "epl",
+      "gameId": "OuzJbcSktQ4LCsE",
+      "homeTeam": "크리스털",
+      "awayTeam": "아스날",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "away",
+          "player": "하베르츠",
+          "minute": 71
+        },
+        {
+          "team": "home",
+          "player": "디사시",
+          "minute": 80
+        }
+      ],
+      "highlightVideoId": "25SG7WtrjIA"
+    },
+    {
+      "date": "2026-12-28",
+      "categoryId": "nba",
+      "gameId": "2026122710",
+      "homeTeam": "휴스턴",
+      "awayTeam": "오클라호마시티",
+      "homeScore": 102,
+      "awayScore": 119,
+      "status": "finished",
+      "period": "4쿼터"
     }
   ]
 }
