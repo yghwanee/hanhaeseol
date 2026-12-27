@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T15:17:29.766Z",
+  "lastUpdated": "2026-12-27T19:40:46.708Z",
   "byKey": {
     "2026-12-27|kbl|서울 SK|울산 현대모비스": {
       "date": "2026-12-27",
@@ -185,7 +185,8 @@
       "awayTeam": "오클라호마시티",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled"
+      "status": "scheduled",
+      "period": "1쿼터"
     },
     "2026-12-28|nba|휴스턴|오클라호마시티": {
       "date": "2026-12-28",
@@ -195,7 +196,8 @@
       "awayTeam": "오클라호마시티",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled"
+      "status": "scheduled",
+      "period": "1쿼터"
     },
     "2026-12-28|nba|클리블랜드|워싱턴": {
       "date": "2026-12-28",
@@ -622,10 +624,10 @@
       "gameId": "WaD6B5NziJQr68k",
       "homeTeam": "코벤트리",
       "awayTeam": "첼시",
-      "homeScore": 0,
-      "awayScore": 2,
-      "status": "live",
-      "period": "후반 15'",
+      "homeScore": 1,
+      "awayScore": 3,
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
@@ -636,8 +638,19 @@
           "team": "away",
           "player": "주앙 페드로",
           "minute": 56
+        },
+        {
+          "team": "away",
+          "player": "주앙 페드로",
+          "minute": 62
+        },
+        {
+          "team": "home",
+          "player": "메이슨-클라크",
+          "minute": 76
         }
-      ]
+      ],
+      "highlightVideoId": "VHUSFHyRV1Y"
     },
     "2026-12-28|epl|맨유|노팅엄": {
       "date": "2026-12-28",
@@ -645,10 +658,23 @@
       "gameId": "YQXuuKvFckJXSu8",
       "homeTeam": "맨유",
       "awayTeam": "노팅엄",
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "틸레만스",
+          "minute": 47
+        },
+        {
+          "team": "home",
+          "player": "래시포드",
+          "minute": 51
+        }
+      ],
+      "highlightVideoId": "2OKKMr8kGi0"
     },
     "2026-12-28|epl|크리스털|아스널": {
       "date": "2026-12-28",
@@ -658,8 +684,8 @@
       "awayTeam": "아스날",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "status": "live",
+      "period": "전반 40'"
     },
     "2026-12-28|epl|크리스털|아스날": {
       "date": "2026-12-28",
@@ -669,8 +695,8 @@
       "awayTeam": "아스날",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "status": "live",
+      "period": "전반 40'"
     },
     "2026-12-27|england2|스토크|렉섬": {
       "date": "2026-12-27",
@@ -832,7 +858,8 @@
           "minute": 90,
           "addedTime": 1
         }
-      ]
+      ],
+      "highlightVideoId": "EzbPorxEjGg"
     },
     "2026-12-27|england2|웨스트햄|노리치": {
       "date": "2026-12-27",
@@ -976,10 +1003,28 @@
       "gameId": "nkybhCG2MhsMvLM",
       "homeTeam": "알 나스르",
       "awayTeam": "알와슬",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "away",
+          "player": "세르지뉴",
+          "minute": 18
+        },
+        {
+          "team": "away",
+          "player": "타레미",
+          "minute": 66
+        },
+        {
+          "team": "home",
+          "player": "모하메드 마란",
+          "minute": 90,
+          "addedTime": 3
+        }
+      ]
     },
     "2026-12-27|spl|셀틱|마더웰": {
       "date": "2026-12-27",
@@ -1490,7 +1535,8 @@
       "awayTeam": "오클라호마시티",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled"
+      "status": "scheduled",
+      "period": "1쿼터"
     },
     {
       "date": "2026-12-28",
@@ -1854,10 +1900,10 @@
       "gameId": "WaD6B5NziJQr68k",
       "homeTeam": "코벤트리",
       "awayTeam": "첼시",
-      "homeScore": 0,
-      "awayScore": 2,
-      "status": "live",
-      "period": "후반 15'",
+      "homeScore": 1,
+      "awayScore": 3,
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
@@ -1868,8 +1914,19 @@
           "team": "away",
           "player": "주앙 페드로",
           "minute": 56
+        },
+        {
+          "team": "away",
+          "player": "주앙 페드로",
+          "minute": 62
+        },
+        {
+          "team": "home",
+          "player": "메이슨-클라크",
+          "minute": 76
         }
-      ]
+      ],
+      "highlightVideoId": "VHUSFHyRV1Y"
     },
     {
       "date": "2026-12-28",
@@ -1877,10 +1934,23 @@
       "gameId": "YQXuuKvFckJXSu8",
       "homeTeam": "맨유",
       "awayTeam": "노팅엄",
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "틸레만스",
+          "minute": 47
+        },
+        {
+          "team": "home",
+          "player": "래시포드",
+          "minute": 51
+        }
+      ],
+      "highlightVideoId": "2OKKMr8kGi0"
     },
     {
       "date": "2026-12-28",
@@ -1890,8 +1960,8 @@
       "awayTeam": "아스날",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "status": "live",
+      "period": "전반 40'"
     },
     {
       "date": "2026-12-27",
@@ -2053,7 +2123,8 @@
           "minute": 90,
           "addedTime": 1
         }
-      ]
+      ],
+      "highlightVideoId": "EzbPorxEjGg"
     },
     {
       "date": "2026-12-27",
@@ -2168,10 +2239,28 @@
       "gameId": "nkybhCG2MhsMvLM",
       "homeTeam": "알 나스르",
       "awayTeam": "알와슬",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "away",
+          "player": "세르지뉴",
+          "minute": 18
+        },
+        {
+          "team": "away",
+          "player": "타레미",
+          "minute": 66
+        },
+        {
+          "team": "home",
+          "player": "모하메드 마란",
+          "minute": 90,
+          "addedTime": 3
+        }
+      ]
     },
     {
       "date": "2026-12-27",
