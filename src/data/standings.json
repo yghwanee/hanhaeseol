@@ -27,6 +27,25 @@
         },
         {
           "rank": 2,
+          "teamName": "맨체스터 시티",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/11.png?type=f92_88",
+          "matchesPlayed": 17,
+          "wins": 10,
+          "draws": 4,
+          "losses": 3,
+          "goals": 34,
+          "goalsConceded": 22,
+          "goalsDifference": 12,
+          "points": 34,
+          "lastFive": "WWDDW",
+          "streak": {
+            "type": "W",
+            "count": 2
+          },
+          "rankStatus": "UEFA Champions League"
+        },
+        {
+          "rank": 3,
           "teamName": "브라이턴 앤 호브",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/6795.png?type=f92_88",
           "matchesPlayed": 17,
@@ -41,25 +60,6 @@
           "streak": {
             "type": "W",
             "count": 3
-          },
-          "rankStatus": "UEFA Champions League"
-        },
-        {
-          "rank": 3,
-          "teamName": "맨체스터 시티",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/11.png?type=f92_88",
-          "matchesPlayed": 16,
-          "wins": 9,
-          "draws": 5,
-          "losses": 3,
-          "goals": 32,
-          "goalsConceded": 21,
-          "goalsDifference": 11,
-          "points": 32,
-          "lastFive": "WDDWD",
-          "streak": {
-            "type": "W",
-            "count": 1
           },
           "rankStatus": "UEFA Champions League"
         },
@@ -141,25 +141,6 @@
         },
         {
           "rank": 8,
-          "teamName": "뉴캐슬 유나이티드",
-          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/31.png?type=f92_88",
-          "matchesPlayed": 16,
-          "wins": 7,
-          "draws": 5,
-          "losses": 5,
-          "goals": 25,
-          "goalsConceded": 21,
-          "goalsDifference": 4,
-          "points": 26,
-          "lastFive": "WWLWW",
-          "streak": {
-            "type": "W",
-            "count": 2
-          },
-          "rankStatus": null
-        },
-        {
-          "rank": 9,
           "teamName": "헐 시티",
           "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/Y8fTUn.png?type=f92_88",
           "matchesPlayed": 17,
@@ -173,6 +154,25 @@
           "lastFive": "DLWWD",
           "streak": {
             "type": "D",
+            "count": 1
+          },
+          "rankStatus": null
+        },
+        {
+          "rank": 9,
+          "teamName": "뉴캐슬 유나이티드",
+          "teamLogo": "https://sports-phinf.pstatic.net/team/wfootball/default/31.png?type=f92_88",
+          "matchesPlayed": 17,
+          "wins": 7,
+          "draws": 4,
+          "losses": 6,
+          "goals": 26,
+          "goalsConceded": 23,
+          "goalsDifference": 3,
+          "points": 25,
+          "lastFive": "LWWLW",
+          "streak": {
+            "type": "L",
             "count": 1
           },
           "rankStatus": null
@@ -6459,5 +6459,5 @@
     "postSeasonStartDate": "2026-09-28",
     "postSeasonEndDate": "2026-10-28"
   },
-  "lastUpdated": "2026-12-26T20:10:40.214Z"
+  "lastUpdated": "2026-12-27T02:35:17.182Z"
 }
