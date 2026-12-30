@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T11:48:08.692Z",
+  "lastUpdated": "2026-12-30T16:01:17.648Z",
   "byKey": {
     "2026-05-18|denmark|쇠네르위스케|노르셸란": {
       "date": "2026-05-18",
@@ -116346,7 +116346,8 @@
           "player": "브레레턴",
           "minute": 18
         }
-      ]
+      ],
+      "highlightVideoId": "ndTP6hbgmmY"
     },
     "2026-12-26|england2|볼튼|번리": {
       "date": "2026-12-26",
@@ -118051,6 +118052,17 @@
       "period": "경기종료",
       "highlightVideoId": "jnGkb0xikns"
     },
+    "2026-12-30|kbl|울산 현대모비스|대구 한국가스공사": {
+      "date": "2026-12-30",
+      "categoryId": "kbl",
+      "gameId": "2026123010644901125",
+      "homeTeam": "울산 현대모비스",
+      "awayTeam": "대구 한국가스공사",
+      "homeScore": 81,
+      "awayScore": 89,
+      "status": "finished",
+      "period": "4쿼터"
+    },
     "2026-12-30|kovo|한국전력|OK저축은행": {
       "date": "2026-12-30",
       "categoryId": "kovo",
@@ -118160,6 +118172,28 @@
       "awayScore": 113,
       "status": "finished",
       "period": "4쿼터"
+    },
+    "2026-12-30|wkbl|BNK 썸|신한은행 에스버드": {
+      "date": "2026-12-30",
+      "categoryId": "wkbl",
+      "gameId": "202612300470151",
+      "homeTeam": "BNK 썸",
+      "awayTeam": "신한은행 에스버드",
+      "homeScore": 78,
+      "awayScore": 57,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    "2026-12-30|wkovo|IBK기업은행|정관장": {
+      "date": "2026-12-30",
+      "categoryId": "wkovo",
+      "gameId": "20261230023F104",
+      "homeTeam": "IBK기업은행",
+      "awayTeam": "정관장",
+      "homeScore": 3,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "종료"
     }
   },
   "results": [
@@ -234508,7 +234542,8 @@
           "player": "브레레턴",
           "minute": 18
         }
-      ]
+      ],
+      "highlightVideoId": "ndTP6hbgmmY"
     },
     {
       "date": "2026-12-26",
@@ -236215,6 +236250,17 @@
     },
     {
       "date": "2026-12-30",
+      "categoryId": "kbl",
+      "gameId": "2026123010644901125",
+      "homeTeam": "울산 현대모비스",
+      "awayTeam": "대구 한국가스공사",
+      "homeScore": 81,
+      "awayScore": 89,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    {
+      "date": "2026-12-30",
       "categoryId": "kovo",
       "gameId": "20261230023M103",
       "homeTeam": "한국전력",
@@ -236322,6 +236368,28 @@
       "awayScore": 113,
       "status": "finished",
       "period": "4쿼터"
+    },
+    {
+      "date": "2026-12-30",
+      "categoryId": "wkbl",
+      "gameId": "202612300470151",
+      "homeTeam": "BNK 썸",
+      "awayTeam": "신한은행 에스버드",
+      "homeScore": 78,
+      "awayScore": 57,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    {
+      "date": "2026-12-30",
+      "categoryId": "wkovo",
+      "gameId": "20261230023F104",
+      "homeTeam": "IBK기업은행",
+      "awayTeam": "정관장",
+      "homeScore": 3,
+      "awayScore": 1,
+      "status": "finished",
+      "period": "종료"
     }
   ]
 }
