@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T07:55:06.198Z",
+  "lastUpdated": "2026-12-31T16:20:33.935Z",
   "byKey": {
     "2026-05-18|denmark|쇠네르위스케|노르셸란": {
       "date": "2026-05-18",
@@ -113419,7 +113419,8 @@
           "player": "오네예카",
           "minute": 52
         }
-      ]
+      ],
+      "highlightVideoId": "Ea22S1CQGlo"
     },
     "2026-12-19|bundesliga|레버쿠젠|프랑크푸르트": {
       "date": "2026-12-19",
@@ -118426,6 +118427,39 @@
       ],
       "highlightVideoId": "d7c0plimWjY"
     },
+    "2026-12-31|kbl|수원 KT|소노": {
+      "date": "2026-12-31",
+      "categoryId": "kbl",
+      "gameId": "2026123106664901126",
+      "homeTeam": "수원 KT",
+      "awayTeam": "소노",
+      "homeScore": 92,
+      "awayScore": 90,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    "2026-12-31|kbl|안양 정관장|서울 삼성": {
+      "date": "2026-12-31",
+      "categoryId": "kbl",
+      "gameId": "2026123170354901127",
+      "homeTeam": "안양 정관장",
+      "awayTeam": "서울 삼성",
+      "homeScore": 100,
+      "awayScore": 64,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    "2026-12-31|kovo|우리카드|현대캐피탈": {
+      "date": "2026-12-31",
+      "categoryId": "kovo",
+      "gameId": "20261231023M105",
+      "homeTeam": "우리카드",
+      "awayTeam": "현대캐피탈",
+      "homeScore": 0,
+      "awayScore": 3,
+      "status": "finished",
+      "period": "종료"
+    },
     "2026-12-31|nba|디트로이트|뉴올리언스": {
       "date": "2026-12-31",
       "categoryId": "nba",
@@ -118604,7 +118638,8 @@
           "player": "두란",
           "minute": 61
         }
-      ]
+      ],
+      "highlightVideoId": "wMG5qGeD0So"
     },
     "2026-12-31|spl|애버딘 FC|마더웰": {
       "date": "2026-12-31",
@@ -118628,6 +118663,17 @@
           "minute": 21
         }
       ]
+    },
+    "2026-12-31|wkovo|현대건설|한국도로공사": {
+      "date": "2026-12-31",
+      "categoryId": "wkovo",
+      "gameId": "20261231023F106",
+      "homeTeam": "현대건설",
+      "awayTeam": "한국도로공사",
+      "homeScore": 2,
+      "awayScore": 3,
+      "status": "finished",
+      "period": "종료"
     }
   },
   "results": [
@@ -232049,7 +232095,8 @@
           "player": "오네예카",
           "minute": 52
         }
-      ]
+      ],
+      "highlightVideoId": "Ea22S1CQGlo"
     },
     {
       "date": "2026-12-19",
@@ -237058,6 +237105,39 @@
     },
     {
       "date": "2026-12-31",
+      "categoryId": "kbl",
+      "gameId": "2026123106664901126",
+      "homeTeam": "수원 KT",
+      "awayTeam": "소노",
+      "homeScore": 92,
+      "awayScore": 90,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    {
+      "date": "2026-12-31",
+      "categoryId": "kbl",
+      "gameId": "2026123170354901127",
+      "homeTeam": "안양 정관장",
+      "awayTeam": "서울 삼성",
+      "homeScore": 100,
+      "awayScore": 64,
+      "status": "finished",
+      "period": "4쿼터"
+    },
+    {
+      "date": "2026-12-31",
+      "categoryId": "kovo",
+      "gameId": "20261231023M105",
+      "homeTeam": "우리카드",
+      "awayTeam": "현대캐피탈",
+      "homeScore": 0,
+      "awayScore": 3,
+      "status": "finished",
+      "period": "종료"
+    },
+    {
+      "date": "2026-12-31",
       "categoryId": "nba",
       "gameId": "2026123008",
       "homeTeam": "디트로이트",
@@ -237234,7 +237314,8 @@
           "player": "두란",
           "minute": 61
         }
-      ]
+      ],
+      "highlightVideoId": "wMG5qGeD0So"
     },
     {
       "date": "2026-12-31",
@@ -237258,6 +237339,17 @@
           "minute": 21
         }
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "categoryId": "wkovo",
+      "gameId": "20261231023F106",
+      "homeTeam": "현대건설",
+      "awayTeam": "한국도로공사",
+      "homeScore": 2,
+      "awayScore": 3,
+      "status": "finished",
+      "period": "종료"
     }
   ]
 }
