@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T16:37:46.540Z",
+  "lastUpdated": "2027-01-01T20:49:59.097Z",
   "byKey": {
     "2027-01-01|kbl|원주 DB|창원 LG": {
       "date": "2027-01-01",
@@ -658,10 +658,27 @@
       "gameId": "0qvNXBIFn2mkveh",
       "homeTeam": "리즈",
       "awayTeam": "에버턴",
-      "homeScore": 0,
+      "homeScore": 3,
       "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "status": "live",
+      "period": "전반 48'",
+      "goals": [
+        {
+          "team": "home",
+          "player": "오카포르",
+          "minute": 9
+        },
+        {
+          "team": "home",
+          "player": "롱스태프",
+          "minute": 24
+        },
+        {
+          "team": "home",
+          "player": "칼버트-르윈",
+          "minute": 45
+        }
+      ]
     },
     "2027-01-02|epl|브라이턴|맨유": {
       "date": "2027-01-02",
@@ -814,9 +831,9 @@
       "homeTeam": "브리스톨 C",
       "awayTeam": "웨스트햄",
       "homeScore": 1,
-      "awayScore": 1,
-      "status": "live",
-      "period": "후반 36'",
+      "awayScore": 2,
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
@@ -827,6 +844,11 @@
           "team": "home",
           "player": "모리슨",
           "minute": 55
+        },
+        {
+          "team": "away",
+          "player": "캉테",
+          "minute": 84
         }
       ]
     },
@@ -838,8 +860,8 @@
       "awayTeam": "볼튼",
       "homeScore": 1,
       "awayScore": 2,
-      "status": "live",
-      "period": "후반 31'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
@@ -866,8 +888,8 @@
       "awayTeam": "QPR",
       "homeScore": 0,
       "awayScore": 1,
-      "status": "live",
-      "period": "후반 32'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
@@ -883,9 +905,9 @@
       "homeTeam": "미들즈브러",
       "awayTeam": "프레스턴",
       "homeScore": 7,
-      "awayScore": 0,
-      "status": "live",
-      "period": "후반 34'",
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "home",
@@ -921,6 +943,12 @@
           "team": "home",
           "player": "조셉",
           "minute": 77
+        },
+        {
+          "team": "away",
+          "player": "존스",
+          "minute": 90,
+          "ownGoal": true
         }
       ]
     },
@@ -932,8 +960,8 @@
       "awayTeam": "찰튼",
       "homeScore": 3,
       "awayScore": 1,
-      "status": "live",
-      "period": "후반 31'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "home",
@@ -956,7 +984,8 @@
           "minute": 45,
           "addedTime": 4
         }
-      ]
+      ],
+      "highlightVideoId": "mR0_lYIKznE"
     },
     "2027-01-02|england2|노리치|링컨": {
       "date": "2027-01-02",
@@ -966,8 +995,8 @@
       "awayTeam": "링컨",
       "homeScore": 3,
       "awayScore": 0,
-      "status": "live",
-      "period": "후반 36'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "home",
@@ -994,9 +1023,9 @@
       "homeTeam": "사우스햄튼",
       "awayTeam": "카디프",
       "homeScore": 2,
-      "awayScore": 0,
-      "status": "live",
-      "period": "후반 36'",
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "home",
@@ -1007,6 +1036,11 @@
           "team": "home",
           "player": "매닝",
           "minute": 53
+        },
+        {
+          "team": "away",
+          "player": "윌록",
+          "minute": 87
         }
       ]
     },
@@ -1017,9 +1051,9 @@
       "homeTeam": "사우스햄튼",
       "awayTeam": "카디프",
       "homeScore": 2,
-      "awayScore": 0,
-      "status": "live",
-      "period": "후반 36'",
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "home",
@@ -1030,6 +1064,11 @@
           "team": "home",
           "player": "매닝",
           "minute": 53
+        },
+        {
+          "team": "away",
+          "player": "윌록",
+          "minute": 87
         }
       ]
     },
@@ -1039,15 +1078,20 @@
       "gameId": "Twuk7NPJUh4cl1J",
       "homeTeam": "더비 카운티",
       "awayTeam": "블랙번",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 1,
-      "status": "live",
-      "period": "후반 29'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
           "player": "캔트웰",
           "minute": 18
+        },
+        {
+          "team": "home",
+          "player": "캐쉰",
+          "minute": 74
         }
       ]
     },
@@ -1059,8 +1103,8 @@
       "awayTeam": "스토크",
       "homeScore": 1,
       "awayScore": 0,
-      "status": "live",
-      "period": "후반 34'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "home",
@@ -1075,10 +1119,10 @@
       "gameId": "VuchldH2LZICUL1",
       "homeTeam": "버밍엄",
       "awayTeam": "포츠머스",
-      "homeScore": 1,
+      "homeScore": 2,
       "awayScore": 1,
-      "status": "live",
-      "period": "후반 30'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
@@ -1089,6 +1133,11 @@
           "team": "home",
           "player": "프리스케",
           "minute": 57
+        },
+        {
+          "team": "home",
+          "player": "클라러",
+          "minute": 80
         }
       ]
     },
@@ -1098,10 +1147,43 @@
       "gameId": "AN07dQHRUTPMLq8",
       "homeTeam": "번리",
       "awayTeam": "셰필드",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 4,
+      "awayScore": 2,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "away",
+          "player": "아예우",
+          "minute": 1
+        },
+        {
+          "team": "away",
+          "player": "도너번",
+          "minute": 10
+        },
+        {
+          "team": "home",
+          "player": "라구버",
+          "minute": 54
+        },
+        {
+          "team": "home",
+          "player": "바넬",
+          "minute": 56
+        },
+        {
+          "team": "home",
+          "player": "로랑",
+          "minute": 74
+        },
+        {
+          "team": "home",
+          "player": "하마자니",
+          "minute": 90
+        }
+      ],
+      "highlightVideoId": "MQYPI5oOcp8"
     },
     "2027-01-02|primera|바예카노|AT 마드리드": {
       "date": "2027-01-02",
@@ -2129,10 +2211,27 @@
       "gameId": "0qvNXBIFn2mkveh",
       "homeTeam": "리즈",
       "awayTeam": "에버턴",
-      "homeScore": 0,
+      "homeScore": 3,
       "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "status": "live",
+      "period": "전반 48'",
+      "goals": [
+        {
+          "team": "home",
+          "player": "오카포르",
+          "minute": 9
+        },
+        {
+          "team": "home",
+          "player": "롱스태프",
+          "minute": 24
+        },
+        {
+          "team": "home",
+          "player": "칼버트-르윈",
+          "minute": 45
+        }
+      ]
     },
     {
       "date": "2027-01-02",
@@ -2252,9 +2351,9 @@
       "homeTeam": "브리스톨 C",
       "awayTeam": "웨스트햄",
       "homeScore": 1,
-      "awayScore": 1,
-      "status": "live",
-      "period": "후반 36'",
+      "awayScore": 2,
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
@@ -2265,6 +2364,11 @@
           "team": "home",
           "player": "모리슨",
           "minute": 55
+        },
+        {
+          "team": "away",
+          "player": "캉테",
+          "minute": 84
         }
       ]
     },
@@ -2276,8 +2380,8 @@
       "awayTeam": "볼튼",
       "homeScore": 1,
       "awayScore": 2,
-      "status": "live",
-      "period": "후반 31'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
@@ -2304,8 +2408,8 @@
       "awayTeam": "QPR",
       "homeScore": 0,
       "awayScore": 1,
-      "status": "live",
-      "period": "후반 32'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
@@ -2321,9 +2425,9 @@
       "homeTeam": "미들즈브러",
       "awayTeam": "프레스턴",
       "homeScore": 7,
-      "awayScore": 0,
-      "status": "live",
-      "period": "후반 34'",
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "home",
@@ -2359,6 +2463,12 @@
           "team": "home",
           "player": "조셉",
           "minute": 77
+        },
+        {
+          "team": "away",
+          "player": "존스",
+          "minute": 90,
+          "ownGoal": true
         }
       ]
     },
@@ -2370,8 +2480,8 @@
       "awayTeam": "찰튼",
       "homeScore": 3,
       "awayScore": 1,
-      "status": "live",
-      "period": "후반 31'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "home",
@@ -2394,7 +2504,8 @@
           "minute": 45,
           "addedTime": 4
         }
-      ]
+      ],
+      "highlightVideoId": "mR0_lYIKznE"
     },
     {
       "date": "2027-01-02",
@@ -2404,8 +2515,8 @@
       "awayTeam": "링컨",
       "homeScore": 3,
       "awayScore": 0,
-      "status": "live",
-      "period": "후반 36'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "home",
@@ -2432,9 +2543,9 @@
       "homeTeam": "사우스햄튼",
       "awayTeam": "카디프",
       "homeScore": 2,
-      "awayScore": 0,
-      "status": "live",
-      "period": "후반 36'",
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "home",
@@ -2445,6 +2556,11 @@
           "team": "home",
           "player": "매닝",
           "minute": 53
+        },
+        {
+          "team": "away",
+          "player": "윌록",
+          "minute": 87
         }
       ]
     },
@@ -2454,15 +2570,20 @@
       "gameId": "Twuk7NPJUh4cl1J",
       "homeTeam": "더비 카운티",
       "awayTeam": "블랙번",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 1,
-      "status": "live",
-      "period": "후반 29'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
           "player": "캔트웰",
           "minute": 18
+        },
+        {
+          "team": "home",
+          "player": "캐쉰",
+          "minute": 74
         }
       ]
     },
@@ -2474,8 +2595,8 @@
       "awayTeam": "스토크",
       "homeScore": 1,
       "awayScore": 0,
-      "status": "live",
-      "period": "후반 34'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "home",
@@ -2490,10 +2611,10 @@
       "gameId": "VuchldH2LZICUL1",
       "homeTeam": "버밍엄",
       "awayTeam": "포츠머스",
-      "homeScore": 1,
+      "homeScore": 2,
       "awayScore": 1,
-      "status": "live",
-      "period": "후반 30'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "away",
@@ -2504,6 +2625,11 @@
           "team": "home",
           "player": "프리스케",
           "minute": 57
+        },
+        {
+          "team": "home",
+          "player": "클라러",
+          "minute": 80
         }
       ]
     },
@@ -2513,10 +2639,43 @@
       "gameId": "AN07dQHRUTPMLq8",
       "homeTeam": "번리",
       "awayTeam": "셰필드",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "homeScore": 4,
+      "awayScore": 2,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "away",
+          "player": "아예우",
+          "minute": 1
+        },
+        {
+          "team": "away",
+          "player": "도너번",
+          "minute": 10
+        },
+        {
+          "team": "home",
+          "player": "라구버",
+          "minute": 54
+        },
+        {
+          "team": "home",
+          "player": "바넬",
+          "minute": 56
+        },
+        {
+          "team": "home",
+          "player": "로랑",
+          "minute": 74
+        },
+        {
+          "team": "home",
+          "player": "하마자니",
+          "minute": 90
+        }
+      ],
+      "highlightVideoId": "MQYPI5oOcp8"
     },
     {
       "date": "2027-01-02",
