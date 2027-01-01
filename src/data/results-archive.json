@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T12:41:10.076Z",
+  "lastUpdated": "2027-01-01T16:37:52.423Z",
   "byKey": {
     "2026-05-18|denmark|쇠네르위스케|노르셸란": {
       "date": "2026-05-18",
@@ -118685,6 +118685,29 @@
       "status": "finished",
       "period": "종료"
     },
+    "2027-01-01|england2|밀월|울버햄튼": {
+      "date": "2027-01-01",
+      "categoryId": "england2",
+      "gameId": "nqGEtdwCzeCtFQD",
+      "homeTeam": "밀월",
+      "awayTeam": "울버햄튼",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "세르베",
+          "minute": 15
+        },
+        {
+          "team": "home",
+          "player": "세르베",
+          "minute": 23
+        }
+      ]
+    },
     "2027-01-01|kbl|원주 DB|창원 LG": {
       "date": "2027-01-01",
       "categoryId": "kbl",
@@ -118838,6 +118861,17 @@
       "awayScore": 3,
       "status": "finished",
       "period": "종료"
+    },
+    "2027-01-03|amatchfriendly|사우디아라비아|요르단": {
+      "date": "2027-01-03",
+      "categoryId": "amatchfriendly",
+      "gameId": "gv4UpNlKXUOf4cd",
+      "homeTeam": "사우디아라비아",
+      "awayTeam": "요르단",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "canceled",
+      "period": "경기취소"
     }
   },
   "results": [
@@ -237527,6 +237561,29 @@
     },
     {
       "date": "2027-01-01",
+      "categoryId": "england2",
+      "gameId": "nqGEtdwCzeCtFQD",
+      "homeTeam": "밀월",
+      "awayTeam": "울버햄튼",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "finished",
+      "period": "경기종료",
+      "goals": [
+        {
+          "team": "home",
+          "player": "세르베",
+          "minute": 15
+        },
+        {
+          "team": "home",
+          "player": "세르베",
+          "minute": 23
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
       "categoryId": "kbl",
       "gameId": "2027010116504901128",
       "homeTeam": "원주 DB",
@@ -237678,6 +237735,17 @@
       "awayScore": 3,
       "status": "finished",
       "period": "종료"
+    },
+    {
+      "date": "2027-01-03",
+      "categoryId": "amatchfriendly",
+      "gameId": "gv4UpNlKXUOf4cd",
+      "homeTeam": "사우디아라비아",
+      "awayTeam": "요르단",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "canceled",
+      "period": "경기취소"
     }
   ]
 }
