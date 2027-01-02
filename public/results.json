@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T20:49:59.097Z",
+  "lastUpdated": "2027-01-02T01:57:44.659Z",
   "byKey": {
     "2027-01-01|kbl|원주 DB|창원 LG": {
       "date": "2027-01-01",
@@ -282,9 +282,10 @@
       "gameId": "2027010127",
       "homeTeam": "워싱턴",
       "awayTeam": "샌안토니오",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled"
+      "homeScore": 101,
+      "awayScore": 120,
+      "status": "finished",
+      "period": "4쿼터"
     },
     "2027-01-02|nba|디트로이트|올랜도": {
       "date": "2027-01-02",
@@ -292,9 +293,10 @@
       "gameId": "2027010108",
       "homeTeam": "디트로이트",
       "awayTeam": "올랜도",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled"
+      "homeScore": 65,
+      "awayScore": 54,
+      "status": "live",
+      "period": "2쿼터"
     },
     "2027-01-02|nba|토론토|LA클리퍼스": {
       "date": "2027-01-02",
@@ -302,9 +304,10 @@
       "gameId": "2027010128",
       "homeTeam": "토론토",
       "awayTeam": "LA 클리퍼스",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled"
+      "homeScore": 65,
+      "awayScore": 49,
+      "status": "live",
+      "period": "3쿼터"
     },
     "2027-01-02|nba|토론토|LA 클리퍼스": {
       "date": "2027-01-02",
@@ -312,9 +315,10 @@
       "gameId": "2027010128",
       "homeTeam": "토론토",
       "awayTeam": "LA 클리퍼스",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled"
+      "homeScore": 65,
+      "awayScore": 49,
+      "status": "live",
+      "period": "3쿼터"
     },
     "2027-01-02|nba|밀워키|필라델피아": {
       "date": "2027-01-02",
@@ -322,9 +326,10 @@
       "gameId": "2027010115",
       "homeTeam": "밀워키",
       "awayTeam": "필라델피아",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled"
+      "homeScore": 29,
+      "awayScore": 42,
+      "status": "live",
+      "period": "2쿼터"
     },
     "2027-01-02|nba|휴스턴|댈러스": {
       "date": "2027-01-02",
@@ -332,9 +337,10 @@
       "gameId": "2027010110",
       "homeTeam": "휴스턴",
       "awayTeam": "댈러스",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled"
+      "homeScore": 13,
+      "awayScore": 19,
+      "status": "live",
+      "period": "1쿼터"
     },
     "2027-01-02|nba|유타|보스턴": {
       "date": "2027-01-02",
@@ -659,9 +665,9 @@
       "homeTeam": "리즈",
       "awayTeam": "에버턴",
       "homeScore": 3,
-      "awayScore": 0,
-      "status": "live",
-      "period": "전반 48'",
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "home",
@@ -677,8 +683,14 @@
           "team": "home",
           "player": "칼버트-르윈",
           "minute": 45
+        },
+        {
+          "team": "away",
+          "player": "알카라스",
+          "minute": 80
         }
-      ]
+      ],
+      "highlightVideoId": "EycO8WFtxEA"
     },
     "2027-01-02|epl|브라이턴|맨유": {
       "date": "2027-01-02",
@@ -1014,7 +1026,8 @@
           "minute": 59,
           "ownGoal": true
         }
-      ]
+      ],
+      "highlightVideoId": "l8fELMyal2k"
     },
     "2027-01-02|england2|사우샘프턴|카디프": {
       "date": "2027-01-02",
@@ -1941,9 +1954,10 @@
       "gameId": "2027010127",
       "homeTeam": "워싱턴",
       "awayTeam": "샌안토니오",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled"
+      "homeScore": 101,
+      "awayScore": 120,
+      "status": "finished",
+      "period": "4쿼터"
     },
     {
       "date": "2027-01-02",
@@ -1951,9 +1965,10 @@
       "gameId": "2027010108",
       "homeTeam": "디트로이트",
       "awayTeam": "올랜도",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled"
+      "homeScore": 65,
+      "awayScore": 54,
+      "status": "live",
+      "period": "2쿼터"
     },
     {
       "date": "2027-01-02",
@@ -1961,9 +1976,10 @@
       "gameId": "2027010128",
       "homeTeam": "토론토",
       "awayTeam": "LA 클리퍼스",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled"
+      "homeScore": 65,
+      "awayScore": 49,
+      "status": "live",
+      "period": "3쿼터"
     },
     {
       "date": "2027-01-02",
@@ -1971,9 +1987,10 @@
       "gameId": "2027010115",
       "homeTeam": "밀워키",
       "awayTeam": "필라델피아",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled"
+      "homeScore": 29,
+      "awayScore": 42,
+      "status": "live",
+      "period": "2쿼터"
     },
     {
       "date": "2027-01-02",
@@ -1981,9 +1998,10 @@
       "gameId": "2027010110",
       "homeTeam": "휴스턴",
       "awayTeam": "댈러스",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled"
+      "homeScore": 13,
+      "awayScore": 19,
+      "status": "live",
+      "period": "1쿼터"
     },
     {
       "date": "2027-01-02",
@@ -2212,9 +2230,9 @@
       "homeTeam": "리즈",
       "awayTeam": "에버턴",
       "homeScore": 3,
-      "awayScore": 0,
-      "status": "live",
-      "period": "전반 48'",
+      "awayScore": 1,
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "home",
@@ -2230,8 +2248,14 @@
           "team": "home",
           "player": "칼버트-르윈",
           "minute": 45
+        },
+        {
+          "team": "away",
+          "player": "알카라스",
+          "minute": 80
         }
-      ]
+      ],
+      "highlightVideoId": "EycO8WFtxEA"
     },
     {
       "date": "2027-01-02",
@@ -2534,7 +2558,8 @@
           "minute": 59,
           "ownGoal": true
         }
-      ]
+      ],
+      "highlightVideoId": "l8fELMyal2k"
     },
     {
       "date": "2027-01-02",
