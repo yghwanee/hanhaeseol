@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T15:17:16.554Z",
+  "lastUpdated": "2027-01-02T16:12:09.741Z",
   "byKey": {
     "2027-01-02|kbl|대구 한국가스공사|수원 KT": {
       "date": "2027-01-02",
@@ -667,9 +667,16 @@
       "homeTeam": "선덜랜드",
       "awayTeam": "헐 시티",
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 1,
       "status": "live",
-      "period": "전반 15'"
+      "period": "후반 6'",
+      "goals": [
+        {
+          "team": "away",
+          "player": "아자이",
+          "minute": 50
+        }
+      ]
     },
     "2027-01-03|epl|브렌트퍼드|크리스털": {
       "date": "2027-01-03",
@@ -677,15 +684,25 @@
       "gameId": "N9b5d2axT81WlhE",
       "homeTeam": "브렌트포드",
       "awayTeam": "크리스털",
-      "homeScore": 0,
-      "awayScore": 1,
+      "homeScore": 1,
+      "awayScore": 2,
       "status": "live",
-      "period": "전반 17'",
+      "period": "후반 8'",
       "goals": [
         {
           "team": "away",
           "player": "오소리오",
           "minute": 7
+        },
+        {
+          "team": "home",
+          "player": "치아구",
+          "minute": 31
+        },
+        {
+          "team": "away",
+          "player": "예레미 피노",
+          "minute": 38
         }
       ]
     },
@@ -695,15 +712,25 @@
       "gameId": "N9b5d2axT81WlhE",
       "homeTeam": "브렌트포드",
       "awayTeam": "크리스털",
-      "homeScore": 0,
-      "awayScore": 1,
+      "homeScore": 1,
+      "awayScore": 2,
       "status": "live",
-      "period": "전반 17'",
+      "period": "후반 8'",
       "goals": [
         {
           "team": "away",
           "player": "오소리오",
           "minute": 7
+        },
+        {
+          "team": "home",
+          "player": "치아구",
+          "minute": 31
+        },
+        {
+          "team": "away",
+          "player": "예레미 피노",
+          "minute": 38
         }
       ]
     },
@@ -716,7 +743,7 @@
       "homeScore": 0,
       "awayScore": 0,
       "status": "live",
-      "period": "전반 17'"
+      "period": "후반 7'"
     },
     "2027-01-03|epl|리버풀|코벤트리": {
       "date": "2027-01-03",
@@ -725,9 +752,16 @@
       "homeTeam": "리버풀",
       "awayTeam": "코벤트리",
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 1,
       "status": "live",
-      "period": "전반 18'"
+      "period": "후반 9'",
+      "goals": [
+        {
+          "team": "away",
+          "player": "토르프",
+          "minute": 42
+        }
+      ]
     },
     "2027-01-03|epl|아스널|입스위치": {
       "date": "2027-01-03",
@@ -738,7 +772,7 @@
       "homeScore": 0,
       "awayScore": 0,
       "status": "live",
-      "period": "전반 17'"
+      "period": "후반 8'"
     },
     "2027-01-03|epl|아스날|입스위치": {
       "date": "2027-01-03",
@@ -749,7 +783,7 @@
       "homeScore": 0,
       "awayScore": 0,
       "status": "live",
-      "period": "전반 17'"
+      "period": "후반 8'"
     },
     "2027-01-03|epl|본머스|애스턴 빌라": {
       "date": "2027-01-03",
@@ -1340,7 +1374,7 @@
       "homeScore": 0,
       "awayScore": 0,
       "status": "live",
-      "period": "전반 1'"
+      "period": "전반종료"
     },
     "2027-01-03|primera|소시에다드|오사수나": {
       "date": "2027-01-03",
@@ -1516,10 +1550,10 @@
       "gameId": "EHCFgP0DlXmkG3j",
       "homeTeam": "토리노",
       "awayTeam": "베네치아",
-      "homeScore": 1,
+      "homeScore": 2,
       "awayScore": 1,
-      "status": "live",
-      "period": "후반 11'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "home",
@@ -1530,6 +1564,11 @@
           "team": "away",
           "player": "키케 페레스",
           "minute": 29
+        },
+        {
+          "team": "home",
+          "player": "애덤스",
+          "minute": 86
         }
       ]
     },
@@ -1539,10 +1578,10 @@
       "gameId": "nocbCY1ryElf0Cx",
       "homeTeam": "피오렌티나",
       "awayTeam": "라치오",
-      "homeScore": 4,
-      "awayScore": 1,
-      "status": "live",
-      "period": "후반 9'",
+      "homeScore": 5,
+      "awayScore": 2,
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "home",
@@ -1568,8 +1607,19 @@
           "team": "home",
           "player": "펠레그리노",
           "minute": 53
+        },
+        {
+          "team": "home",
+          "player": "은두르",
+          "minute": 64
+        },
+        {
+          "team": "away",
+          "player": "테일러",
+          "minute": 84
         }
-      ]
+      ],
+      "highlightVideoId": "msx3nYnl42I"
     },
     "2027-01-03|seria|로마|프로시노네": {
       "date": "2027-01-03",
@@ -1766,8 +1816,8 @@
       "awayTeam": "마르세유",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "status": "live",
+      "period": "전반 11'"
     },
     "2027-01-03|ligue1|모나코|니스": {
       "date": "2027-01-03",
@@ -1920,10 +1970,17 @@
       "gameId": "4Jj8lvH9ZuIj3IH",
       "homeTeam": "마더웰",
       "awayTeam": "세인트 존스턴",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 0,
       "status": "live",
-      "period": "전반 16'"
+      "period": "후반 11'",
+      "goals": [
+        {
+          "team": "home",
+          "player": "로리",
+          "minute": 47
+        }
+      ]
     },
     "2027-01-03|spl|팰커크|하이버니언": {
       "date": "2027-01-03",
@@ -1934,7 +1991,7 @@
       "homeScore": 0,
       "awayScore": 1,
       "status": "live",
-      "period": "전반 16'",
+      "period": "후반 9'",
       "goals": [
         {
           "team": "away",
@@ -1952,7 +2009,7 @@
       "homeScore": 0,
       "awayScore": 1,
       "status": "live",
-      "period": "전반 16'",
+      "period": "후반 9'",
       "goals": [
         {
           "team": "away",
@@ -1970,7 +2027,7 @@
       "homeScore": 0,
       "awayScore": 1,
       "status": "live",
-      "period": "전반 16'",
+      "period": "후반 9'",
       "goals": [
         {
           "team": "away",
@@ -1988,7 +2045,7 @@
       "homeScore": 0,
       "awayScore": 1,
       "status": "live",
-      "period": "전반 16'",
+      "period": "후반 9'",
       "goals": [
         {
           "team": "away",
@@ -2006,7 +2063,7 @@
       "homeScore": 1,
       "awayScore": 0,
       "status": "live",
-      "period": "전반 17'",
+      "period": "후반 10'",
       "goals": [
         {
           "team": "home",
@@ -2591,9 +2648,16 @@
       "homeTeam": "선덜랜드",
       "awayTeam": "헐 시티",
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 1,
       "status": "live",
-      "period": "전반 15'"
+      "period": "후반 6'",
+      "goals": [
+        {
+          "team": "away",
+          "player": "아자이",
+          "minute": 50
+        }
+      ]
     },
     {
       "date": "2027-01-03",
@@ -2601,15 +2665,25 @@
       "gameId": "N9b5d2axT81WlhE",
       "homeTeam": "브렌트포드",
       "awayTeam": "크리스털",
-      "homeScore": 0,
-      "awayScore": 1,
+      "homeScore": 1,
+      "awayScore": 2,
       "status": "live",
-      "period": "전반 17'",
+      "period": "후반 8'",
       "goals": [
         {
           "team": "away",
           "player": "오소리오",
           "minute": 7
+        },
+        {
+          "team": "home",
+          "player": "치아구",
+          "minute": 31
+        },
+        {
+          "team": "away",
+          "player": "예레미 피노",
+          "minute": 38
         }
       ]
     },
@@ -2622,7 +2696,7 @@
       "homeScore": 0,
       "awayScore": 0,
       "status": "live",
-      "period": "전반 17'"
+      "period": "후반 7'"
     },
     {
       "date": "2027-01-03",
@@ -2631,9 +2705,16 @@
       "homeTeam": "리버풀",
       "awayTeam": "코벤트리",
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 1,
       "status": "live",
-      "period": "전반 18'"
+      "period": "후반 9'",
+      "goals": [
+        {
+          "team": "away",
+          "player": "토르프",
+          "minute": 42
+        }
+      ]
     },
     {
       "date": "2027-01-03",
@@ -2644,7 +2725,7 @@
       "homeScore": 0,
       "awayScore": 0,
       "status": "live",
-      "period": "전반 17'"
+      "period": "후반 8'"
     },
     {
       "date": "2027-01-03",
@@ -3051,7 +3132,7 @@
       "homeScore": 0,
       "awayScore": 0,
       "status": "live",
-      "period": "전반 1'"
+      "period": "전반종료"
     },
     {
       "date": "2027-01-03",
@@ -3165,10 +3246,10 @@
       "gameId": "EHCFgP0DlXmkG3j",
       "homeTeam": "토리노",
       "awayTeam": "베네치아",
-      "homeScore": 1,
+      "homeScore": 2,
       "awayScore": 1,
-      "status": "live",
-      "period": "후반 11'",
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "home",
@@ -3179,6 +3260,11 @@
           "team": "away",
           "player": "키케 페레스",
           "minute": 29
+        },
+        {
+          "team": "home",
+          "player": "애덤스",
+          "minute": 86
         }
       ]
     },
@@ -3188,10 +3274,10 @@
       "gameId": "nocbCY1ryElf0Cx",
       "homeTeam": "피오렌티나",
       "awayTeam": "라치오",
-      "homeScore": 4,
-      "awayScore": 1,
-      "status": "live",
-      "period": "후반 9'",
+      "homeScore": 5,
+      "awayScore": 2,
+      "status": "finished",
+      "period": "경기종료",
       "goals": [
         {
           "team": "home",
@@ -3217,8 +3303,19 @@
           "team": "home",
           "player": "펠레그리노",
           "minute": 53
+        },
+        {
+          "team": "home",
+          "player": "은두르",
+          "minute": 64
+        },
+        {
+          "team": "away",
+          "player": "테일러",
+          "minute": 84
         }
-      ]
+      ],
+      "highlightVideoId": "msx3nYnl42I"
     },
     {
       "date": "2027-01-03",
@@ -3305,8 +3402,8 @@
       "awayTeam": "마르세유",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "scheduled",
-      "period": "경기전"
+      "status": "live",
+      "period": "전반 11'"
     },
     {
       "date": "2027-01-03",
@@ -3448,10 +3545,17 @@
       "gameId": "4Jj8lvH9ZuIj3IH",
       "homeTeam": "마더웰",
       "awayTeam": "세인트 존스턴",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 0,
       "status": "live",
-      "period": "전반 16'"
+      "period": "후반 11'",
+      "goals": [
+        {
+          "team": "home",
+          "player": "로리",
+          "minute": 47
+        }
+      ]
     },
     {
       "date": "2027-01-03",
@@ -3462,7 +3566,7 @@
       "homeScore": 0,
       "awayScore": 1,
       "status": "live",
-      "period": "전반 16'",
+      "period": "후반 9'",
       "goals": [
         {
           "team": "away",
@@ -3480,7 +3584,7 @@
       "homeScore": 1,
       "awayScore": 0,
       "status": "live",
-      "period": "전반 17'",
+      "period": "후반 10'",
       "goals": [
         {
           "team": "home",

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T15:17:34.900Z",
+  "lastUpdated": "2027-01-02T16:12:29.003Z",
   "records": {
     "KBO": {
       "삼성": {
@@ -812,12 +812,6 @@
         "lose": 3,
         "draw": 5
       },
-      "리버풀": {
-        "last5": "WDWDL",
-        "win": 9,
-        "lose": 3,
-        "draw": 7
-      },
       "리즈 유나이티드": {
         "last5": "WWLWD",
         "win": 9,
@@ -826,6 +820,12 @@
       },
       "리즈": {
         "last5": "WWLWD",
+        "win": 9,
+        "lose": 4,
+        "draw": 6
+      },
+      "리버풀": {
+        "last5": "WDWDL",
         "win": 9,
         "lose": 4,
         "draw": 6
@@ -860,6 +860,12 @@
         "lose": 4,
         "draw": 7
       },
+      "헐 시티": {
+        "last5": "LDLWW",
+        "win": 7,
+        "lose": 5,
+        "draw": 7
+      },
       "뉴캐슬 유나이티드": {
         "last5": "DLWWL",
         "win": 7,
@@ -877,12 +883,6 @@
         "win": 7,
         "lose": 6,
         "draw": 5
-      },
-      "헐 시티": {
-        "last5": "LDLWW",
-        "win": 6,
-        "lose": 5,
-        "draw": 8
       },
       "토트넘 홋스퍼": {
         "last5": "DWLLD",
@@ -914,11 +914,17 @@
         "lose": 8,
         "draw": 7
       },
-      "선덜랜드": {
-        "last5": "LWDDW",
-        "win": 4,
-        "lose": 9,
-        "draw": 6
+      "코벤트리 시티": {
+        "last5": "LLDLL",
+        "win": 6,
+        "lose": 12,
+        "draw": 1
+      },
+      "코번트리": {
+        "last5": "LLDLL",
+        "win": 6,
+        "lose": 12,
+        "draw": 1
       },
       "맨체스터 유나이티드": {
         "last5": "LWWLL",
@@ -932,17 +938,11 @@
         "lose": 10,
         "draw": 5
       },
-      "코벤트리 시티": {
-        "last5": "LLDLL",
-        "win": 5,
-        "lose": 12,
-        "draw": 2
-      },
-      "코번트리": {
-        "last5": "LLDLL",
-        "win": 5,
-        "lose": 12,
-        "draw": 2
+      "선덜랜드": {
+        "last5": "LWDDW",
+        "win": 4,
+        "lose": 10,
+        "draw": 5
       },
       "크리스털 팰리스": {
         "last5": "LDDWD",
@@ -1088,7 +1088,7 @@
         "last5": "LDWDW",
         "win": 4,
         "lose": 8,
-        "draw": 5
+        "draw": 6
       },
       "헤타페": {
         "last5": "WLLDL",
@@ -1112,7 +1112,7 @@
         "last5": "LDLLD",
         "win": 2,
         "lose": 8,
-        "draw": 7
+        "draw": 8
       },
       "엘체": {
         "last5": "LDLLD",
@@ -1129,7 +1129,7 @@
     },
     "세리에A": {
       "라치오": {
-        "last5": "WWDWW",
+        "last5": "LWWDW",
         "win": 13,
         "lose": 1,
         "draw": 3
@@ -1212,17 +1212,17 @@
         "lose": 5,
         "draw": 5
       },
+      "토리노": {
+        "last5": "WWDDL",
+        "win": 6,
+        "lose": 7,
+        "draw": 4
+      },
       "나폴리": {
         "last5": "DDLDW",
         "win": 5,
         "lose": 5,
         "draw": 6
-      },
-      "토리노": {
-        "last5": "WDDLL",
-        "win": 5,
-        "lose": 7,
-        "draw": 5
       },
       "칼리아리": {
         "last5": "WLDLL",
@@ -1261,7 +1261,7 @@
         "draw": 3
       },
       "피오렌티나": {
-        "last5": "LLWLL",
+        "last5": "WLLWL",
         "win": 4,
         "lose": 10,
         "draw": 3
@@ -1284,12 +1284,6 @@
         "lose": 10,
         "draw": 3
       },
-      "베네치아": {
-        "last5": "LDWDL",
-        "win": 3,
-        "lose": 11,
-        "draw": 3
-      },
       "파르마": {
         "last5": "LWLLL",
         "win": 3,
@@ -1300,6 +1294,12 @@
         "last5": "LWLLL",
         "win": 3,
         "lose": 11,
+        "draw": 2
+      },
+      "베네치아": {
+        "last5": "LLDWD",
+        "win": 3,
+        "lose": 12,
         "draw": 2
       }
     },
@@ -1490,13 +1490,13 @@
         "last5": "WWWLW",
         "win": 9,
         "lose": 5,
-        "draw": 0
+        "draw": 1
       },
       "마르세유": {
         "last5": "WWWLW",
         "win": 9,
         "lose": 5,
-        "draw": 0
+        "draw": 1
       },
       "파리 FC": {
         "last5": "LDLWW",
@@ -1534,6 +1534,12 @@
         "lose": 5,
         "draw": 2
       },
+      "브레스트": {
+        "last5": "LLWWW",
+        "win": 6,
+        "lose": 5,
+        "draw": 4
+      },
       "릴": {
         "last5": "LDLLW",
         "win": 6,
@@ -1545,12 +1551,6 @@
         "win": 6,
         "lose": 4,
         "draw": 4
-      },
-      "브레스트": {
-        "last5": "LLWWW",
-        "win": 6,
-        "lose": 5,
-        "draw": 3
       },
       "랑스": {
         "last5": "WLWDL",
